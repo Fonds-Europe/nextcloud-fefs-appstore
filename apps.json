@@ -7628,10 +7628,10 @@
     "issueTracker": "https://github.com/sarumaj/nextcloud-talk-ai/issues",
     "website": "https://git.ciepiela.org/dawid/nextcloud-talk-ai",
     "created": "2026-11-05T11:39:27.092453Z",
-    "lastModified": "2026-11-23T05:56:30.378009Z",
+    "lastModified": "2026-11-28T23:41:46.931858Z",
     "releases": [
       {
-        "version": "0.18.0",
+        "version": "0.19.0",
         "phpExtensions": [
           {
             "id": "zip",
@@ -7644,16 +7644,16 @@
         "phpVersionSpec": ">=8.2.0",
         "platformVersionSpec": ">=32.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v0.18.0/talk_ai-0.18.0.tar.gz",
-        "created": "2026-11-23T05:56:30.369440Z",
+        "download": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v0.19.0/talk_ai-0.19.0.tar.gz",
+        "created": "2026-11-28T19:26:10.486180Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-23T05:56:30.427225Z",
+        "lastModified": "2026-11-28T23:41:46.983469Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2",
         "rawPlatformVersionSpec": ">=32 <=36",
-        "signature": "FPsiT0htYtHNUIcQ6bVEQskpbS3lzb4lEL5ypggW3PllSwKRITnac4/pavMiWzqxw2uocCJLF3faN8IwNk8JRd+nezPZeNRoEKf2knj0S3j3fBONiOi+w7FC3t0/3+y9BgF9oIve9t24Vs9b+mqPbQ++2ymSdzrZiwmHfnWcaF/hJgw8r3ZZJTeWrbR6ujwJDvk/iS5WHsEOhrtQLgh2nwbji7DT+IaT8JiC0/X2bI/j/oterG1qTk7gjemrVSAz25sU2Bs997wYJQW+B6c0tQLdn1vc8UjIqurRfiw/P68ctZtuKmwFZ2T+6QCy+6m+tiSEuL9tqPo8BmKY9S/yVZmAolf7KbnAZx7jggB4j4wVxJb9YHf8z6WhCtrRGJ5fSyFRNT+b8EhNbMigt6jnsOTOIZruIhSx+fDl8i7F3Cj7ZcUzlLTr1qRnD79QgQc4bFlQIqS1o2H6F63X9nRhj5VCCeXyveS3hzVIttqro5FZitBWutl+KLWxMfbTSxJj+8VK67gTkCDhTudjwMZqgtCd1RBRS3LekoqQjruAO/Zt7Jgxxn0yd1sXjY5/veghAWZ9JgQ/4xGlT+lybB0tzAx60n7pC4GtHZIfVkMzmgpdCLENLkY+9zlLJ+/o5T6s0wmLSfCz2Ggbr0FmTTDVH3u7pzkDDPwMK/EeXXRj+5Q=",
+        "signature": "Q6qO4sg0ghiFY8EZw3wyS1VHibTivOGUt1x+VSjp4FiTV1di9IqIaAEPagnpBguwI4HVmb9CpWyKzQAKTpbt7vrs1BCKlfiOlUg5muPk5TrD/wflyc5k8uTUOWQu/DCPkPpgyKr13A0R74YcRcMhKU4V8MnYYfTD5rPSaiECQedMfQRteo9zJ0ALT4DO0qCmVFAJJay8zgeNjuN5PHWERfx5Vaq+i7GFrzu1p+c6VPUxZdK1l19CmQhI07aLn80OaYe7KqZV2q1CDShN7ISCmbVJx1Yj5nGA6e4dCKLoc8ZUYVv258XJoN1+/3aAS8RiMMyC+By/D/rCtSlGnDK0g/+lYKArXC+oftEn8poyDzh61vRjLCamkX1tSiZnGb7n0KZ43i3Lkh96DZ2t76RarFyBmHzF/lcuN5KFoISqRgZZKWc38tvYsGUMrsIv8CVSZ8naGVJC9lRk7H0aTF4Uw9TF7Pb38Hr+ZMM3ioKT9twfMOUCp4gMGr6gvHHDhD6dUbpgOPEqpqsaxvMVjgWe2HXahxEA8wy2QXhyjSI6xs74ZUDu+OgFA5KKDO6X/z6K41oIT65w7TTZg5M98KY3o22qbVqGMR84j74iND7vRykkpj2EUFcnP4xn88RvKKKZRcUx1xVJXoHpZ4b7MCa0FcS7EDeqd/D1OpTyC2lsYKo=",
         "translations": {
           "en": {
             "changelog": ""
@@ -13229,7 +13229,7 @@
     "issueTracker": "https://github.com/LibreSign/libresign/issues",
     "website": "https://github.com/LibreSign/libresign",
     "created": "2021-03-05T00:32:31.049437Z",
-    "lastModified": "2026-11-27T12:25:47.290784Z",
+    "lastModified": "2026-11-28T11:50:34.995175Z",
     "releases": [
       {
         "version": "9.9.6",
@@ -13682,15 +13682,15 @@
         "platformVersionSpec": ">=35.0.0 <36.0.0",
         "minIntSize": 32,
         "download": "https://github.com/LibreSign/libresign/releases/download/nightly/libresign-nightly.tar.gz",
-        "created": "2026-11-27T12:25:47.324195Z",
+        "created": "2026-11-28T11:50:35.017796Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-27T12:25:47.337804Z",
+        "lastModified": "2026-11-28T11:50:35.031885Z",
         "isNightly": true,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=35 <=35",
-        "signature": "X7AeVRub9xi9o06DAh4tLl4UtzViklgHbyypmW+vXgV2+F84g3VelxhMZ+Cs5cdte9D4kX76buDV94xcbQSzNURQNUPVDg0HYYshpV/UxdOt/hJAXs0brKXj1Pj3lgK57T7cEWr1lSIUZJ4nkJH3+uNItRDg7h381L+t/a2s1snmbQCecyH8rhuPUYnzQ8dtGGCSCbX50EbPEZbVWQLFDchEF8ihSdKdiPRIH+zqcts9FFNI32InXlxUwoNJ52JfoC+WQI6t80LZqbp5AN/SCSt5hRF5lYORLR3bxTjLGPbDR6ACnYjtSj45YNALug0gP5iCbVxprbLNdT+3ytmDv4a7jLrKNtz9+BGxvtzrG7k49bEH5u2jaEz/BusgEDhXOwJAaPsdl1IkdzWIDBeExxCyI/3ZWgwePmX23+rkyKUK1iui1RI9ngBr9Qn4nDqVdFVQWOodFD+7qEreovitSF2PXurqk6IY0opQChNM4vZ/JXe2uP3K9RIuTkRuLSOIZANFlLDl/We7RMN58OgOBbQeSpQ52W2GZnAY0IdzmgB385TrvkNc2pxJM2Jz/AcyLPdssGfd0xiPP4eeJwVLUASpCvNIAG3Q4qP8LlUY088/GlhUdv/LRwLiq53srep60E6/UDaidbH+94e/8bYGxm2wReY/ULp+yX3Rhva3J64=",
+        "signature": "d8HRFlbGHBoO+FUh74dj6D6XiOwa8kP7tEf7X7bxyi5s8xyIiz+YfEFFcZ7JpJ0xRrNJ/CUEEDvGZzfZAbG8SKgJyPRDzkOf/+4em5AGeQW4FKygHQI81jwf105/YyVywsAq3JED0HbNWIxWaRNGtHKFvJ19sYAn/CGOEfa0oPZuAT6FJE8BljpFyyESlrRdbxzvlb7I4jaysmZzbpkJXjUblg4Ld7fCNDv/DEv85JEQdsoRxuFK/sPfgRGpm2Vjlz2auzElE+6GTHgUSmQmq3/ZdEo2O4iCY4QaRxR4LSGJ0weqK2B6+HuK/40O6UtU1sXrc0YNYIacHgRtLJG1Ab+2Hr937L5pfMOHAuIU8RhbgM8sm1+G5JI42yTN+d7FM5SBrzffHQHVI+N5pNYwV3gjlAxatt96qfqYeoj8GrTdJI1VaZewKjhFc21Apz9loJ0JiYu9affEPSI/9PFMEop+Nwxz/VkeoUzLNBG0QxdX4nLrbO2WPDhJa6wkVMe/PY0N/sqKly9puC/UbYdwYAMNch2i3ZJdqnUhWkDjtiZn4mMCCwI4AKBcgcGP6M+YSF3lgNboY/DanYLMwGnxmnKSsU8YdnFVNeQBCzqOZmgZtDdZKgOL9Q+1RU0siiTOBAQIR7BE3JO5P+4vu8L8R0POYasNJFSSBnUC+uZOVUM=",
         "translations": {
           "en": {
             "changelog": ""
@@ -13929,10 +13929,10 @@
     "issueTracker": "https://github.com/te4a/nextcloud-archive-tools/issues",
     "website": "https://github.com/te4a/nextcloud-archive-tools",
     "created": "2026-11-13T10:43:33.571771Z",
-    "lastModified": "2026-11-25T19:09:07.642508Z",
+    "lastModified": "2026-11-28T12:40:27.901978Z",
     "releases": [
       {
-        "version": "0.5.0-beta.11",
+        "version": "0.5.0-beta.12",
         "phpExtensions": [
           {
             "id": "intl",
@@ -13961,16 +13961,16 @@
         "phpVersionSpec": ">=8.5.0 <8.6.0",
         "platformVersionSpec": ">=34.0.0 <36.0.0",
         "minIntSize": 64,
-        "download": "https://github.com/te4a/nextcloud-archive-tools/releases/download/v0.5.0-beta.11/archive_tools-0.5.0-beta.11.tar.gz",
-        "created": "2026-11-25T19:09:07.619548Z",
+        "download": "https://github.com/te4a/nextcloud-archive-tools/releases/download/v0.5.0-beta.12/archive_tools-0.5.0-beta.12.tar.gz",
+        "created": "2026-11-28T12:40:27.877955Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-11-25T19:09:07.705484Z",
+        "lastModified": "2026-11-28T12:40:27.979031Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.5 <=8.5",
         "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "lPf8un5vsTaNz0iuZriHZERdIeY7zN7FT7iYqbJNJkskImN5ca7CRpXZzKZ2cwEvoPLU4LdP8XBvRfC0gnKqIrBTtFRapV1ZK9tqnXGHj0EOn6aozBvntV8tmYGwI3OKUNatYvtinPfPm0yA4cDzYOHZzmX95nDzRbldHCTSNdmkujydHpLnPLIkm9SFfmmgA4SnEACNCWhndku9VKYrwTlo55hVEe64ZS1VX3LY4PgV8WicY0AlkHrMgfkMKZg/FKEXVqL8hH4irolHrPIBEs1eVNYyqUQ2Rxxs6kQ8fFChdrk8P6udxoZOcVSBrU5cWnLmMbcg3hLUcdZp1cP7zd8JufOG6p70pOTLqg0XkbfTIBjMyR86Vn2xHLMW+EqpGdcXmGYDgWYAMkv2orFwnB6+WLxfP4KhDnFiwdCFwy0JDoxHfO5fZL+qsAcLc1uoU4eFmfmCtpPGebxypfTKFGw2BqILdm1VjKckzMy6ZQ6HslHpMwcWWmmag7hK1h+yZEadsJdqvBWKN1zt2NN0eN1nc98+79MkkfHE4+PS1gAct15bcBfwKWMVxYCCIlF/pCo7S0FHF9X8dWsA3o9V5sLNBG4zllsX10kOuxV0AE6P2UPQLSvXNARusBEV7gDLgFnJpkVlRBZVwajFqm+9STyzR/XluA0K6+3EXIhxQTs=",
+        "signature": "cU5HR73VX7x4GtKdukOdxB9nutbCUS2kyh9NZiJ9VklA7EVlD+1wk6sNL07k7NnmCneiwQXdEvP0CRaLL9apLBUE9eas0+FffyuwoNlb+OVCO1A+c45qUlJLAThKpwFE/8HLs/gkAQShV9glD2fhwPTyB+RvzUKXgw1t0FMuKM5vfXOXViSn5qOWKAKYIBXbl8yEsztbKV1gBFaPcjzG4A1eO8hCSQyZ6QIm1Ts45o0a6Ibps7CGO9OQubidHM4viAYV7kHr3n1yNxz/QV34St0JMjqQ5TxYXHJJjL+IKCV3cBjVl6oldz6KkF7u2XnNxx5fNq7ClWISPPb9WIj0Y++yXgAKB9QzXA1v3ip5HJ2NOEnmv3192OnqwmS0kCcyyA4zfRnWNMyf0Ktv5XSaxEFtgwBGk0cgvjNM6hmckf8SxJ/XaM/TQ0Ugl3DpuRqzW90HszNz36NdWYh+9AYhg8eCLFl56pNhb6JNsngOoZ0dzvdvo3fIZzDQ6WepQqnpEveD/IkjtIS3vP/E6w8uKHNHbVuR1T3Jo0Q+Va+a/GFjmRRbUFhbqd6Zef+HBugJG2rVLgwMCXQ15s7mqTW3/GPJtTmnSQCaDCexNaogOexB5vA5rRqPL/vjIZdNVj5X8My7ORbTv8KOaglrxZ0LwWUMzmHTV/IM1q2QBVoxWnE=",
         "translations": {
           "en": {
             "changelog": ""
@@ -25553,7 +25553,7 @@
     "issueTracker": "https://github.com/CarnetApp/CarnetNextcloud/issues",
     "website": "https://github.com/CarnetApp/CarnetNextcloud",
     "created": "2018-09-26T21:37:03.488751Z",
-    "lastModified": "2026-11-09T09:18:47.588011Z",
+    "lastModified": "2026-11-28T23:33:50.537757Z",
     "releases": [
       {
         "version": "0.25.9-beta.1",
@@ -25648,6 +25648,31 @@
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=13 <=27",
         "signature": "hpCA/Ha6Vwk55i4F0VR6IAcuRhn9gY26bIIppCuKD+1kYqMbCz+8jQyBzef3dOzg\naf4bjuoHlXRszVl4lcu+cuNXtyGjfyhxsdz3RlfHJVBw/dVAG3mzQb8GLCA8XhE7\nXOaHel2rrw1+pnYsfPpHYcJwhh3vt44GN+qDhtQdZbjCMSSP0k7syYgf3Px4/avp\nigvGtzCigYbwJWtgDas1B/SF4C8coEmhy3+b49/DCVWSWFB/KKXI041IWFXpu5mC\nGCZzLSBhNjDn1euevmH0JbDFNp04CWhy9L7CssUPB/nL8WPSxZA2hPFPcHTYV4N7\nd03KVXKUFWG3DJL2UNr2lKjWrwt7X7DMxB9ImfBfstrY9G3v9V1ac/Rzb08ZokIB\nWZOf7qUO4z2xf2d2W42Z48pkM/i6fijPRETrqtT9kNA9vTv4lfLb+sUddBR119cV\nFkRe+aPmaLy3/6b7gj7THf6XHNoNNsz+PRSDAaWZQcH75/ZjE9KZ46GP6rPtfPJI\nwlBM908iZ9/6ZLy0a7LR2pV7vX99obPmlW35LvYbuWPnDEZtB+PlehLbZeKasaIc\ndzrpECVk3sAQdz/QkNEJ5HRkkU9BRk4YWxsPC2MEMZ0VqvZdH7udcNWGwgpxUENl\nejDqAwFeTqiG9zKFP/hKIdMfsPF2RJYzh0FLlQv1qaY=",
+        "translations": {
+          "en": {
+            "changelog": ""
+          }
+        },
+        "signatureDigest": "sha512"
+      },
+      {
+        "version": "0.25.17",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": "*",
+        "platformVersionSpec": ">=33.0.0 <36.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/CarnetApp/CarnetNextcloud/releases/download/v0.25.17/carnet-nc-v0.25.17.tar.gz",
+        "created": "2026-11-28T23:33:50.516953Z",
+        "licenses": [
+          "agpl"
+        ],
+        "lastModified": "2026-11-28T23:33:50.575222Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": "*",
+        "rawPlatformVersionSpec": ">=33 <=35",
+        "signature": "dsjHrnNPuYIhFPhhFGlTGuVeLiKj8Hkr2c1MSbARMU+uioqb5VdKHTVPx/9Sna5E\n6cc1R6kLHPAgksXkgFyeyc7eLnFKXXcmg0tObedLib6UohHSLDmuJq9ZXlgpSpaM\nTOBCFTykzl9S3SU8jKyd8HFBbrmUW+39fVPqLtDs4+pLoyGTOf9CjvkPlCksuT5O\nr1MxKobu4WIqvAdRc6qOeB3Al/JYnVwecdrwrdY/QpOpoOgxoP8Tuf6W6Rl1u8Dc\nmjQxUrHQWCCnHfYDtuREh77eV7NbYEa17LdBSgWsbC7g81I37LZEJPcK/KFgGZPA\noidrOq1r9gbqxRgApxWu8GIq3SRPvEdfRLWNdyEvSG8+lWlz/KIPh19004Ns6FWp\nNNlDzsO8dU6wRTb+0f9lBWkfyUoAl0qHcrG+ktGirzr/Inm1/7vi3II1p+B+U/Tg\nZNGWDiETHfLgOVC8eMtAd40+eDlswJirMPWDx3XPFcxbNEvTu/Lfy4MMoCZEKRRx\n+i7sILcnD7fwadk7G7l6s/2zfQIq63A8ZzCyBkTfNYkdm6Gd74Fh8rxaCzbC4ZAI\n5pzzYcys4CDoobm9tf/V4DoXG+svhpY4Gro2bPnduKhN0/VrElSmJUbBqIWVbfsy\nzrZ2a9R7KcmUfHkK8MxOUoRjT+f0K68zpk0eYDfZFjc=",
         "translations": {
           "en": {
             "changelog": ""
@@ -39629,29 +39654,29 @@
     "issueTracker": "https://github.com/ashcoft/nextcloud-cad-viewer/issues",
     "website": "https://github.com/ashcoft/nextcloud-cad-viewer",
     "created": "2026-11-03T13:17:24.627467Z",
-    "lastModified": "2026-11-08T00:24:53.799425Z",
+    "lastModified": "2026-11-29T09:10:10.320739Z",
     "releases": [
       {
-        "version": "1.12.4",
+        "version": "1.29.1",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.4.0",
         "platformVersionSpec": ">=34.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/ashcoft/nextcloud-cad-viewer/releases/download/v1.12.4/cad_viewer.tar.gz",
-        "created": "2026-11-08T00:24:53.781233Z",
+        "download": "https://github.com/ashcoft/nextcloud-cad-viewer/releases/download/v1.29.1/cad_viewer.tar.gz",
+        "created": "2026-11-29T09:10:10.294763Z",
         "licenses": [
           "MIT"
         ],
-        "lastModified": "2026-11-08T00:24:53.847529Z",
+        "lastModified": "2026-11-29T09:10:10.356670Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.4",
         "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "mL84BMOwP4tWMZKIQXdqEOBfvALIViFWAHQfMwHyqtyqIQqdxlKqEp3ItyJKTXAwpu6//Q23h7gIVRu2a3TBTvXpfXccPigX4RW6bj38N4rRiPIwwyuVH9bXeRR2r7zKh7a+j2J/mfQOOlJt8E38vHBW5sQTPJh3IZNFUEMpiRqpBp5EWn7BCrZPbzoLdANCu70LF5ZKUTEbv3YdKzJdKFW8eYr5xb4js1eqps4m5NBaWltbXirqT6cfdwD/WSw7t16Sd9NhyT7wTrvx+mIzqUPa0EBHCM8q81Dt1cXZy626sZGpR1LVccNMTFsIDbShxKAVbYPeriRlBaaMzPYawXxQEK9mefvdOWP6wvwb0BP2329sfLVFKraCo5hCaHuRv6CQ0m+MCe00TBWBKp5xUFoV0WdL4KYGYTEl2DXh35Tm8WNbbKhkEkRia3wDFsd0DNAR535M67l7tKwhqsv7Fq1akN3rGmUZeyvsC+N7N9j57qIRxjKsIbG7EJQIfo1PPr63j9+bdJuJQOGHVMAIqOW1hhVCd5agotfmt3jN4X+xfiOUf04/+Rvh5hP0fLfOoIABz38s7T5Ah7KLxwUPnRMaU0xB/T55nVdJzUpPrE+8m9wlmPH8tdkOWOf90xvvxy+mTaC5i4poxwx2ewP3MMlsl8Nj/zWo7JsF1/aIHSE=",
+        "signature": "yKRBFGk/0JyAgdls4boB4bk1e555X9qnBV4/DrSFp2DL1WzH6RRxxXg/zfQvCh3byipqhxG1XK958mkfENqzXfdOTe51UrAAClBQXMZziZNBQq9409FpMXiehcHMaoO0hh1y3GSNyVJ7nc6/N+Qp6GK5ynarbJ5RM/mCHN0e2tHPU9uNVgEHI8CZlor5Y0M4Jif64zatjI3valWKlr7HLjelea7wAidiqic5O3viJvxkxVUW5zO1Ivr3REGjxInNZm6kng6BLcHWjoYROaqlZWL/dKVcrtEjbfCUwKLZqQ0Qx1XumVRim3P9cnZfMlkqZUacmOW9oCzKj6eeBS2/7biqBfRi/CKT0mWAURJSo8P/JcAIDvyMDP1F7ppcnsFO8Ckk74Zj0dADZTsNIldcIllx7NoYWlDj9UbraxpyOJ8cxM7ElfvWERua/4z+xYbT0vCdMfTI4lIHYjX7/mYsnkda/Iv8dOlHXkK8pTQH7GnW5DKTz8K26/b/eADztrMjf6WavemDAoIXF86/6cPYtPoTogZzu83OxIIJdsRpkpUni5mLja5rQqMqjAgecKCOv2C+EhO2m7Jv/rll1YgAcQfpG+mLtvdquXjswDuGiTnWJue9YXJlbqqQmbHqk/L6h//8JkBFO95gI/o3vq6cvgLHV8i0NNwYp8HNIrRi1VE=",
         "translations": {
           "en": {
-            "changelog": "### Bug Fixes\n\n* register the PDF, SVG and HTML export plugins ([1349d36](https://github.com/ashcoft/nextcloud-cad-viewer/commit/1349d362c0add0db44700bc919df41fb6f81dc91))"
+            "changelog": "### Bug Fixes\n\n* **ci:** pass comment arguments and pr_number through env, and guard the rule ([082031a](https://github.com/ashcoft/nextcloud-cad-viewer/commit/082031a920f06395ade2ae81d6cd68b0b5f8f44a))\n* **security:** autofix Template Injection in GitHub Workflows Action ([5dc6a59](https://github.com/ashcoft/nextcloud-cad-viewer/commit/5dc6a594151770656a666e589a2db849f9bb3b8c))\n\n# [1.29.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.28.0...v1.29.0) (2026-11-27)\n\n### Bug Fixes\n\n* **deps:** pin the @mlightcad/libredwg-converter override to 3.16.3 ([ad88857](https://github.com/ashcoft/nextcloud-cad-viewer/commit/ad8885721628964ea2fef401a2f264a31208c1c2))\n\n# [1.28.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.27.0...v1.28.0) (2026-11-27)\n\n### Bug Fixes\n\n* **deps:** pin the @mlightcad/data-model override to 1.16.3 ([b04b4ef](https://github.com/ashcoft/nextcloud-cad-viewer/commit/b04b4efbe2cfab15c38cfcdc52c831087943b48f))\n\n# [1.27.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.26.0...v1.27.0) (2026-11-26)\n\n### Bug Fixes\n\n* **deps:** update dependency vue-i18n to v11.4.24 ([923f261](https://github.com/ashcoft/nextcloud-cad-viewer/commit/923f26124c07f8d39695049c842a93d415eca945))\n\n# [1.26.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.25.0...v1.26.0) (2026-11-26)\n\n### Bug Fixes\n\n* **deps:** move the mlightcad overrides to 1.16.0 so the libredwg bump takes effect ([ed6ef1e](https://github.com/ashcoft/nextcloud-cad-viewer/commit/ed6ef1e766d198964a0a25bec5ce81064a1a6f03))\n\n# [1.25.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.24.0...v1.25.0) (2026-11-22)\n\n### Bug Fixes\n\n* **deps:** Fix pnpm audit ([04e627d](https://github.com/ashcoft/nextcloud-cad-viewer/commit/04e627d0f48fe386d37ef0897bed7bf1a23dda13))\n\n# [1.24.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.23.0...v1.24.0) (2026-11-22)\n\n### Bug Fixes\n\n* **deps:** move the mlightcad overrides to 1.15.30 / 3.15.30 so the bumps take effect ([e50c22b](https://github.com/ashcoft/nextcloud-cad-viewer/commit/e50c22b24613db047bb1b62ddc70c96dd6f0a0ac)), closes [#1691](https://github.com/ashcoft/nextcloud-cad-viewer/issues/1691) [#1722](https://github.com/ashcoft/nextcloud-cad-viewer/issues/1722)\n\n# [1.23.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.22.0...v1.23.0) (2026-11-20)\n\n### Bug Fixes\n\n* **deps:** update dependency vue-i18n to v11.4.23 ([3f6c37e](https://github.com/ashcoft/nextcloud-cad-viewer/commit/3f6c37e236ec7351069e35f36d5a7529dad4c63d))\n\n# [1.22.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.21.0...v1.22.0) (2026-11-19)\n\n### Bug Fixes\n\n* **deps:** keep main's lockfile for the libredwg-converter 3.15.30 bump ([b36e5f6](https://github.com/ashcoft/nextcloud-cad-viewer/commit/b36e5f60a0ffdb3c7e2d13753078b2040b55cfc6))\n\n# [1.21.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.20.0...v1.21.0) (2026-11-18)\n\n### Bug Fixes\n\n* **deps:** drop the unused vue-router dependency to clear the picomatch advisory ([7d5df0e](https://github.com/ashcoft/nextcloud-cad-viewer/commit/7d5df0ea1a25cb69ea670c3e54f1a92d3c8d81ef)), closes [#37](https://github.com/ashcoft/nextcloud-cad-viewer/issues/37)\n\n# [1.20.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.19.0...v1.20.0) (2026-11-18)\n\n### Bug Fixes\n\n* **deps:** update dependency vue-i18n to v11.4.22 ([2d77217](https://github.com/ashcoft/nextcloud-cad-viewer/commit/2d77217f0e049d393f80c37586666c0bcd1a395e))\n\n# [1.19.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.18.0...v1.19.0) (2026-11-17)\n\n### Bug Fixes\n\n* **deps:** update dependency vue-i18n to v11.4.21 ([2e09e31](https://github.com/ashcoft/nextcloud-cad-viewer/commit/2e09e31a3ce0786ace251a7d826b5b6c26a0cc75))\n\n# [1.18.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.17.0...v1.18.0) (2026-11-16)\n\n### Bug Fixes\n\n* **deps:** Fix pnpm audit ([eae79cc](https://github.com/ashcoft/nextcloud-cad-viewer/commit/eae79cc22e9c6f657d5f1a9fe544367ec830a075))\n\n# [1.17.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.16.1...v1.17.0) (2026-11-15)\n\n\n### Bug Fixes\n\n* **deps:** update vue-dependencies ([f51a584](https://github.com/ashcoft/nextcloud-cad-viewer/commit/f51a58450fa72b199b9292713d3a46d661526948))"
           }
         },
         "signatureDigest": "sha512"
@@ -83127,9 +83152,9 @@
       }
     ],
     "ratingRecent": 0.5,
-    "ratingOverall": 0.5476190476190477,
+    "ratingOverall": 0.5411764705882353,
     "ratingNumRecent": 0,
-    "ratingNumOverall": 84,
+    "ratingNumOverall": 85,
     "certificate": "-----BEGIN CERTIFICATE-----\r\nMIID/zCCAucCAhAVMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\r\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\r\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\r\ndXRob3JpdHkwHhcNMTYxMDE5MTkzMDM0WhcNMjcwMTI1MTkzMDM0WjAPMQ0wCwYD\r\nVQQDDARtYWlsMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAp++RuliQ\r\nlBeeiPtP0ecBn00OaU1UCpft/NVI5pnSiT9nU4l2kc5IvKjA8UxDB3gWfYTOeBFh\r\ntUHQ2P6UKCmHZT9sApHhqLu2n0V+YhlFIViuaxndSID/M414cl56xOYQusV3Pcae\r\no2dOSeRRzLab3tEaVHlkBSFkGmAwPZItsmTklvV3h1sUysDicYgfXPCkf7K+JgWA\r\nBP7vsWC8B7MDRhcB3enYv5tTcpsyvtGX7bb1oTIWVypcmKsGYfTX12VNBxKzNBIG\r\n8pwdb8Xo0o14TytWsWN7mSHf1XbwfwYMjDWOlMqiRc+mcoKMBH41TfM/CXslSivI\r\nsyvxasEaFdlj8lmKPENdzw1OfYRs43usIf4szwyt4rb8ocXfDipnY3P2hccN6YcZ\r\nl8y8Vsr69ASluDj2A2Pl5vH6xp6tNybZRnN5G6sghhaYaLNDU/TdMyYzz4AY33Ra\r\nHSaMypfcXjd76Aj8jZvcwk1BH+ZsvFqNK7ZKCb7WVcMH8KRcU1sxZ4rp9vviM2fL\r\nL7EVtznm3bSI9jjHXbiwq7RvNRRy+F6YRpAdWGwTU8uUkDabPFi41FikYyzNWauK\r\nJhlDJXl514XjKyMVBjAZYVr5gZZkO1J7C4XzLFbC5UzYNSzW5Iwx/1j5OeYJRxh6\r\n5rhiUwR+COT1wdVsl6khMC8MfBR4unSd338CAwEAATANBgkqhkiG9w0BAQsFAAOC\r\nAQEATBvpqz75PUOFPy7Tsj9bJPaKOlvBSklHH7s43fDDmQbJwswXarZi3gNdKf8D\r\nyO/ACZvO8ANWAWL/WahkOyQtKOYzffaABGcEIP7636jzBdKtgwSGzW3fMwDghG10\r\nqBr2dE6ruOEdSpuZxgMgh2EulgknZUXaHAMI2HjjtAMOBScLQVjOgUqiOHmICrXy\r\nZETmzhx0BXDt5enJYs8R2KMYJNIme1easQRYmWKliXogNY09W7ifT9FHtVW1HX+K\r\nxRS4JXbapjolkxyGSpP+iYSgItVnYzl6o9KZResR4yDsBv7G/8fpV4GQU9IS3zLD\r\nPiZOosVHWJdpUKCw9V4P1prGTQ==\r\n-----END CERTIFICATE-----",
     "discussion": "https://help.nextcloud.com"
   },
@@ -86024,10 +86049,10 @@
     "issueTracker": "https://github.com/Dennis-Otto/paperless-sync/issues",
     "website": "https://dennis-otto.github.io/paperless-sync/",
     "created": "2026-09-04T06:22:04.116839Z",
-    "lastModified": "2026-11-24T11:17:28.769977Z",
+    "lastModified": "2026-11-29T08:59:58.064982Z",
     "releases": [
       {
-        "version": "1.10.5",
+        "version": "1.10.6",
         "phpExtensions": [],
         "databases": [
           {
@@ -86050,19 +86075,19 @@
         "phpVersionSpec": ">=8.2.0",
         "platformVersionSpec": ">=33.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/Dennis-Otto/paperless-sync/releases/download/v1.10.5/paperless_sync.tar.gz",
-        "created": "2026-11-24T11:17:28.746439Z",
+        "download": "https://github.com/Dennis-Otto/paperless-sync/releases/download/v1.10.6/paperless_sync.tar.gz",
+        "created": "2026-11-29T08:59:58.049467Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-11-24T11:17:28.874200Z",
+        "lastModified": "2026-11-29T08:59:58.157269Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2",
         "rawPlatformVersionSpec": ">=33 <=35",
-        "signature": "VWZ7ZwsgXRramJXcjMGDGptANSvf8nszb3JrYTOBDHQKjQFNAzVNiLbrbOFg4eywuVFQWaUP8RjmJOxoWSxIcRi25GgbKnVMeRubRNvgkHYL7vJhyyK41exvFe6sLzV935UGYC3i/ElB+5wFJfX1R3YKM4flEenCqxKVzCPun82ZjE/mU28Mv/OccSRKhF/5skCT6ikWOF9MEOiLjyQtsKrEPjLDbjNVV2Im3IQNrcfii7UmeaZb6yLHR+doXfnnpBbTtRUi0swOmD36u3Sc+znvvcyk2SnHAHJrzsv3Ep3JeVSPMy8X3a/topfoFwYvcgxHmdHIT1oblybzjMYT2YVLg+Hf7kd2i41Mdf18Frm3r/4tk9bF8kR41QE7lmtm3/PgqMfjkNuhflMXlwd5Ci6EzFN3jC1C5EpXTqKEU4IJEQ6VJXxkRZja7a3uLHNf6uBdO/YyladILMLKNmDSuoJTGA0Kdv8eaVliBDe66nuRNS0o4/4G+zj7qrEdgfRKdgAksedL85a9MDLTY38u/Ft0TilSNdNPP2Q3FGPQlwa3g9Ox5xOqIqtLOU19RHWHyiE3GmwN2thG878lvI5WPKTljsxNiPNa2HIpnCe+I4rGlMly8YEUwz3qT4JGAfLzCZHHve4vZpTysbdXdw7NzhnKMTJ4lnF1qGy4PLt/6ZU=",
+        "signature": "K+zV1tbc4jtZKlXFE4oFjk8jMRymSNtCNBSZpe2F9/2nvqUOyhU7w6xfgemAmJEbPUnX/NSIiWhDaU437/NDj2rm4rjx+ZFMm7LrOiA5r415ZWftywm+T3PGVU94iF0uexU2xI/yQerCiqROvRuo1Pn8Wo1nq3eOBLo7E5NOW7C5SF2uJgy21nJRJzS+6Spn7m8p6eOG8oP/U32aBeswom/oZ35K/vq/oxVx7nQaUm52Yozb0rqh3ojHkKVv/jgPX3ETVq/Lizk2QtJ0L6bjiLSBAk3b5VWI7WSy1TYomNp/ViC5vFEwjXLG1XELUBRC96FOEno90Fz9YRjkcjlv8M3NMx+c81F+LtxlqaEcx9x1Ca2QueANw+Z/i1XXJkrMMatax3//9sovkHNPoqyp/gAGpiAvoe4O3lCim8DIhG1ZOxLROs7rk+/5gFszvKx5T8EL98jitXk9xVhyB1mrHk2+7f+tPfHkPqSfRjMHvctGJ8NuNKsWOfel7P+pxP4Q+SuHEM7DiRcVoJfGbqFCSwEMWYPl1+/aRo+icJKNt/drGmS0mtJ+HGwZOLqDX7OekSwfwroL42S/XK3b8W0yCwbqh1QGAjFx1wVzbBWl6bJSVoZTDXTBtJtV1RXtv0AFsh2VuOxJjt9rDbj6fcSNZsOc5mkjl77/xa4ByslJIwM=",
         "translations": {
           "en": {
-            "changelog": "### Bug fixes\n\n- In per-user ownership, a document that Paperless creates from your upload after the file has left the inbox, after its answer was lost, after a send that gave up, or more than a day late, now gets you as its owner and comes into your archive, and your report names it. Paperless Sync keeps a record of each upload until its document has its owner, for up to 30 days, and tells a lost upload by the number of its document instead of the time on the clocks of Nextcloud and Paperless. A file that you move back from the error folder after Paperless created its document ends as imported instead of becoming a second document. Meanwhile, the documents that belong to the account of the app stay where they are, and the report of the run says whose upload they wait for."
+            "changelog": "### Bug fixes\n\n- In per-user ownership, a file that Paperless splits by its barcodes now gets as its parts only what Paperless made of that file: another file that Paperless Sync uploaded at the same time, such as one of the target user named like a part, `scan_document_2.pdf`, stays with whoever uploaded it, and so do the later parts of another split file of the same name. When the app can't tell the parts apart, as after another user's file named like a part went up without an answer, it gives them no owner and names them in the report. A file that you moved back from the error folder, and whose second upload got no answer, now also gets its second document, which Paperless-ngx 3.x creates, as yours.\n- In per-user ownership, a file that goes up again while Paperless still works on its first upload, because you moved it back from the error folder into the inbox or sent it again, no longer makes Paperless Sync lose track of the first upload: each upload now has a record of its own, so every document that Paperless creates from them gets you as its owner and comes into your archive.\n- In per-user ownership, a file that Paperless splits by its barcodes into several documents now gives each of them you as its owner, and they come into your archive; the report of the run says that Paperless split the file. Until now, the documents of the parts went where the documents of the account of the app go. When the app can't tell the parts apart from those of another upload of the same name at the same time, it gives them no owner and names them in the report, so that someone in Paperless can give them theirs."
           }
         },
         "signatureDigest": "sha512"
@@ -86070,33 +86095,28 @@
     ],
     "screenshots": [
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjUvc2NyZWVuc2hvdHMvMDEtc3RydWN0dXJlZC1hcmNoaXZlLnBuZw==",
-        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.5/screenshots/01-structured-archive-small.png"
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjYvc2NyZWVuc2hvdHMvMDEtc3RydWN0dXJlZC1hcmNoaXZlLnBuZw==",
+        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.6/screenshots/01-structured-archive-small.png"
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjUvc2NyZWVuc2hvdHMvMDItYWRtaW4tc2V0dGluZ3MucG5n",
-        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.5/screenshots/02-admin-settings-small.png"
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjYvc2NyZWVuc2hvdHMvMDItYWRtaW4tc2V0dGluZ3MucG5n",
+        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.6/screenshots/02-admin-settings-small.png"
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjUvc2NyZWVuc2hvdHMvMDMtZHJ5LXJ1bi1yZXBvcnQucG5n",
-        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.5/screenshots/03-dry-run-report-small.png"
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjYvc2NyZWVuc2hvdHMvMDMtZHJ5LXJ1bi1yZXBvcnQucG5n",
+        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.6/screenshots/03-dry-run-report-small.png"
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjUvc2NyZWVuc2hvdHMvMDQtaW5ib3gucG5n",
-        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.5/screenshots/04-inbox-small.png"
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjYvc2NyZWVuc2hvdHMvMDQtaW5ib3gucG5n",
+        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.6/screenshots/04-inbox-small.png"
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjUvc2NyZWVuc2hvdHMvMDUtdHJhc2gucG5n",
-        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.5/screenshots/05-trash-small.png"
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0Rlbm5pcy1PdHRvL3BhcGVybGVzcy1zeW5jL3YxLjEwLjYvc2NyZWVuc2hvdHMvMDUtdHJhc2gucG5n",
+        "smallThumbnail": "https://raw.githubusercontent.com/Dennis-Otto/paperless-sync/v1.10.6/screenshots/05-trash-small.png"
       }
     ],
     "videos": [],
     "translations": {
-      "nl": {
-        "name": "Paperless Sync",
-        "summary": "Paperless-ngx-documenten spiegelen naar Nextcloud Bestanden en bestanden vanuit Nextcloud naar Paperless versturen",
-        "description": "### Een native brug tussen Paperless-ngx en Nextcloud\n\nPaperless Sync spiegelt afgeronde Paperless-ngx-documenten naar een leesbare mappenstructuur in Nextcloud. Paperless blijft het leidende documentarchief, terwijl Nextcloud vertrouwde toegang biedt via Bestanden, de desktopsynchronisatie, de mobiele apps, delen en de ingebouwde viewer. Bestanden die je in een inboxmap van Nextcloud zet, gaan de andere kant op, naar Paperless.\n\n### Het archief in Bestanden\n\n- Bouwt de mappen op uit correspondent, documenttype, datum, titel en document-ID, met een padsjabloon dat tijdens het typen toont waar de nieuwste documenten terechtkomen, of volgt de opslagpaden van Paperless\n- Exporteert archief-pdf's of originele bestanden, en verplaatst of hernoemt een kopie wanneer de metadata in Paperless verandert: het blijft hetzelfde bestand, met zijn delingen, reacties en versies\n- Geeft elke Nextcloud-gebruiker de documenten die hij in Paperless bezit, en desgewenst ook die welke Paperless met hem deelt, via de ene verbinding van de beheerder (optioneel eigendom per gebruiker)\n- Laat de beheerder sommige gebruikers alleen de documenten met hun labels van Paperless geven, in een eigen archief, terwijl alle anderen zien wat ze eerder zagen\n- Wacht met documenten in de inbox van Paperless tot ze afgerond zijn, laat documenten met een uitgesloten label weg, of spiegelt alleen de documenten met de labels die je kiest\n- Toont de labels van Paperless als Nextcloud-labels op de kopieën, zodat Bestanden het archief erop filtert en doorzoekt\n- Schrijft desgewenst metadata naast het archief: een JSON-bestand per document, met zijn labels, notities en aangepaste velden, en een index.csv van het hele archief\n- Spiegelt de prullenbak van Paperless naar een eigen map en verwijdert lege archiefmappen na verplaatsingen en verwijderingen\n\n### Inbox en Bestanden\n\n- Importeert bestanden uit een inboxmap van Nextcloud in Paperless, desgewenst met een label voor elke submap, en verplaatst een mislukte import naar een foutmap, naast de reden\n- Verstuurt een bestand of een map vanuit het menu in Bestanden naar Paperless, voor een groep naar keuze, en opent het document van een gespiegelde kopie in Paperless\n- Verstuurt bestanden naar Paperless volgens regels van Flow, zoals elke pdf die een lid van een groep uploadt, met eigen labels\n- Toont boven elke map van de app in Bestanden een notitie die zegt wat de map doet, ook voor mensen die haar via een deling bereiken\n\n### Installatie en gebruik\n\n- Leidt met Aan de slag door de installatie, en maakt het account van de app in Paperless in één stap aan, met alleen de rechten die je functies nodig hebben\n- Delegeert de instellingen aan een groep, voor wie Paperless beheert maar geen beheerder van Nextcloud is\n- Draait via de eigen achtergrondtaken van Nextcloud met hervatbare toestand, en spiegelt een nieuw of gewijzigd document binnen seconden wanneer een workflow van Paperless de webhook aanroept, beschermd door een geheim\n- Meldt op de instellingenpagina wat elke run en proefrun heeft gewijzigd, fouten eerst, en in de activiteitenstroom wat elke run heeft gewijzigd, met links naar de bestanden\n- Waarschuwt de beheerders wanneer het spiegelen blijft mislukken, met installatiecontroles onder Beheer en een status-API voor monitors zoals Uptime Kuma of Home Assistant\n- Biedt `occ`-opdrachten voor scripts en monitoring: een run, een proefrun, de status en opnieuw geschreven kopieën, met JSON-uitvoer\n- Volgt de taal van Nextcloud in het Engels, Duits (informeel en formeel), Frans, Spaans, Nederlands, Vereenvoudigd Chinees en Traditioneel Chinees\n- Is [in een paar minuten uit te proberen](https://dennis-otto.github.io/paperless-sync/#try-it) met een demo in Docker, die Nextcloud en Paperless-ngx start met een verzonnen huishoudarchief\n\n### Standaard veilig\n\nSynchronisatie staat uit tot een beheerder de configuratie voltooit en valideert. Definitief verwijderen moet uitdrukkelijk worden ingeschakeld en kan worden beschermd door meerdere bevestigingen dat een document ontbreekt. Een proefrun toont wijzigingen vooraf zonder bestanden te wijzigen.\n\nHet Paperless-API-token wordt op de server opgeslagen in de credentials manager van Nextcloud en nooit naar de browser teruggestuurd. De app werkt rechtstreeks via de bestandssysteem-API van Nextcloud, dus er is geen Nextcloud-wachtwoord of WebDAV-wachtwoord nodig. Een Paperless in je lokale netwerk, zoals `http://paperless:8000`, werkt zonder dat de bescherming van Nextcloud tegen server-side request forgery voor de hele server uit moet.\n\n### Vereisten\n\n- Nextcloud 33 tot 35 met betrouwbare cron-achtergrondtaken\n- Een bereikbare Paperless-ngx-instantie, versie 2.16 of nieuwer, inclusief 3.x, met API-toegang\n- Een Paperless-account voor de app, geen superuser, met alleen de rechten die de ingeschakelde functies nodig hebben, dat de instellingen voor je kunnen aanmaken\n\nPaperless Sync staat los van [Paperless Unified Search](https://apps.nextcloud.com/apps/paperless_unified_search). Beide apps begrijpen stabiele documentmarkeringen zoals `[P123]` en kunnen apart worden geïnstalleerd.\n\nDe documentatie is er in het [Engels](https://dennis-otto.github.io/paperless-sync/) en het [Duits](https://dennis-otto.github.io/paperless-sync/de/)."
-      },
       "zh-hant": {
         "name": "Paperless Sync",
         "summary": "將 Paperless-ngx 文件鏡像到 Nextcloud 的「檔案」中，並將檔案從 Nextcloud 傳送到 Paperless",
@@ -86106,6 +86126,11 @@
         "name": "Paperless Sync",
         "summary": "将 Paperless-ngx 文档镜像到 Nextcloud 的“文件”中，并将文件从 Nextcloud 发送到 Paperless",
         "description": "### Paperless-ngx 与 Nextcloud 之间的原生桥梁\n\nPaperless Sync 将 Paperless-ngx 中已定稿的文档镜像到 Nextcloud 中清晰易读的文件夹结构里。Paperless 仍是权威的文档归档，而 Nextcloud 通过“文件”、桌面同步、移动应用、共享及其内置查看器提供熟悉的访问方式。放入 Nextcloud 收件箱文件夹的文件则反向发送到 Paperless。\n\n### “文件”中的归档\n\n- 根据往来方、文档类型、日期、标题和文档 ID 构建文件夹，路径模板会在您输入时显示最新文档的去向；也可以沿用 Paperless 的保存路径\n- 导出归档 PDF 或原始文件；Paperless 中的元数据变化时移动或重命名副本，副本仍是同一个文件，其共享、评论和版本都会保留\n- 通过管理员的同一个连接，为每个 Nextcloud 用户提供其在 Paperless 中拥有的文档，并可选择同时提供 Paperless 与其共享的文档（可选的按用户分配所有权）\n- 管理员可让某些用户只获得带有其 Paperless 标签的文档，放在其自己的归档中，其他人看到的内容与以前相同\n- Paperless 收件箱中的文档会等到定稿后再镜像；带有您所排除标签的文档不会镜像，也可以仅镜像带有您所选标签的文档\n- 将 Paperless 标签显示为副本上的 Nextcloud 标签，便于在“文件”中按标签筛选和搜索归档\n- 可选：在归档旁写入元数据，每个文档一个 JSON 文件，包含其标签、备注和自定义字段，并为整个归档生成一个 index.csv\n- 将 Paperless 的回收站镜像到专用的 Nextcloud 文件夹，并在移动和删除后移除空的归档文件夹\n\n### 收件箱与“文件”\n\n- 将 Nextcloud 收件箱文件夹中的文件导入 Paperless，可按子文件夹添加标签；导入失败的文件会移到错误文件夹，并附上失败原因\n- 为您选择的群组提供“文件”中文件或文件夹菜单里的“发送到 Paperless”，并可在 Paperless 中打开已镜像副本所对应的文档\n- 按 Flow 规则将文件发送到 Paperless，例如某个群组成员上传的每个 PDF，并带上其专属标签\n- 在“文件”中本应用的每个文件夹上方显示说明，介绍其用途，通过共享访问的用户也能看到\n\n### 设置与运行\n\n- 通过“入门指南”引导完成设置，并一步在 Paperless 中为本应用创建账号，只授予您所用功能需要的权限\n- 可将设置委派给某个群组，方便负责 Paperless 但不是 Nextcloud 管理员的人员管理\n- 通过 Nextcloud 原生后台任务运行，状态可断点续传；当 Paperless 的工作流调用受密钥保护的 Webhook 时，在几秒内镜像新建或更改的文档\n- 在设置中报告每次运行和试运行所做的更改，错误优先显示；在“动态”中报告每次运行所做的更改；均附有指向文件的链接\n- 镜像持续失败时通知管理员，在“管理”下提供设置检查，并为 Uptime Kuma 或 Home Assistant 等监控工具提供状态 API\n- 提供用于脚本和监控的 `occ` 命令：运行、试运行、查看状态和重新写入副本，支持 JSON 输出\n- 跟随 Nextcloud 的语言，支持英语、德语（非正式和正式）、法语、西班牙语、荷兰语、简体中文和繁体中文\n- 可通过 Docker 中的演示[在几分钟内试用](https://dennis-otto.github.io/paperless-sync/#try-it)，它会启动 Nextcloud 和 Paperless-ngx，并载入一个虚构的家庭归档\n\n### 默认安全\n\n在管理员完成并验证配置之前，同步一直处于禁用状态。永久删除需要明确开启，并可通过多次确认文档缺失来加以保护。试运行可以预览更改，而不会修改任何文件。\n\nPaperless API 令牌存储在服务器端 Nextcloud 的凭据管理器中，绝不会返回给浏览器。本应用直接通过 Nextcloud 的文件系统 API 工作，因此不需要 Nextcloud 密码或 WebDAV 凭据。位于本地网络中的 Paperless（例如 `http://paperless:8000`）同样可用，无需为整个服务器关闭 Nextcloud 针对服务器端请求伪造的保护。\n\n### 要求\n\n- Nextcloud 33 至 35，并配有可靠的 cron 后台任务\n- 可访问的 Paperless-ngx 实例，版本 2.16 或更高（包括 3.x），并可使用其 API\n- 一个供本应用使用的 Paperless 账号，不是超级用户，只拥有已启用功能所需的权限，可由设置页面为您创建\n\nPaperless Sync 独立于 [Paperless Unified Search](https://apps.nextcloud.com/apps/paperless_unified_search)。两个应用都能识别 `[P123]` 这类稳定的文档标记，可以分别安装。\n\n文档提供[英文版](https://dennis-otto.github.io/paperless-sync/)和[德文版](https://dennis-otto.github.io/paperless-sync/de/)。"
+      },
+      "nl": {
+        "name": "Paperless Sync",
+        "summary": "Paperless-ngx-documenten spiegelen naar Nextcloud Bestanden en bestanden vanuit Nextcloud naar Paperless versturen",
+        "description": "### Een native brug tussen Paperless-ngx en Nextcloud\n\nPaperless Sync spiegelt afgeronde Paperless-ngx-documenten naar een leesbare mappenstructuur in Nextcloud. Paperless blijft het leidende documentarchief, terwijl Nextcloud vertrouwde toegang biedt via Bestanden, de desktopsynchronisatie, de mobiele apps, delen en de ingebouwde viewer. Bestanden die je in een inboxmap van Nextcloud zet, gaan de andere kant op, naar Paperless.\n\n### Het archief in Bestanden\n\n- Bouwt de mappen op uit correspondent, documenttype, datum, titel en document-ID, met een padsjabloon dat tijdens het typen toont waar de nieuwste documenten terechtkomen, of volgt de opslagpaden van Paperless\n- Exporteert archief-pdf's of originele bestanden, en verplaatst of hernoemt een kopie wanneer de metadata in Paperless verandert: het blijft hetzelfde bestand, met zijn delingen, reacties en versies\n- Geeft elke Nextcloud-gebruiker de documenten die hij in Paperless bezit, en desgewenst ook die welke Paperless met hem deelt, via de ene verbinding van de beheerder (optioneel eigendom per gebruiker)\n- Laat de beheerder sommige gebruikers alleen de documenten met hun labels van Paperless geven, in een eigen archief, terwijl alle anderen zien wat ze eerder zagen\n- Wacht met documenten in de inbox van Paperless tot ze afgerond zijn, laat documenten met een uitgesloten label weg, of spiegelt alleen de documenten met de labels die je kiest\n- Toont de labels van Paperless als Nextcloud-labels op de kopieën, zodat Bestanden het archief erop filtert en doorzoekt\n- Schrijft desgewenst metadata naast het archief: een JSON-bestand per document, met zijn labels, notities en aangepaste velden, en een index.csv van het hele archief\n- Spiegelt de prullenbak van Paperless naar een eigen map en verwijdert lege archiefmappen na verplaatsingen en verwijderingen\n\n### Inbox en Bestanden\n\n- Importeert bestanden uit een inboxmap van Nextcloud in Paperless, desgewenst met een label voor elke submap, en verplaatst een mislukte import naar een foutmap, naast de reden\n- Verstuurt een bestand of een map vanuit het menu in Bestanden naar Paperless, voor een groep naar keuze, en opent het document van een gespiegelde kopie in Paperless\n- Verstuurt bestanden naar Paperless volgens regels van Flow, zoals elke pdf die een lid van een groep uploadt, met eigen labels\n- Toont boven elke map van de app in Bestanden een notitie die zegt wat de map doet, ook voor mensen die haar via een deling bereiken\n\n### Installatie en gebruik\n\n- Leidt met Aan de slag door de installatie, en maakt het account van de app in Paperless in één stap aan, met alleen de rechten die je functies nodig hebben\n- Delegeert de instellingen aan een groep, voor wie Paperless beheert maar geen beheerder van Nextcloud is\n- Draait via de eigen achtergrondtaken van Nextcloud met hervatbare toestand, en spiegelt een nieuw of gewijzigd document binnen seconden wanneer een workflow van Paperless de webhook aanroept, beschermd door een geheim\n- Meldt op de instellingenpagina wat elke run en proefrun heeft gewijzigd, fouten eerst, en in de activiteitenstroom wat elke run heeft gewijzigd, met links naar de bestanden\n- Waarschuwt de beheerders wanneer het spiegelen blijft mislukken, met installatiecontroles onder Beheer en een status-API voor monitors zoals Uptime Kuma of Home Assistant\n- Biedt `occ`-opdrachten voor scripts en monitoring: een run, een proefrun, de status en opnieuw geschreven kopieën, met JSON-uitvoer\n- Volgt de taal van Nextcloud in het Engels, Duits (informeel en formeel), Frans, Spaans, Nederlands, Vereenvoudigd Chinees en Traditioneel Chinees\n- Is [in een paar minuten uit te proberen](https://dennis-otto.github.io/paperless-sync/#try-it) met een demo in Docker, die Nextcloud en Paperless-ngx start met een verzonnen huishoudarchief\n\n### Standaard veilig\n\nSynchronisatie staat uit tot een beheerder de configuratie voltooit en valideert. Definitief verwijderen moet uitdrukkelijk worden ingeschakeld en kan worden beschermd door meerdere bevestigingen dat een document ontbreekt. Een proefrun toont wijzigingen vooraf zonder bestanden te wijzigen.\n\nHet Paperless-API-token wordt op de server opgeslagen in de credentials manager van Nextcloud en nooit naar de browser teruggestuurd. De app werkt rechtstreeks via de bestandssysteem-API van Nextcloud, dus er is geen Nextcloud-wachtwoord of WebDAV-wachtwoord nodig. Een Paperless in je lokale netwerk, zoals `http://paperless:8000`, werkt zonder dat de bescherming van Nextcloud tegen server-side request forgery voor de hele server uit moet.\n\n### Vereisten\n\n- Nextcloud 33 tot 35 met betrouwbare cron-achtergrondtaken\n- Een bereikbare Paperless-ngx-instantie, versie 2.16 of nieuwer, inclusief 3.x, met API-toegang\n- Een Paperless-account voor de app, geen superuser, met alleen de rechten die de ingeschakelde functies nodig hebben, dat de instellingen voor je kunnen aanmaken\n\nPaperless Sync staat los van [Paperless Unified Search](https://apps.nextcloud.com/apps/paperless_unified_search). Beide apps begrijpen stabiele documentmarkeringen zoals `[P123]` en kunnen apart worden geïnstalleerd.\n\nDe documentatie is er in het [Engels](https://dennis-otto.github.io/paperless-sync/) en het [Duits](https://dennis-otto.github.io/paperless-sync/de/)."
       },
       "de": {
         "name": "Paperless Sync",
@@ -101807,29 +101832,29 @@
     "issueTracker": "https://github.com/martinhammer/tickbuddy",
     "website": "https://tickbuddy.app",
     "created": "2026-05-15T09:21:26.779946Z",
-    "lastModified": "2026-11-22T09:06:16.179253Z",
+    "lastModified": "2026-11-28T13:13:20.603369Z",
     "releases": [
       {
-        "version": "3.2.0",
+        "version": "3.2.1",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=33.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/martinhammer/tickbuddy/releases/download/v3.2.0/tickbuddy-v3.2.0.tar.gz",
-        "created": "2026-11-22T09:06:16.169877Z",
+        "download": "https://github.com/martinhammer/tickbuddy/releases/download/v3.2.1/tickbuddy-v3.2.1.tar.gz",
+        "created": "2026-11-28T13:13:20.576281Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-11-22T09:06:16.213948Z",
+        "lastModified": "2026-11-28T13:13:20.637418Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=33 <=36",
-        "signature": "VHpaIIuhneKQBt2aqDuRXcGd6bXaN7GsJEx8sKnYPlrrkpAonwk7GYHCSsKS/mIAak009G01y0/ox2WF+mdfh6OB2HlunLUJ+stqh8i78VD+duci98Q4Tx0KPO+PS2tMxeaerhPd9SXfZkLzXrHhnj+CNhUKfbPKo71I987ofELu2fSwls2TkquMTxFIGSzNHX3kdMfGLaAm1OZAIY3K0eFXGt9genwRQnk1ebZLp+9oiv3a3LrmVugvzGikJsYVlrwkubpZdF8oot4s7btFW1xrAt4NpakQphyRoFBb7gcgmoqsj8EY3MAU2pf9GBvoUcldKRVfplBYOBADcEQbqsf9ev4Av3AywwD/7HatGF+swkZ5VFl5RbWkCPe9982sCrFT3WerV1uic6ee1NQ0DggfimqOLqex4oXCoZ5hViXuL5scewvkV9CDiJwlfXn+zFCr671j9L1DsQmqcOB5PKPdvZdXbYlaO5e1cSfEs/tM+ExFBsiZvJVBMYJ+iEK7Ac8K1s9v7tTWE5RiTSqR98lf2JHgDM/kMuOMJqHLv6d0J/N4+RNp9xGitYfuqzelA/I5OgxCzVY9/n4ap1BOtP1WHDUcfSmmOafeSsXucamU0iw07v8xlZGViuHCsd+aIFQzpKB9CgkzhD3/W2bUjqUOdOq57RX7CeX16gyHEIw=",
+        "signature": "XvWzfFe9XCR5B+RYg8gkxQR71D15Pip7fOpbAd5aiBAh/pmvQ+BB0IgVcDd3vJKn3RB50gYovwucTj9+50Q7ZvZcZOwJrD+9YJCDs6i5jriJUv6c+7mkt51Kc1P/0/PPgRBW9h5EwoBrBpRiwCUMTKucPt0zdqX3oOzDbv5d26YVxvwhwX6Hg3P4/FypJm18Lm5+/Y+hv5gLcp/uMbCWGDlo/ZFepfWSdSGnUHo9aDw1uIJ2TyQ3mV+uG4UIOzmLOg6WDRLvrg85vQ0f8IypGuX07eQBfwjzMEzpsHbrn7OgtKo+xN7cP71wIL8uFznTZ1LnR03orYr/gsD2EUGhIPv8tGgk9SC9DLeRcTJ/iNE7no7MDIMZJuXlPISzU39Y49FkGr0/muqwSA3XqCisf4vYz19UYsI4dlpkxVAAiiP51/y3SED26qyUjioCWm6/6FX2BjzCrRwcEeNlTqvGilNyvu/12wuAjwaAL8L199FQVO4kpUnTuTHyGVhAlndYTgdpZkAOIkUOyBtnTRxfp00kCjKaczck+yRaut1hmCJc36y53St30SWBPzh7gQQrwWaxQ4Zj8duXwlMN2hO8g9B5OQDXnaK2Zyj2WGVVeg1UK+M4+w+SW/kU0pl1sVm4rXb2ACF4Lhq+CPH0ujVEj/ziPDkWi8NKi1+KpvAxZOY=",
         "translations": {
           "en": {
-            "changelog": "### Added\n- Number tracks: a numeric entry with an optional unit, 0 to 3 decimal places, and optionally negative values\n- Choice tracks: select an option from a user-defined list\n- Both new types on Today, Journal, dashboard widget, Analytics (as days with an entry for now), export/import\n- API: track types `number` and `choice`, with `unit`, `decimalPlaces`, `allowNegative`, `options` and `orderedScale` on every track; `POST /api/ticks/set` sets and clears their days; `PUT /api/tracks/{id}/options/{value}` renames an option (flags `numberTracks`, `choiceTracks`)\n- API: `includeAllTypes` on `GET /api/tracks`, `/api/ticks`, `/api/notes`, `/api/stats` and the reorder response; without it, older clients see only Yes/No and Counter tracks\n- Public links tick Number and Choice tracks via a `value` parameter\n\n### Notes\n- Downgrading Tickbuddy once Number or Choice tracks exist is not supported: an older version would read them as counters. An older version refuses to import an export holding them."
+            "changelog": ""
           }
         },
         "signatureDigest": "sha512"
@@ -109099,29 +109124,29 @@
     "issueTracker": "https://github.com/zorn-v/nextcloud-social-login/issues",
     "website": "https://github.com/zorn-v/nextcloud-social-login",
     "created": "2018-04-12T08:32:26.985997Z",
-    "lastModified": "2026-11-25T16:57:25.557299Z",
+    "lastModified": "2026-11-29T02:32:33.007534Z",
     "releases": [
       {
-        "version": "6.6.4",
+        "version": "6.7.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=29.0.0 <100.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/zorn-v/nextcloud-social-login/releases/download/v6.6.4/release.tar.gz",
-        "created": "2026-11-25T16:57:25.552612Z",
+        "download": "https://github.com/zorn-v/nextcloud-social-login/releases/download/v6.7.0/release.tar.gz",
+        "created": "2026-11-29T02:32:32.999783Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-25T16:57:25.615855Z",
+        "lastModified": "2026-11-29T02:32:33.062906Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=29 <=99",
-        "signature": "HFkzqXlb3x/KVX9qrc1PaDskv60zV4+7VF/gMTZa2mJuS+fCkp+CPrWz8yN3LTekdNk6JoAJxmU1cyhCAEtdD7IO3zvIwFnHJ7jVd0gZIPJsZtaHjDTMVdwM26i0Vs+Eu6O4dZG68cJlLt/DXcKbo1okIFXC3bX2I5VeXu087ihJ1U4xHsBCUhFRz0TqFnq3s3r137evNPyYlYl/Jv7FNlBbr6HUMHPg+GRn/XoSNseeKutjWWeJt5/CFx+hMrrU0Tp8kxgXhJB+sD0CmnTayh+xUJsmtF2eUJ1OBzywPEsq4lNLf6VCi/cSlcX2Wq5G+jmcFnNbknnjz/1/mBR5HWHg5PPdL3J79mCG8a9PNuB9sWD1Dw93v7eWA9nNDvuU8KM2AGlmch/UD34F+IhuetlM4VNN6Snhmjdysz83yy1w2E7gwCgKy1MAOygoHlgvC3c1pUjYNkv4LV1eoh1WYyxijA4oqML1A+OVdvMdkfIQr5EsZtBe8pQShBPg6EvgqjFZ9CyG1dCRiVXY8B+sdY7GQ7inDNgpmDbSeqm2vR3pzhrKbXK2Egzu4ANvrLKpdO9Jjwe4fND644bQ9j46B2CTOg71fwg/VqCk5xnq7eMFDrbMhAUNzkd5yV07Edg75zrsmfPXtEKt7A8VESL9Ly4isS/uQaHW+7ABD9uE2M4=",
+        "signature": "OP7iSI3KMYIV5FpuOouiCKP9aBhIb69F2CY7LRuun3MreSKlHQm1/6oEURTH/mOQZII1YBVbO2UTCWxIHsTxKaQ7xlfQmEXtjMRdTRU7Ek1Y3MpDBNN9cD00RMRuh+tI636XpIVCu0f0aFNz2jACGUt7VokChizySuN/1bp1D3CFdLJgLOov53EbZ+mvtDeym6gqQfjfdzNz9u1tuMVutGHUp5f3BDxn4ktHk9/XNuzuBfKC4lWWc+jughY9Ln0OcwFe0UrGjTfA9DBZG06nzlDhdrWxHlF9lZaCy3LcFsSJkjcefUHNUmFlwMCHEOgT8CYnuRgtCxLuP71SLeO6729RGBAYEtIFmtSBuqqkurAGmJFOUcKXZc4OBTrgcRTBfSoRbT3/mPhZS6aNcbZ+SYKt172BDpot+9Rgs6gE/Rvn0eo32j4DJycWrGXUgzEa+K/VpSMGNhmI0bNiZuhIvdbZ60fVzY78rzVlkyC4J1EF1LHFfrLUJeBySct6mJeFwzB4lulX2YnuKv3ImAH4qWvuH3+/6EyXAe3vrvI4hrqxI3Wo3Y05UFMETGV6vIIjE1nCeqgZsbPUv6mxPUGaHNmnmo0UVaO+ln1BrzobUaDGCFduOFalegdfpXHcOonUOr2Y8LN0ROdIduvjAgv/YOYOJtnyu1xUJQcv3elxyrI=",
         "translations": {
           "en": {
-            "changelog": "- Add output in release.sh\n- Some output in release.sh\n- Exit on curl error in release.sh\n- Echo github response if can not get upload url\n- Bump v6.6.4\n- Clear session storage on LoginException"
+            "changelog": "- Bump v6.7.0\n- Allow map to disabled group for disable users via sso provider\n- Fix createDisabledUsers for custom providers\n- Error details on get release upload url fail\n- Fix release.sh"
           }
         },
         "signatureDigest": "sha512"
@@ -109562,10 +109587,10 @@
     "issueTracker": "https://github.com/major-mayer/imageConverter/issues",
     "website": "",
     "created": "2020-04-07T20:35:18.067909Z",
-    "lastModified": "2026-11-15T21:43:45.872297Z",
+    "lastModified": "2026-11-28T13:59:16.200090Z",
     "releases": [
       {
-        "version": "3.0.1",
+        "version": "3.0.2",
         "phpExtensions": [
           {
             "id": "imagick",
@@ -109578,16 +109603,16 @@
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=35.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/major-mayer/imageconverter/releases/download/v.3.0.1/imageconverter.tar.gz",
-        "created": "2026-11-15T21:43:45.865438Z",
+        "download": "https://github.com/major-mayer/imageconverter/releases/download/v.3.0.2/imageconverter.tar.gz",
+        "created": "2026-11-28T13:59:16.191299Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-15T21:43:45.913224Z",
+        "lastModified": "2026-11-28T13:59:16.248244Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=35 <=35",
-        "signature": "Zxmez83gHFoczvE9+FA/VYcBcUVPsf2O9xidyQ+4q7YxwMhWRVamM5jXdmuBzozW\nmjrNMyWLo11TA8DHzkKvr31H9WCKJac/wDNi39dAOfWwC8B/1uVOkgYGjjegl7zj\nzqAuQ8vUz0yy3xPKcXih04erj94HGI0F7/IU0TG/XRGC3Ow7b+tt6NJusskuaTyt\n4vs7S3E5+wkM4xifE1eAe3fWdWPKDGQbq0QXZu7XTNSFdfQfY8WzbCkA4+CqHjCN\ntnrbYtG/WfFjhBzcrfvHT9JrWkqXSGhVz41FuMqHhkj5aGRjm1ytjFliWT4id/Ob\nGiDW0iKKw84JgiNjiYpVulYGQWAp6dk87TOzi2PS41acAXCmxAsFEWqkkJqQSmM1\ng8my+DBMv5yrKLTsApZm9pNRt9lSdRBIwbNX68YlrQ5foDRq7ljnmcV1QQi/axFM\nHMU8pABI2VsQn2ngXl2fIAObl+pSMAwhqMAs9TrfQLs4h//alatzXhkqNWmKw0hb\nS7cnz9w1Gs/QHLbOoQz6tQoNTUtLOr6KKZ2MbjuD3frNt8iNfisbBBmIfOtsuC8t\n+IB1vbcFqsQlHZYHcpZm9H2FrNv0picvbCG0YUK6LsbaUAKBR/g/sJ3nJwWfgs5t\ne4hdGCKZW/pd2MKeDaWVYnrX33xS+wkKCyA2zGCybj0=",
+        "signature": "FcuY1w5gcz07E5iU8PtC5pHtL/fYDVTWtfLLSAGlUkkbsjP4NKBkJ10IX8fUobc+\nlnp1HkQagXfag7r8ZOHo8rAkB12vNmKBhzhFh0furnL2uVgz4ApvBIcmzQRjPGG8\nJUXoVX0UXSuK2pUUsPBVHjHXh+tAPtvdEk6tG/kzltcADHg5FhSgMzfgraE8OyyK\nzav4rd9byhKE4JI8Q25Efl93JFpPMtQZNChNpdmoYwdnJbT1p37gK1lou8+l4JKW\nAVYAo/KB8+LRyeoQlVZuEWtQ9aGbxaIKYeJhID18iO1DeasyFDhxmrRe80V8pmda\ne1wqJ+oCNwjBPB+gWASDxp0GssQcKDVAEf9jNIZzOaaCddc5+at8NijRs/1R7RsH\nBeCS97TartsTtjeBOjkHMm8L62uhACG8LxAZ+mvsHbvdHCCOTnvjhhMbnN8kHKZj\nreNUKQhCp5CWMCJGjXCkcng0yWcOaiq/L7iDfa+JBHtmzHlwCPZhF5kMwwI9BeBj\n0WFWDAzKV6huM9ASCAkMZecLZoTsMMIcHMBBb8Y/mie2vcg7LU+ceZrS48Nolc3d\n7smApRBCGyi0fQ1l1af7SnscR+I4Eh2VGEimwt8DWY+MBjPdyac5AAP6h4jyb9ck\nhR05mTE1eDrUyZb6aACzjtB+LiTaccQUZVCYTPm/Egs=",
         "translations": {
           "en": {
             "changelog": ""
@@ -110043,9 +110068,9 @@
     "videos": [],
     "translations": {
       "en": {
-        "name": "HEIC/HEIF Image Converter",
+        "name": "Image Converter",
         "summary": "Converts your images to different formats",
-        "description": "# HEIC/HEIF Image Converter\n\nConvert images to other formats with the power of ImageMagick and the PHP Imagick extension.\n\n## ✨ Features\n\n- **📦 Flexible conversion**: Convert your photos and images to common formats such as JPEG, PNG, WEBP, AVIF, JXL, and HEIC.\n- **⚙️ ImageMagick-based**: Uses the installed ImageMagick engine and PHP Imagick bindings for reliable processing.\n- **🧩 Compatibility-aware**: Supported formats depend on the version and features of your ImageMagick installation.\n\n## Notes\n> Requires ImageMagick with support for your desired formats and the PHP Imagick extension enabled. \nCheck the GitHub project for setup details and compatibility notes."
+        "description": "# Image Converter\n\nConvert images to other formats with the power of ImageMagick and the PHP Imagick extension.\n\n## ✨ Features\n\n- **📦 Flexible conversion**: Convert your photos and images to common formats such as JPEG, PNG, WEBP, AVIF, JXL, and HEIC.\n- **⚙️ ImageMagick-based**: Uses the installed ImageMagick engine and PHP Imagick bindings for reliable processing.\n- **🧩 Compatibility-aware**: Supported formats depend on the version and features of your ImageMagick installation.\n\n## Notes\n> Requires ImageMagick with support for your desired formats and the PHP Imagick extension enabled. \nCheck the GitHub project for setup details and compatibility notes."
       }
     },
     "isFeatured": false,
@@ -122111,35 +122136,39 @@
     "issueTracker": "https://github.com/Azure-Informatique/nextcloud-azure-theme/issues",
     "website": "https://github.com/Azure-Informatique/nextcloud-azure-theme",
     "created": "2026-11-26T13:07:05.520237Z",
-    "lastModified": "2026-11-27T21:07:43.472808Z",
+    "lastModified": "2026-11-28T17:50:13.595863Z",
     "releases": [
       {
-        "version": "1.1.4",
+        "version": "1.1.5",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.2.0 <8.6.0",
         "platformVersionSpec": ">=34.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/Azure-Informatique/nextcloud-azure-theme/releases/download/v1.1.4/azure_theme-1.1.4.tar.gz",
-        "created": "2026-11-27T21:07:43.467010Z",
+        "download": "https://github.com/Azure-Informatique/nextcloud-azure-theme/releases/download/v1.1.5/azure_theme-1.1.5.tar.gz",
+        "created": "2026-11-28T17:50:13.590444Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-11-27T21:07:43.512236Z",
+        "lastModified": "2026-11-28T17:50:13.632758Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2 <=8.5",
         "rawPlatformVersionSpec": ">=34 <=36",
-        "signature": "t8bD+B77jkuFUPdq9RIeQ8+Ce0248kbOHksJ7884I0oxdlON2LrGJr1/NlWlAyVJnPWUOBuAiBXGGmtF1HFDeYuBjRPAdgN2RI4AQQzTiTM9g95aMg8SkdyUyeY63IS8Nd6d621bbPJFNr+81045OFpvGgbSlZH4JUUvRJb7eBVJ5VQzf/RUuYhI9/7Jy49mudkOYZkKDSjGMjnsUOPOt6lmGgHDwoMv8SaK08wHNKAo6pQW6AxiyDOdHYsMqPtjs/eJytbiKTe87NFCgoxMCr9Sk/13Y2sQKGCbpu6SVZOdB9baiesLxE6kSLHWZWIxYL9gD/kLYL9NcCJu6FJq2Ve/m0CoC1GGvVXa687PE/62tT6GmU+ixeTHT96wNhX6VMZaEXqr4RA3FwFxNsX7JDKaDR8zcYPu83j8qx0ZIqgbWpKUou40kdQXFBPBLwgI75LtxGw0NDolcFDpBNRwHMeagcJc5pIYmk8XveaRddRa9zDnqa57iy33oqBHmKPKRVfg70YAUiyzCgvGeM4P+q1NXL0GAYXCAJjlFrdDgbY+KEJ4m2ZokXUfl6uWFvP5ORuOFCY9hcYY2PE8NhmmzjC+MuiwgQHWPlYfobCDYD+T1Dy8smpKPXyX/E+R3IOBNgaIzxGEgo6hRc8z6BCJHmhSgd47a6CIiZtdtC46Fz4=",
+        "signature": "wgMr8mtr695oNuNKQRNiRt0EUHCFIKYVPmdyAPt9MOQaav17W3fvyBEUea1r2TAx5afCsTgDeMGjvrSSAhogWCfcieyQ5/VKeI8WmNI2RbwA1hB0WIqw5QAYAYameNBZPnuo2jRFyXKbZtxqU5tcKnXEJtFOhSCCkxhl8r1g/vJGREExG3c4qiGfjq6E1hQroPtBRxNrqzmmBURS+o8MkhPkKk3mcNNeXlVpLqL1PwYqD9+pBwzhJRafoDofLiiVKK0EzA2aw+sgT2sy2ggDqg5FxZwopxYQhRYojJ/MV1KCgRehoeQcZIE8m0ZoiCBwd4Xy5ME0xxVHz2E9Bve4ynWyRCnX+masxfZ9vKuO66WcSG0eDGE9zp1W2SuEBb2XzNicqHBxx57ZhpIsy7o/BIy+HmeRPSCsSKz2SClQPkHTomfdSOzbgEgxpRZ4/CNUDwQGdAwebo+PphbHXxoDH7MaEg2rtHJIwxO00PJgdUBa47WpSkmj/Uu0bYhe+pGKMYIUG0GnDFdUuT3XDDctr3uFMfX5ueWV0vQdE4wvBoQNlbphtyV80cHwayDXlhMvYgn9VYmKhpawa+0qQC0GtrdzfKjfT14Z1BLIqVmRVH+wobs9l9hiZnTVE5tJzip2TuvBZdTn9t2J408HRjY6mw6qa7k9611o7Obd/kFr9Z8=",
         "translations": {
           "en": {
-            "changelog": "### Corrections\n- **Tâches, fiche d'une tâche** : l'indication « Sélectionner un statut » n'apparaissait pas quand aucune valeur n'était encore choisie — le champ qui la porte était rétréci à zéro pixel par le thème ; il reprend sa largeur (elle était intacte sans le thème). Les listes qui affichent déjà une valeur ne changent pas.\n- **Talk, nouvelle conversation au téléphone** : dans la fenêtre de création, les deux choix (conversation publique ou privée) débordaient de la fenêtre vers la droite de 32 à 35 px ; ils s'empilent désormais l'un au-dessus de l'autre et tiennent dans l'écran.\n- **Talk au téléphone, actions sur un message** : la rangée de boutons qui apparaît au survol ou à l'appui débordait de l'écran à droite (le troisième bouton était coupé) ; ses boutons reviennent à la taille de Nextcloud au téléphone (24 px) et la rangée tient entièrement dans l'écran. La conversation au repos ne change pas, et le décalage de la liste qui survenait à l'ouverture du menu des actions disparaît.\n- **Contacts au téléphone, croix d'effacement** : la croix qui efface une valeur (téléphone, adresse…) offrait une zone tactile de 18 px de côté ; elle monte à 24 px, sans occuper davantage de place à l'écran.\n- **Notes, liste des notes** : chaque ligne ne pouvait être saisie que sur la bande de son texte (20 px de haut) ; la zone qui réagit au doigt couvre désormais toute la ligne, sans changer son aspect.\n- **Tableau de bord (Nextcloud 35), fenêtre de statut** : le champ « Effacer le statut après » était écrasé à 18 px de haut (34 px sans le thème) ; il reprend la hauteur des autres champs.\n- **Réglages, chevrons et croix des listes déroulantes au téléphone** (Langue et paramètres régionaux, fiche Tâches…) : leur zone tactile passe de 20 à 24 px, l'aspect à l'écran ne change pas (la marge compense).\n- **Réglages d'administration, Équipes (Nextcloud 35) au téléphone** : les en-têtes de tri des colonnes offrent une zone tactile de 24 px de haut, au lieu de 20, sans changer l'aspect de la ligne.\n- **Réglages d'administration, audit des partages en sombre** : l'icône de la carte « Total » retrouvait un contraste suffisant (elle passait sous le seuil de lisibilité des éléments d'interface en thème sombre).\n\n### Présentation du projet\n- **Fiche de l'app (App Store)** : huit captures en PNG (le magasin d'applications ne sert pas les captures WebP) — aperçu clair, aperçu sombre, Fichiers, Agenda, Talk, tableau de bord, téléphone et page de connexion.\n\n### Non-régression, sécurité et performances\n- **Sécurité** : seules des feuilles de style changent ; aucun code PHP, JavaScript ou gabarit modifié, aucune dépendance ajoutée, aucune ressource externe. Psalm (y compris l'analyse des flux de données) et gitleaks : aucun signalement.\n- **CSS compilé** comparé au paquet 1.1.3 règle par règle : seules les règles des corrections ci-dessus changent ; le script d'accompagnement du thème est inchangé octet par octet.\n- **Parcours complet 1.1.3 / 1.1.4 comparé au pixel sur Nextcloud 34 et 35** (4802 paires d'écrans : toutes les applications du parcours d'audit, ordinateur, tablette et téléphone tactile, clair et sombre) : aucun écart en dehors des éléments corrigés, aucune régression ; les 234 écarts relevés sont cantonnés aux zones des correctifs.\n- **Performances mesurées sur Nextcloud 34** (12 passes alternées 1.1.3 / 1.1.4, 264 mesures, 11 écrans en ordinateur et téléphone) : aucune plage de mesures en défaveur de la 1.1.4 ; quatre plages vont dans son sens (jusqu'à 9,9 % plus vite vers l'élément utile).\n- **Feuilles de style plus légères** : les règles dupliquées du menu des listes déroulantes, émises jusqu'ici une fois par feuille de réglages, ne sont plus produites qu'une fois (158 Ko de CSS en moins)."
+            "changelog": "### Corrections\n- **Sites externes, fenêtre « Configurer le site »** et **Stockages externes, fenêtre « Ajouter un stockage »** : les champs étaient collés au bord gauche de la fenêtre alors que le titre et les boutons avaient une marge. Contenu et boutons sont désormais alignés sur le titre, à 16 px de chaque bord. Dans « Ajouter un stockage », le libellé du premier champ ne chevauche plus le filet sous le titre. Ordinateur et téléphone.\n- **Tableau de bord au téléphone** : le statut et la météo étaient sur une même ligne, et une météo au libellé long débordait de l'écran à droite. Ils sont de nouveau l'un sous l'autre, centrés ; un libellé très long se termine par « … ». Rien ne change sur ordinateur.\n- **Sélecteur de fichiers en thème sombre** (Assistant, Fichiers › Déplacer ou copier…) : le « + » du bouton « Nouveau » était noir sur le bleu du bouton ; il est blanc, comme le texte, dans les deux thèmes.\n- **Agenda, éditeur complet d'un événement (« Plus de détails »)** sur ordinateur : la croix de fermeture touchait presque le coin arrondi de la fenêtre, ce qui se voyait surtout au survol. Elle est placée comme dans les autres fenêtres (10 px du haut, 16 px de la droite). Rien ne change au téléphone, où l'éditeur est en plein écran.\n- **Contacts, en-tête de la fiche** : en modification, le bloc Nom / Fonction / Société était 13 px plus haut que le centre de l'avatar, à cause d'une zone d'actions vide sous les champs. Cette zone est masquée quand elle ne contient aucune action : le bloc est centré sur l'avatar, en modification comme pour un contact sans e-mail ni téléphone. Ordinateur et téléphone.\n- **Fichiers, onglet Partage en thème sombre** : dans les pastilles bleues « Lien interne » et « Créer un lien de partage public » (puis « Lien de partage »), le dessin de l'icône était noir. Il est blanc, comme en thème clair, grâce à la variante d'origine fournie par Nextcloud. La pastille grise « Autres utilisateurs ayant accès » ne change pas.\n- **LibreSign, listes de révocation des certificats** : les avatars de la première colonne étaient coupés à droite. La cellule retrouve la marge prévue par LibreSign (défaut de l'app, présent sans le thème) et l'avatar y est centré.\n- **Réglages d'administration, Flux** : dans les cartes des flux disponibles, l'icône était collée en haut de la carte (13 px) mais à 32 px de son titre. Les marges sont équilibrées (20 px au-dessus, 12 px jusqu'au titre, 16 px sur les côtés et en bas), identiques pour toutes les cartes, y compris « Plus de flux » ; même chose dans les réglages personnels.\n- **Réglages personnels, Disponibilités** : chaque créneau empilait l'heure de début, « à », l'heure de fin et la corbeille sur quatre lignes. Un créneau tient maintenant sur une ligne : le jour à gauche, puis « [début] à [fin] [corbeille] », et le « + » à droite (hauteur d'un jour : 157 → 60 px sur ordinateur, 241 → 121 px au téléphone). Au téléphone, les deux champs se partagent la largeur, sans débordement à 360 px, et la corbeille garde sa cible tactile de 44 px. Le bloc **Absence** occupe toute la largeur de la carte (600 px auparavant).\n\n### Non-régression, sécurité et performances\n- **Sécurité** : seules des feuilles de style changent ; aucun code PHP, JavaScript ou gabarit modifié, aucune dépendance ajoutée, aucune ressource externe. Le script d'accompagnement du thème est régénéré par la compilation avec une seule condition de plus (la fenêtre des Sites et Stockages externes). Psalm (y compris l'analyse des flux de données) et gitleaks : aucun signalement.\n- **CSS compilé** comparé au paquet 1.1.4 règle par règle : seules les règles des corrections ci-dessus changent, dans les feuilles des écrans concernés.\n- **Non-régression au pixel sur Nextcloud 34 et 35** (ordinateur et téléphone tactile, clair et sombre), 1.1.4 et 1.1.5 comparées dans les mêmes conditions : les écrans corrigés ne changent que dans les zones visées, et les écrans voisins (autres fenêtres, pages sans fenêtre, tableau de bord sur ordinateur, autres vues de LibreSign, flux configurés, fiche de contact en lecture, onglet Partage en clair) sont identiques.\n- **Performances** mesurées en passes alternées 1.1.4 / 1.1.5 sur Nextcloud 34 et 35 (tableau de bord au téléphone, Disponibilités, Flux, Contacts, Fichiers) : aucune mesure en défaveur de la 1.1.5."
           }
         },
         "signatureDigest": "sha512"
       }
     ],
     "screenshots": [
+      {
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0F6dXJlLUluZm9ybWF0aXF1ZS9uZXh0Y2xvdWQtYXp1cmUtdGhlbWUvdjEuMS40L2RvY3MvaW1hZ2VzL3NvY2lhbC1wcmV2aWV3LnBuZw==",
+        "smallThumbnail": ""
+      },
       {
         "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0F6dXJlLUluZm9ybWF0aXF1ZS9uZXh0Y2xvdWQtYXp1cmUtdGhlbWUvdjEuMS40L2RvY3MvaW1hZ2VzL3N0b3JlL2FwZXJjdS1lbi1jbGFpci5wbmc=",
         "smallThumbnail": ""
@@ -128618,29 +128647,29 @@
     "issueTracker": "https://github.com/ktec-nc-apps/RegiBase/issues",
     "website": "https://github.com/ktec-nc-apps/RegiBase",
     "created": "2026-07-15T10:53:01.960179Z",
-    "lastModified": "2026-11-27T15:16:25.295321Z",
+    "lastModified": "2026-11-29T05:04:02.323487Z",
     "releases": [
       {
-        "version": "0.24.1",
+        "version": "0.25.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=30.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/ktec-nc-apps/RegiBase/releases/download/v0.24.1/regibase-0.24.1.tar.gz",
-        "created": "2026-11-27T15:16:25.278165Z",
+        "download": "https://github.com/ktec-nc-apps/RegiBase/releases/download/v0.25.0/regibase-0.25.0.tar.gz",
+        "created": "2026-11-29T05:04:02.309738Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-27T15:16:25.344434Z",
+        "lastModified": "2026-11-29T05:04:02.370345Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=30 <=35",
-        "signature": "cMxRvnnzUDL8ORTUtqQbbG48HOk6JJx5p/ndMrBAq9L4YgUACghf+SqCCTWC2nAgKBsDHxqhiGk8rWsJI/rjI5Ht/NKKEbbfx+pReNeYu9jJ/OWJJ3WdlViFXooUeKBowTn+EmePeTH498OzV4NUNXTuOMLdQWvOFfjoH1q/AEj8C5noJRQrTj31wuXD/yWQnwEMIE3pRs+HFR5iMGiDVXbf4CDn4P37ne5C6n4kBh4sPDdNO8NyaEwDg4bSCR2RJB5ic68GRIk+Nk48IlJi2At0lveLDnK6UR4jb1PSr3EwOmtxHNedWxEalyXc23ApOGkYEcJgDx71+yCv0y+zCp4fJqpcwDDinl+tvYr+fQN2JXxneV0HGsHFu4FOCnWVtHI51yx0qLOaKqqNvNsiKJd0lcIkHrfU/S3slkfK/LrZJ9ZsrIb4AVhuhAIPfN+q4KPlHxlxaD1oE/1MUjAzO96o3eKfBtHBA35Pgmb3A6DnQSN6b6Q07JW0er7YVJzmPmX2WE7dJ3KYN5ThyDbdC1Pq/sdRFC2nqfGUBTsF//O+Qc25ZXoOn6F2l9GZ59AP8aw2WmKAa+fKLznGOctfhHIeE5iBVseL3dOxv1/ReueTIIgFqZKbQEZxIfVwnLSmCokM/+82CJGSQOtv53vCsyQBXsiS1AzXCTxDJywYBgI=",
+        "signature": "kroVk2FJ6ppEoqg5lRBNnv6cpB2UOgEYIch6W3f17JtBPASE64suO43md0xe+kay+YnXo/8hrpvuHAgVpX7NuwEJ4zJvStwglJvM/L/rTbhhRY1MBUnIwR1uMuREp1CdRYBCw2TyorSqstLfrgKSezNr9zEKnyibofpmXTrgq2fIL488A6JB7t6vnoKAPzZxHiBqd7p2uMw6tzV4b6+M2svWcyV3HwjoSpOir2F7YQ9fY7U+U4OIZqRrrEXUbb7UoVH2CWXafEEsR7muwCdYJFNO0Av+PLwAUPtwzyprUyDxGa2DZvIy1a6GD6QMtmkpZqNM1pSo86+lyNy0mou8VcfSrD4E7fE0SV9DMScqI8ZS+3VS3+2Gt83qcPMZue03i6uXe9BPlw79riZawZqxvAtCYpIOMCpBaLrwdHZDGHaOH8IrliGehIOVE3NbFhBbxFErM4FXmE+vKQo0Tr34+kbaWcXlSCnn4w2b6iVmx2ggpifxIFITIh2kK2M144jY3rsJdYiOdZI51r1e+WQKIHmGg33SDON/tzFPCQIMnISwrWXaE+Gx6x89XRkdRKS1ZHaiHDTZ2NLj0GX5763McItTtQjcUpTMW/CxBBuQXEpF0BMfjXycuCf5km5V3oowvST4mg10LAqA4qkc/UuLeEJTTaRMSd4gp6naw9yeLUA=",
         "translations": {
           "en": {
-            "changelog": "Sync with a KeePass file, both ways.\n（KeePass のファイルとの双方向の同期に対応しました。）\n\n### Added\n\n- **Sync with KeePass file** (collection settings → \"🔁 Sync with KeePass file\"), next to the one-way refresh. It works the way KeePass's own \"Synchronize\" does: the changes made since the last sync go both ways — a change made in KeePass comes into RegiBase, a change made in RegiBase is written to the .kdbx in your Nextcloud, a record made in RegiBase becomes a new entry (in its group), an entry new in KeePass becomes a record. \"Compare\" shows each direction and the fields; \"Sync now\" does it.\n  （**KeePass のファイルと同期**（コレクションの設定 →「🔁 KeePass のファイルと同期」）。一方向の「更新」の隣にあります。KeePass 自身の「同期」と同じ考え方で、前回の同期以降の変更を双方向に反映します。KeePass での変更は RegiBase へ、RegiBase での変更は Nextcloud にある .kdbx へ書き込みます。RegiBase で作ったレコードは新しい項目に（そのグループに）、KeePass で増えた項目はレコードになります。「比べる」で向きごとの内容と欄を表示し、「同期する」で反映します。）\n- **Changed on both sides**: an entry changed in KeePass and in RegiBase since the last sync is listed with both times; the newer side is chosen, and you can choose the other. A value that only one side has is kept either way.\n  （**両方で変更されたもの**：前回の同期以降に KeePass と RegiBase の両方で変更された項目は、両方の日時と一緒に表示します。新しい側が選ばれていて、もう一方に変えられます。片方にしか無い値は、どちらを選んでも残ります。）\n- **Deletions only when ticked**: an entry deleted in KeePass (or moved to its recycle bin) and a record deleted in RegiBase are listed; the other side is deleted only if you tick it — a record goes the usual way (Undo works), an entry goes to KeePass's recycle bin.\n  （**削除はチェックしたときだけ**：KeePass で削除した（ごみ箱に移した）項目と、RegiBase で削除したレコードを表示し、チェックしたときだけ、もう一方でも削除します。レコードはいつもどおり（元に戻せます）、項目は KeePass のごみ箱に移します。）\n\n### Safety\n\n- The file is written only if it is still the version that was compared (ETag): when KeePass or another device changed it in the meantime, nothing is written and you are asked to compare again. Nextcloud keeps the previous version of the file.\n  （ファイルは、比べたときのバージョンのままの場合だけ書き込みます（ETag）。途中で KeePass やほかの端末が変更していたら、何も書き込まず、もう一度比べるよう表示します。ファイルの前のバージョンは Nextcloud に残ります。）\n- KeePass keeps the old version of every entry RegiBase changes in the entry's history; RegiBase keeps the old version of the record. What RegiBase does not show — attachments, the history, icons, other fields, the recycle bin — stays in the file as it was.\n  （RegiBase が変更した項目の前の内容は KeePass の履歴に、レコードの前の版は RegiBase に残ります。添付ファイル・履歴・アイコン・RegiBase に出ない欄・ごみ箱など、RegiBase が扱わないものは、ファイルにそのまま残ります。）\n- Everything happens in your browser, as before: the KeePass password and the passwords are never sent to the server, and RegiBase stores the secret fields encrypted. To tell what changed where, the collection remembers only the IDs and the times of the last sync, no values.\n  （これまでどおり、すべてブラウザーの中で行います。KeePass のパスワードも中のパスワードもサーバーには送らず、秘密の欄は暗号化して保存します。どちらで変更したかを見分けるために、コレクションが覚えるのは前回の同期の ID と日時だけで、値は覚えません。）\n- An entry imported with more custom field names than the import made fields for (over 40) has the rest in the record's notes as \"name: value\" lines; the sync gives them fields of their own and does not write those lines into KeePass's notes.\n  （追加の欄の種類が多すぎて（40 を超えて）、取り込みのときに「名前: 値」の行としてメモに入れた分は、同期のときに専用の欄に移し、その行を KeePass のメモに書き込むことはしません。）\n- One-time passwords are written back the way the entry keeps them (KeePass 2's `TimeOtp-*`, KeePassXC's `otp` or `TOTP Seed`); a new one is written the KeePass 2 way in a KeePass 2 file, as `otp` otherwise.\n  （ワンタイムパスワードは、その項目の形（KeePass 2 の `TimeOtp-*`、KeePassXC の `otp` や `TOTP Seed`）のまま書き戻します。新しく設定したものは、KeePass 2 のファイルでは KeePass 2 の形で、それ以外では `otp` で書き込みます。）\n\n### Tested with\n\n- KeePassXC 2.7.12 (KDBX 3.1 and 4) and KeePass 2.57: the synced file opens, shows the changes and computes the same one-time password codes; a change made there is seen as a change in KeePass only.\n  （KeePassXC 2.7.12（KDBX 3.1・4）と KeePass 2.57 で確認しました。同期したファイルが開け、変更が反映され、ワンタイムパスワードのコードも同じでした。向こうで変更すると「KeePass での変更」として扱われます。）\n- The new texts are in all 21 languages.\n  （新しい文言は、21 言語すべてに訳しました。）"
+            "changelog": "Shared memory for AI: templates, advice and a tool.\n（AI のメモリーの共有：テンプレート・助言・道具を追加しました。）\n\n### Added\n\n- **Templates \"🧠 AI memory\" and \"🔑 AI secrets\"**: every AI on every machine that can run commands (Claude Code, Codex CLI, Gemini CLI, …) reads and writes the same memory and secrets, kept in one place in your Nextcloud. You can read and correct them in the browser; a correction reaches every AI from then on. The secret values are encrypted with the master key before they are saved.\n  （**テンプレート「🧠 AI メモリー」「🔑 AI 秘密情報」**：コマンドを実行できる AI（Claude Code、Codex CLI、Gemini CLI など）が、どのマシンからでも、Nextcloud の 1 か所にある同じメモリーと秘密情報を読み書きします。人もブラウザーで読み、直せます。直した内容は次から全部の AI に伝わります。秘密の値は、マスターキーで暗号化してから保存します。）\n- **Advice before a template is used**: choosing an AI template first shows what to know (a Nextcloud user just for the AI, never your own master key, the index and the common rules to add first, an app password per environment) and a link to the guide; \"Create collection\" then makes it. Templates without advice are created at once, as before.\n  （**テンプレートを使う前の助言**：AI 用のテンプレートを選ぶと、まず知っておくべきこと（AI 専用の Nextcloud ユーザーを使う、自分のマスターキーは渡さない、最初に索引と共通のルールを作る、アプリパスワードは環境ごとに作る）と使い方へのリンクを表示し、「コレクションを作成」で作ります。助言の無いテンプレートは、これまでどおりすぐに作ります。）\n- **The tool `tools/ai/rb.mjs`** (Node 18 or later) for the AI: read the index, read, write, list and search memories, and read and write secrets, encrypted and decrypted on your side. Overwriting a memory keeps the text before as a version of the record, so a mistake can be put back.\n  （**道具 `tools/ai/rb.mjs`**（Node 18 以上）：索引を読む、メモリーの読み書き・一覧・検索、秘密情報の読み書き（暗号化と復号は手元で行います）。メモリーを上書きすると、前の本文がレコードのバージョンに残るので、間違えても戻せます。）\n- **Guide \"Using RegiBase with AI\"** in `docs/ai-guide/` (10 languages): setting up, the instructions to paste into `CLAUDE.md`, `AGENTS.md`, `GEMINI.md` and the like, how to write memories, and what to watch out for.\n  （**「AI での使い方」**（`docs/ai-guide/`、10 言語）：準備、`CLAUDE.md`・`AGENTS.md`・`GEMINI.md` などに貼る指示、メモリーの書き方、注意点。）\n- The new texts are in all 21 languages.\n  （新しい文言は、21 言語すべてに訳しました。）"
           }
         },
         "signatureDigest": "sha512"
@@ -128760,12 +128789,12 @@
       "ja": {
         "name": "RegiBase",
         "summary": "テンプレート、共有、暗号化、Tables 連携、多彩な表示形式に対応したパーソナルデータベース",
-        "description": "RegiBase は、クレジットカード、銀行口座、オンラインアカウント、会員情報、ライセンス、連絡先など、手元に残しておきたい情報を管理するための軽量なパーソナルデータベースです。\n\n項目は自由に設計でき、テンプレートから始めることもできます。レコードはリスト、表計算ソフトのようなテーブル（先頭列を固定）、カードで表示でき、各項目をどの表示に出すかも項目ごとに選べます。\n\nRegiBase は、Contacts、Tables、Files、Notes、Calendar といった他の Nextcloud アプリがインストールされていれば、それらと連携して動作します。\n\n主な機能：\n- 項目ごとに入力規則を設定できるフォーム。再利用できるテンプレートから作成できます\n- 自分で作ったテンプレートの保存と、標準テンプレートの編集（変更はユーザーごとに適用され、初期状態に戻せます）\n- コレクションの複製（レコードも含めるかを選べます）\n- Nextcloud のユーザーやグループとのコレクション共有（閲覧／編集／削除の 3 段階。共有パスワードの設定や秘匿項目の共有も可能）\n- 秘匿項目のクライアント側での暗号化（AES-GCM、任意）。キーや平文がサーバーに渡ることはありません\n- Nextcloud Tables 連携：テーブルを新しいコレクションとしてインポート、またはコレクションを新しい Tables のテーブルとしてエクスポート\n- CSV / JSON（Google パスワードマネージャーのエクスポートなど）や、Nextcloud Contacts（写真を含む）からのインポート\n- KeePass（.kdbx）や、ほかのパスワード管理ソフト（Bitwarden、LastPass、1Password、Dashlane、Proton Pass、Chrome、Firefox など）からのパスワードの取り込みと、コレクションの KeePass ファイルへの書き出し（ブラウザーの中で読み書きし、サーバーには送りません）\n- KeePass のファイルを Nextcloud に置いたまま、コレクションと双方向に同期（KeePass 自身の「同期」と同じ考え方。一方向の更新も可。KeePass の ID で対応づけ）。ワンタイムパスワードの欄に TOTP のコードを表示\n- Nextcloud Files や Notes からの画像・ファイルの添付\n- 日付の項目から Nextcloud Calendar へのリマインダー追加と、住所の地図表示（Google マップ／Yahoo!地図／OpenStreetMap／Apple マップ／Bing マップ。コレクションごとに選択可能）\n- コレクション間でのレコードの移動・複製・マージ\n- パスワードで保護された全データのバックアップと復元（AES-256 暗号化 ZIP）\n- occ によるコマンドライン操作：一覧表示、取得、エクスポート、検索（正規表現対応）、マスターキーの管理（設定／変更／削除）。秘匿項目の復号は、オプションを指定したときだけ行います\n- AI-Hub アプリを通じた AI アシスタント：開いているコレクションの横にチャットを表示し、質問に文章で答え、入力すべき内容を示します。秘匿項目の値を見ることはありません。AI-Hub がない場合は表示されません\n- 21 言語に対応（ポルトガル語はブラジル版とポルトガル版の両方）"
+        "description": "RegiBase は、クレジットカード、銀行口座、オンラインアカウント、会員情報、ライセンス、連絡先など、手元に残しておきたい情報を管理するための軽量なパーソナルデータベースです。\n\n項目は自由に設計でき、テンプレートから始めることもできます。レコードはリスト、表計算ソフトのようなテーブル（先頭列を固定）、カードで表示でき、各項目をどの表示に出すかも項目ごとに選べます。\n\nRegiBase は、Contacts、Tables、Files、Notes、Calendar といった他の Nextcloud アプリがインストールされていれば、それらと連携して動作します。\n\n主な機能：\n- 項目ごとに入力規則を設定できるフォーム。再利用できるテンプレートから作成できます\n- 自分で作ったテンプレートの保存と、標準テンプレートの編集（変更はユーザーごとに適用され、初期状態に戻せます）\n- コレクションの複製（レコードも含めるかを選べます）\n- Nextcloud のユーザーやグループとのコレクション共有（閲覧／編集／削除の 3 段階。共有パスワードの設定や秘匿項目の共有も可能）\n- 秘匿項目のクライアント側での暗号化（AES-GCM、任意）。キーや平文がサーバーに渡ることはありません\n- Nextcloud Tables 連携：テーブルを新しいコレクションとしてインポート、またはコレクションを新しい Tables のテーブルとしてエクスポート\n- CSV / JSON（Google パスワードマネージャーのエクスポートなど）や、Nextcloud Contacts（写真を含む）からのインポート\n- KeePass（.kdbx）や、ほかのパスワード管理ソフト（Bitwarden、LastPass、1Password、Dashlane、Proton Pass、Chrome、Firefox など）からのパスワードの取り込みと、コレクションの KeePass ファイルへの書き出し（ブラウザーの中で読み書きし、サーバーには送りません）\n- KeePass のファイルを Nextcloud に置いたまま、コレクションと双方向に同期（KeePass 自身の「同期」と同じ考え方。一方向の更新も可。KeePass の ID で対応づけ）。ワンタイムパスワードの欄に TOTP のコードを表示\n- AI のメモリーの共有：AI メモリーと AI 秘密情報のテンプレート。どのマシンの AI（Claude Code、Codex CLI、Gemini CLI など）も同じメモリーを読みます。道具と使い方つき\n- Nextcloud Files や Notes からの画像・ファイルの添付\n- 日付の項目から Nextcloud Calendar へのリマインダー追加と、住所の地図表示（Google マップ／Yahoo!地図／OpenStreetMap／Apple マップ／Bing マップ。コレクションごとに選択可能）\n- コレクション間でのレコードの移動・複製・マージ\n- パスワードで保護された全データのバックアップと復元（AES-256 暗号化 ZIP）\n- occ によるコマンドライン操作：一覧表示、取得、エクスポート、検索（正規表現対応）、マスターキーの管理（設定／変更／削除）。秘匿項目の復号は、オプションを指定したときだけ行います\n- AI-Hub アプリを通じた AI アシスタント：開いているコレクションの横にチャットを表示し、質問に文章で答え、入力すべき内容を示します。秘匿項目の値を見ることはありません。AI-Hub がない場合は表示されません\n- 21 言語に対応（ポルトガル語はブラジル版とポルトガル版の両方）"
       },
       "en": {
         "name": "RegiBase",
         "summary": "Personal database — templates, sharing, encryption, Tables integration and multiple views",
-        "description": "RegiBase is a lightweight personal database for the information you want to keep — credit cards, bank accounts, online accounts, memberships, licenses, contacts and anything else.\n\nDesign your own fields (or start from a template), then browse records as a list, a spreadsheet-style table (with a frozen first column), or cards, and choose per field which of those views it appears in.\n\nRegiBase works together with your other Nextcloud apps — Contacts, Tables, Files, Notes and Calendar — using each one when it is installed.\n\nFeatures:\n- Custom form fields with per-field input rules, built from reusable templates\n- Save your own templates, and edit the built-in ones (per-user override, resettable to default)\n- Duplicate a collection — optionally including all of its records\n- Share a collection with Nextcloud users or groups at three levels (view / edit / delete), with an optional access password and optional secret-field sharing\n- Optional client-side encryption (AES-GCM) for secret fields — the server never sees the key or the plaintext\n- Nextcloud Tables integration: import a table into a new collection, or export a collection to a new Tables table\n- Import from CSV / JSON (e.g. Google Password Manager), or from your Nextcloud Contacts (including photos)\n- Import passwords from KeePass (.kdbx) and other password managers (Bitwarden, LastPass, 1Password, Dashlane, Proton Pass, Chrome, Firefox…), and export a collection as a KeePass file — read and written in your browser, nothing sent to the server\n- Keep the KeePass file in Nextcloud and sync the collection with it, both ways like KeePass's own Synchronize (or refresh it one way), matched by the KeePass ID; see the TOTP code of a one-time password field\n- Attach images and files from Nextcloud Files or Notes\n- Add reminders to Nextcloud Calendar from date fields, and open addresses in a map (Google Maps / Yahoo! Maps / OpenStreetMap / Apple Maps / Bing Maps), configurable per collection\n- Move / copy / merge records between collections\n- Password-protected full backup & restore (AES-256 ZIP)\n- Command-line access via occ — list / get / export / find (with regex), plus master-key management (set / change / remove) — with opt-in secret decryption\n- An AI assistant, through the AI-Hub app: a chat beside the open collection that answers in words and writes out what to type. It never sees the value of a secret field. Without AI-Hub it is simply not shown\n- Available in 21 languages (Portuguese in both Brazilian and European forms)"
+        "description": "RegiBase is a lightweight personal database for the information you want to keep — credit cards, bank accounts, online accounts, memberships, licenses, contacts and anything else.\n\nDesign your own fields (or start from a template), then browse records as a list, a spreadsheet-style table (with a frozen first column), or cards, and choose per field which of those views it appears in.\n\nRegiBase works together with your other Nextcloud apps — Contacts, Tables, Files, Notes and Calendar — using each one when it is installed.\n\nFeatures:\n- Custom form fields with per-field input rules, built from reusable templates\n- Save your own templates, and edit the built-in ones (per-user override, resettable to default)\n- Duplicate a collection — optionally including all of its records\n- Share a collection with Nextcloud users or groups at three levels (view / edit / delete), with an optional access password and optional secret-field sharing\n- Optional client-side encryption (AES-GCM) for secret fields — the server never sees the key or the plaintext\n- Nextcloud Tables integration: import a table into a new collection, or export a collection to a new Tables table\n- Import from CSV / JSON (e.g. Google Password Manager), or from your Nextcloud Contacts (including photos)\n- Import passwords from KeePass (.kdbx) and other password managers (Bitwarden, LastPass, 1Password, Dashlane, Proton Pass, Chrome, Firefox…), and export a collection as a KeePass file — read and written in your browser, nothing sent to the server\n- Keep the KeePass file in Nextcloud and sync the collection with it, both ways like KeePass's own Synchronize (or refresh it one way), matched by the KeePass ID; see the TOTP code of a one-time password field\n- Shared memory for AI: templates for an AI memory and AI secrets, so that every AI on every machine (Claude Code, Codex CLI, Gemini CLI…) reads the same memory, with a tool and a guide\n- Attach images and files from Nextcloud Files or Notes\n- Add reminders to Nextcloud Calendar from date fields, and open addresses in a map (Google Maps / Yahoo! Maps / OpenStreetMap / Apple Maps / Bing Maps), configurable per collection\n- Move / copy / merge records between collections\n- Password-protected full backup & restore (AES-256 ZIP)\n- Command-line access via occ — list / get / export / find (with regex), plus master-key management (set / change / remove) — with opt-in secret decryption\n- An AI assistant, through the AI-Hub app: a chat beside the open collection that answers in words and writes out what to type. It never sees the value of a secret field. Without AI-Hub it is simply not shown\n- Available in 21 languages (Portuguese in both Brazilian and European forms)"
       }
     },
     "isFeatured": false,
@@ -162296,29 +162325,29 @@
     "issueTracker": "https://github.com/whollaus/cobudget/issues",
     "website": "https://github.com/whollaus/cobudget",
     "created": "2026-07-14T04:21:39.748607Z",
-    "lastModified": "2026-11-27T23:07:57.940963Z",
+    "lastModified": "2026-11-28T12:49:48.873405Z",
     "releases": [
       {
-        "version": "1.3.1",
+        "version": "1.3.2",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=34.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/whollaus/cobudget/releases/download/v1.3.1/cobudget.tar.gz",
-        "created": "2026-11-27T23:07:57.930661Z",
+        "download": "https://github.com/whollaus/cobudget/releases/download/v1.3.2/cobudget.tar.gz",
+        "created": "2026-11-28T12:49:48.857096Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-11-27T23:07:58.004656Z",
+        "lastModified": "2026-11-28T12:49:48.921887Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "R2wSWkAhGQBQETPU6yMlN388oYRq2b9zO+s0zSsh/iH3G2tptyG+TeWR1H7vnmUzMah0I6GpiyXZmrUd5cgNwiq9b7/zjmF8pP672BQOI5ROHTB97M+EM9eQgw827ijQFcFqsuqv844BZorLgEovQqPbWUqCzvyymHU8uxXG1J79bKiiwepx4VM4H7swrDnKEG+RTvMGjSzeuYG0nviQMX8EaTFDlbi0yuTwcscbyWSgTAR5nWPMn4Be4kVqSl/d3gDuK27Kg6FKm4cJpr12hst+nDbIuw/5DNH+JaLZcblyMyTA4t7ZA3/RfCB5l3uv6ZLKL3LehDuDesJbpOgFpytBChTr4ubc4Ubhe2x27cT0O1EUB6XIIOkHi4fdoJbZyvTxZMacpBm6aLZ+xG3tTZIKTMbqO3dbkvNmTEOAERnQz6sp0ArSQ4aSJHrlwNe3e6oxSyQrIUENEI8RN4gr8sHtkRgzCjbJF511Ox09mc0Hu3zdzeTvjDn+CaFktW9iKdFnYaSzFIrIYGmidvOmNEpzWgfeppovRGTcKQuZ759ASk0HfLc1VCILWX8Kn9s16b1X0highTQykTtAGDP3ZN2lreivbml80dwuohaHyHBWqTn2j7vglX1jnYDUxIq2lZGsGKZByS/bs3Z6VBGchGcL7rm7ZHEl97dCRC/R2lE=",
+        "signature": "MJFhP7xdcHRG8xe0RWxpn165ijaYoaUlsE+VKuWMlO/kgcAJPshIFGMkYkAUOqVKf/WD0vSMV15I35klz5zkLELKEnMNUhNoUg3xCefXdrgsxNrfWyLNWDx+H5fzwXs5Td01nCz0A0nyw+jw7eye/7JHPLV4XLqwRQampizfZTkuN0Wuj6slUgMVP4e8zoWJKSk/CB4OQjNVZ3o+tAv7dMm6JtsnkLVD0T6ROzt/MY76gTan0BRCuel7In1fz7qfKJ7wNL4QwI1ls8KOwa9WjUAnoHwumgt+t9lzLUvp/Uc6qsh+0yx35cHSbFND5oQznlf0XuftsH+64eqTlIR83EAj2pQY5cgfBm10Ptio6NL+yNYVMobnAmlBZxvttqnhhitE0levk3YiOfdAQn2Noz4s5enYLf9gpfzXoGw5PGqXtrZeScaH0R0fnfZhklufXZsp7ypa1S1WT8PfECXbTSqKhwUCRLNPr1O7z7EiMIkZ8z4Yspw3x2NUaNorDqrjIr5sInwcXZv9n7qWQt/6vecz20XGUKdWFH8HFhwQ7jatkqwB540Ado3o1wE68WDkO6W7qmTv1cTuVRLLjAMCntZhcgMP9EgZNpl2Ut60h+LEzmBNito59zwaeG2D7sCYFPRZ98q35zreZOrWcn9FqYqHgZj3SA12K5aUqgEwrn0=",
         "translations": {
           "en": {
-            "changelog": "- Organize personal settings into nine topics with native Nextcloud navigation and a mobile overview. Categories, payment partners and keyboard shortcuts each have a dedicated page. Existing bookmarks continue to work.\n- Give area settings the same topic navigation, with dedicated pages for members, categories, payment partners and area actions.\n- Organize administration settings into five topics using the same desktop navigation and mobile list. Keep the direct link to API request size guidance.\n- Use the shared settings navigation when creating and editing budget goals. New goals save general settings and criteria together.\n- Simplify settlement details and keep Print beside Close. Show the settlement time in the summary table and keep repayment amounts on one line on phones, with currency above when space is limited.\n- List external API integrations after the core features in public app descriptions.\n- Correct the SQLite key concurrency test and the automatic-import recovery fixture used in CI."
+            "changelog": "- Check for CoBudget updates every 24 hours in open tabs. Expand **CoBudget update available** to see the new version and reload manually after saving your changes.\n- Give **Reset** its own topic in personal settings, between **Export and recovery** and **Keyboard shortcuts**.\n- Add **About CoBudget** with the running version, release notes, localized documentation, bug reporting, source code, license and optional one-time contributions."
           }
         },
         "signatureDigest": "sha512"
@@ -169081,10 +169110,10 @@
     "issueTracker": "https://github.com/sarumaj/nextcloud-talk-stickers/issues",
     "website": "https://git.ciepiela.org/dawid/nextcloud-talk-stickers",
     "created": "2026-11-09T19:18:18.288741Z",
-    "lastModified": "2026-11-09T23:38:51.063044Z",
+    "lastModified": "2026-11-29T00:32:38.019978Z",
     "releases": [
       {
-        "version": "1.9.0",
+        "version": "1.10.1",
         "phpExtensions": [
           {
             "id": "zip",
@@ -169097,16 +169126,16 @@
         "phpVersionSpec": ">=8.2.0",
         "platformVersionSpec": ">=32.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://git.ciepiela.org/dawid/nextcloud-talk-stickers/releases/download/v1.9.0/talk_stickers-1.9.0.tar.gz",
-        "created": "2026-11-09T23:38:51.050251Z",
+        "download": "https://git.ciepiela.org/dawid/nextcloud-talk-stickers/releases/download/v1.10.1/talk_stickers-1.10.1.tar.gz",
+        "created": "2026-11-29T00:32:38.009404Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-09T23:38:51.110025Z",
+        "lastModified": "2026-11-29T00:32:38.084434Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2",
         "rawPlatformVersionSpec": ">=32 <=36",
-        "signature": "MbIwSSdD8ZiYG7E4Y4dicmQgQZRpgtKGUAfR1mi8RB6jzO2fKZmpT45D0LHvnq4uUs/AEI39k2X/c9Un7Yx2obHFXtbeDzZPkD0SLQyRIWqS/8s/n/Aietso9xhB4h++k7ZvMwvnSPr4SRC5AS6m5sgCE1uVehD3dEFcyukCuHulvlFiV0sLmLC5egPeRGPzD60outQ7w+YaV8/aTmka6kri/cSe0n9WZyTKBplz6yGYSR7B4jkWPv1HJXce94D8lr1HquzHrpQDiw/sEWh7JrN2ZubqdQlggFheD746iWcKTWLCB7ZEWoohB40PpyeNt5/XWCLDkj1/fqlfnJhbPbd4low2mfMx8dvn/WWK7KxzAy7JEr1R6PLT4thT1of2HvS7esZp53J9GVmwwnSa1aOZYSvSVDvkAP7WEKLx3eowv6XxpoJTEKJTmDEU40DA912O7YVuSkoqHhY1mC4DbS9hz5o1sfSGAszfGLjEefv9uzi7l7Xho8rozfL3BBz/gSeFRMWUp3HG+OzUAZm9oxsc2QDzi+bh1STa+NHcpqTeSCBf+CzTCgD+1JrCmt3SLj1vA1cn8WGvYmVEkQYY1HKahQtR4zqHXrTRFiP/sZ8TC4AiWiKS8PE9CVTGmwsQuLMEGOa+0oKX/QJoi3HMnUuUbofpe5ln3vr0jX/jr+I=",
+        "signature": "RzYEGlVRrJlKqGzUBnXdRGrmbBfA5MwUdjZDwD1eu20GTB11MmFaa5/TPMADrnG6zPG5sP5H6fwPULaHvenwFRc+b5eO+reXtTMEQvDeDQI+FVSc2ETtnBf7Q0pBdipEZ0mCBvM12afHR/AnJtb0kkid6RlviJfe85NeDMSXy1IdSMDOKpmUVYpxZboSaqU7gzCY0GJkInnCX20FHX37YuJ9Lobopb+1VELd8z6QJ/6YUfroZVMBBbjFgFbjpw+f3UWG/rLnCXTqcXZ3aGJ7OSHI6rnxj3AqBKahUwtTz6THsC0svMpiRxb4Vg2JLvb6ZxGUVLHmwB99jE5jI7WnkX1gLvw2vk2GbE0CiITPp23tcYsIkrPF9ZwHNPI0PnPIpR5o1MME0Wt7rGlWzcf5ZkUCvZF2b/KXGN/pokNqfhUM7rmxfYq50T3xav5CxToInbvzBoVM6qsNaHucU/h7bEQWkOBp6emaE4neuq4on/Jmhi3qVEWCInTDcRleHjVkH3s7Oqyt/Ad8dKon1JyOWdSQHQNKhhJ2DB9OtUy0cxqlWZfrKdkQVcs2aHCZD4ZJiMKSifbiBDX0rl/pDjN8tS9pBinu4cfYLavvG98kGoi6jkGVuAjZQr2k84XueOqLVFgfHgTGSJ+4X0XBwpe7DjOtyib67WNUuvPGcn5qigk=",
         "translations": {
           "en": {
             "changelog": ""
@@ -169117,19 +169146,19 @@
     ],
     "screenshots": [
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL3Jhdy9icmFuY2gvbWFpbi9zY3JlZW5zaG90cy8xLXBpY2tlci5wbmc=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL21lZGlhL2JyYW5jaC9tYWluL3NjcmVlbnNob3RzLzEtcGlja2VyLnBuZw==",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL3Jhdy9icmFuY2gvbWFpbi9zY3JlZW5zaG90cy8yLWNvbnZlcnNhdGlvbi5wbmc=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL21lZGlhL2JyYW5jaC9tYWluL3NjcmVlbnNob3RzLzItY29udmVyc2F0aW9uLnBuZw==",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL3Jhdy9icmFuY2gvbWFpbi9zY3JlZW5zaG90cy8zLXNlYXJjaC5wbmc=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL21lZGlhL2JyYW5jaC9tYWluL3NjcmVlbnNob3RzLzMtc2VhcmNoLnBuZw==",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL3Jhdy9icmFuY2gvbWFpbi9zY3JlZW5zaG90cy80LXN0aWNrZXItcGFnZS5wbmc=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9naXQuY2llcGllbGEub3JnL2Rhd2lkL25leHRjbG91ZC10YWxrLXN0aWNrZXJzL21lZGlhL2JyYW5jaC9tYWluL3NjcmVlbnNob3RzLzQtc3RpY2tlci1wYWdlLnBuZw==",
         "smallThumbnail": ""
       }
     ],
@@ -169839,6 +169868,75 @@
     "ratingNumOverall": 9,
     "certificate": "-----BEGIN CERTIFICATE-----\nMIIEBzCCAu8CAhEKMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\ndXRob3JpdHkwHhcNMjAwMjI0MjEwMjQ4WhcNMzAwNjAxMjEwMjQ4WjAXMRUwEwYD\nVQQDDAxhcHBvaW50bWVudHMwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoIC\nAQDj/7jgpauxpVgpKmUSR13ka+a7WNjJP5PRSWOxb8AuSXamWElw0wiEbIQmEUFc\n+qhb8rstYPVgO+D7CjdB+0udYxNxeMXBGDEs6j00MJ4jNuitB2g1S7K0XlEarOUJ\n96YE8opaEvJw+pmltDVxzhuD5BpKT0uO7/nmzwMSTIfW4v3ZEq496VPHTlHPPj3N\nL+I+NmY0WMpRdEBPYGubwz4xKbNi5/iO3DbmLR5Ximi/pgvSuMyrKRXT28xIH0H7\nap6xXtpcIy0S+/r2HOaLmElhHwguoxj3GP7PozOOOxKYjcy5stQg/uoTogem6se3\nLRec7vigqqjKmm8RSUOK9uIBbE59aVU4mDg8u3T4oGR7upeFNy9qDOEyWZufScrJ\nGJghonWnnTSoBB2QcDDEUGw4F3JYo3mLxTO4Bge7AW/JvPlXbLYXTcN5lGFSs4B6\nEZCFgBuaXFABsc1zS33NH5++0scEwjoXjDXtZOq6J2mT09VSHDd+CdUuq1Wb9RNP\nOs9im1jIgJkrs/QI34IuXSAPHHiB0Qc+WOUIv3J2TjJeMksHStQF7VqdDHXANFq4\nf4B7X4Cb0jIpcsKJRq7w/IbDXZu6NcDzgjWz6ExIrawqgXF3+QVPqD9sbtWGN9FJ\nvAe+OZv17c7f/oPuR8rhY0oI7mhQS6aGhesfDHLxDuI9NwIDAQABMA0GCSqGSIb3\nDQEBCwUAA4IBAQCGw4Nm8wOnnbU8iislNAeW5pGm2HDGqCkDyuhxNqjsATP4/B7y\n+3FQImwB34PleOmkWMuwaXkBQjkTHtPb1ffEX27GBWEPXGlEIyqL4gMY/w6wbXE4\nN0HUWH+SlB/z2jQ6c1ZfbvupEshBVksGY6xQbJghsvzasZr7KMeS67P8qeXZOzcO\nRCC3bA9Q3wHkIoS0j0dmMN6YQmB+SDPvwMG3WMmmGngC2ZTIBL69z/tluT4yn8Es\nOMkBp03zZ2hQgQ51BuvW01YCNbRTAR0gB0OoJ/Cs3m8l53Z+efi+fxEWe3azhyxg\n1kD0P2E9PDP9XKvUiCvEVYAbuu8lfKqVfmS1\n-----END CERTIFICATE-----",
     "discussion": "https://github.com/SergeyMosin/Appointments/issues"
+  },
+  {
+    "id": "socklessmail",
+    "categories": [
+      "office",
+      "social"
+    ],
+    "userDocs": "",
+    "adminDocs": "https://github.com/sockless-coding/nextcloud-mail#web-address",
+    "developerDocs": "",
+    "issueTracker": "https://github.com/sockless-coding/nextcloud-mail/issues",
+    "website": "https://github.com/sockless-coding/nextcloud-mail",
+    "created": "2026-11-28T13:35:21.591201Z",
+    "lastModified": "2026-11-28T20:41:48.261215Z",
+    "releases": [
+      {
+        "version": "0.56.0",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": "*",
+        "platformVersionSpec": ">=32.0.0 <37.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/sockless-coding/nextcloud-mail/releases/download/v0.56.0/socklessmail.tar.gz",
+        "created": "2026-11-28T20:41:48.257198Z",
+        "licenses": [
+          "MIT"
+        ],
+        "lastModified": "2026-11-28T20:41:48.312375Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": "*",
+        "rawPlatformVersionSpec": ">=32 <=36",
+        "signature": "j5GUiYe0pmTJkBrcKu3Ncp69dBdtihWMqPHQjnVu72qGgJRkG7Or+krxtRgNA1KpLXxCanFganjpOzLzvn/AHojYLym7Jko5/3qV2LQDZUKt2w2G5U+UR9SYgpFAwXDB+gYVdIiF85qIj+nk8eWJCmssHornKy10M0MVVXuLGLp1iqjj8zNULDzHzv/KIN7umyaLKHlDEj+Bo4OiPz2ZwyVrgcHSVBIcKB4bNU/U2wk4Zb/5aVMFjt5CbBeIuLoLu21+7gK8ZPpvK8nKSnlyQBuc7fM+BRhWTNTeqfsPn9JQw7ZnmFPdOWigkuda5ANR1kvukyIGEm6PCQKfKG6imWLMqBw5RNg3yYSk7UoU3Qd7ZB0XBGgkw8TA9jsmTTD/OJV2qCt9L4S6WVOR38wJSZ+BMvx0ZflDnGxqtz5DcmkLun2QnlS7vkw/htlg/grNKMqCd3MICNar/C4CPB/Lmd5VNJcQAlz4S7tZS3IvXSiNM1Sj6LmO4E4yPrJI6z3dbUEcbMu9/DbvRceOYaNMTBJjsopVTrXB6INimvTpffs2d0Y+zd12IeWfHBWoYUtiLyplIvZNP4ySllSJOFjVVSo6h6tvZlNaQIBZHLEzNxsS66p6flqrhTGPlqlcZPYamJU+QC0Y+/ii1p0wuHK1NWJYdldCP+1R44NejqhzS+0=",
+        "translations": {
+          "en": {
+            "changelog": "### Added\n- Microsoft accounts: a task made from a message also flags the message in Outlook (\"Flag for\n  follow up\") with the task's due date. Marking the task done completes the flag, deleting the\n  task clears it, and completing the flag in Outlook completes the task. Uses the Graph\n  permission tags already need (`Mail.ReadWrite`)."
+          }
+        },
+        "signatureDigest": "sha512"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3NvY2tsZXNzLWNvZGluZy9uZXh0Y2xvdWQtbWFpbC9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvMS1hbGwtYWNjb3VudHMucG5n",
+        "smallThumbnail": ""
+      }
+    ],
+    "videos": [],
+    "translations": {
+      "en": {
+        "name": "Sockless Mail",
+        "summary": "Companion to Sockless Mail: a short web address and an installable browser app with an unread count",
+        "description": "**Optional companion to the Sockless Mail External App** (app id `sockless_mail`). Install Sockless Mail first; this app adds nothing on its own.\n\n- **A short address**: the mail page opens at `/apps/socklessmail/` instead of AppAPI's `/apps/app_api/embedded/sockless_mail/sockless_mail`, and the Sockless Mail entry of the app menu points there. AppAPI's address keeps working.\n- **An installable browser app**: from that address the browser can install Sockless Mail as an app, named and pictured like it, which shows the unread count on its icon.\n\nEverything else, including the mail page itself, still comes from the External App."
+      }
+    },
+    "isFeatured": false,
+    "authors": [
+      {
+        "name": "Jimmy Everling",
+        "mail": "",
+        "homepage": ""
+      }
+    ],
+    "ratingRecent": 0.5,
+    "ratingOverall": 0.5,
+    "ratingNumRecent": 0,
+    "ratingNumOverall": 0,
+    "certificate": "-----BEGIN CERTIFICATE-----\nMIIEBzCCAu8CAhSqMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\ndXRob3JpdHkwHhcNMjYxMTA1MTA1NTA4WhcNMzcwMjEwMTA1NTA4WjAXMRUwEwYD\nVQQDDAxzb2NrbGVzc21haWwwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoIC\nAQDesRJGKSxzdg/NHgB5y7HOnN8LW5wQvuXcuKKS+BSJiCGbK9xUrS2uTH6kZ6Rr\nkDfBslRs88iG+qo4KsAH4CGIQ4Dhx7aixcuLdRcpCg/kDb2KZl9QARyHtBNYupmH\nO4APVuM8y4UXqcBq/Dks2AXKky9CEILG2UwfBE4OcKecfjsxMwYV9VRdretLTLi1\nwqh6woy7ByNeMSA2O44GQ8dua6L3s08tD9+1FNYvxcQlVNNgotx+9GB47ZXuWj9d\ndwcankD/Xvoku1fsvonAfBR8qDw+sW7VzXTfyqO5C4L2GMrqBZ8HUkC7GVAwo9KV\n0fL68YYzHSXzUlObkJuQo0Gepvc+BxihbssKGoFHy6rw4IvRkgjgGbNP8+Z588Fv\nx9SX7YUNqHfR/XOV/UgQC6lIAavK9wJ9aJJwpDrX4Si74O+g5oaPb100KEIYIwwI\nAKQpVVJ6Cb3GR+Z8C5dEbBUIFkTM6Cq+qZkzvZhbmjC4EAMEpZSiMeRhy5ZkgCIA\nsEdav9DfDiKd7CMZSMxMeP0KwMDnuODWobILTUHzZqHEWYUH/q7d5Uxu2Z+tS59n\nFb9g7uukpVFocLyTWRxozMyJYfFvihT4GUYiAL7S+wfsEtLyt5Tjba9tOjvPthRl\nTE5mCph7wgpJVn0yHRhHycjs3Z+1ohJB/Hk7QjwJ0SdqfQIDAQABMA0GCSqGSIb3\nDQEBCwUAA4IBAQBiJLbbRbPhg03/GTnSKPP/MGgwKSQOLUwcqDZTi/u+sFJGYmOp\ni3amFlgx1l/skEpvgsxQv3d8kbjKjKqzZkZ+dqD/e3HPZ2AJtLABnqjqPOn3K13t\nDZUTRcNLfBbsoc9la799ZnmYoy1idJ28ugd+HYSJTQxYABNYLinub3XkIjbUcAi/\nktRcz83IWctWKXihOpVuNygQgZm4en9X0tv4CIIFKY44jiMi4KfuSDUCtDlfFK2+\nz4mah+2KOI4+TPU523XZ6KgsQfy/Y66/qdvQaBpA0VqQVLUmgI6HG6EEnQZPFImP\nfvV9oCR8ShgtVz6TzM63Nx3gC3jUrTKa9q6D\n-----END CERTIFICATE-----",
+    "discussion": "https://help.nextcloud.com"
   },
   {
     "id": "empleados",
@@ -188825,29 +188923,29 @@
     "issueTracker": "https://github.com/callmemagnus/nextcloud-searchpage/issues",
     "website": "https://github.com/callmemagnus/nextcloud-searchpage",
     "created": "2023-10-21T11:10:04.779722Z",
-    "lastModified": "2026-11-18T20:28:33.629913Z",
+    "lastModified": "2026-11-28T09:44:02.628598Z",
     "releases": [
       {
-        "version": "2.5.2",
+        "version": "2.5.3",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=33.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/callmemagnus/nextcloud-searchpage/releases/download/v2.5.2/thesearchpage.tar.gz",
-        "created": "2026-11-18T20:28:33.620849Z",
+        "download": "https://github.com/callmemagnus/nextcloud-searchpage/releases/download/v2.5.3/thesearchpage.tar.gz",
+        "created": "2026-11-28T09:44:02.624366Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-18T20:28:33.675284Z",
+        "lastModified": "2026-11-28T09:44:02.662409Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=33 <=35",
-        "signature": "URnHhRCTNuytnIIHsV2IWsyxMn/mxzEKhjbHp3IA2OA288RBRo7lsOmw3/fZyU2i5KzeWw9olxOqnPiBirPQLQp1BU6rdBJLuj4JQCugYK5SrVhuGhzcio+gNcXrGCSWzDrrKr7SBXS6+BFBB1AvyIwI/GPULOGekLd2lNs0U4++QDMdhBl7XromVcrcAFTWEDzRGocTcMH2hlePvZaM4ItkH48+SxMFNROFhmLB9sWJ0d2QoOlUttDkBWpMUfRNSuDfVsbcyTzZoSqmDnHrVwZ03Q+fqs42D7ZW8qB2OgkXpS8RgdAHqRjy2qQXYlcgW5SnKMvjaZ/6gUtTI07450eYPl66W8UGl0Z0fz//TGmYRGeSb9nyvUXz0RDyuTc5qXXBKSw+CqQR+bz0ioUPDWBypb5TG8Ui4IFNEVgcpcklRiA2QPtzv+0Vu2MFL5zLA/GhNKQvw/DOFcjHk+pnqyRLWWG/BlOVtX0Rw9C394A5kK7ECvp0qadSnRVgRtqBXGExIGTfV+J0JT3IE7MD9QCzTy+bPy9600tc/PBd24QjVGcHETXEemsuzg8fc6KHGW/OCt2m3GfkvN4d5PSlPsM2rxZrg/XLznbjZz6SPqlVn+5SgYGtB2Zx5FwbrFvnN/DmBXj6e0H/2kG6Ik92fKqU1Z1fXTbNFptqT2u5b3U=",
+        "signature": "vDnWZfNAOh87WwoBzsf4WNuI9ZYjZbxGhU8YCEWaF/Qw7dlg6C1yV2FNhM9BUn9l3WlBDzlNZ2kB+M5IMcNxCNtZFb2TjOEQya6PTmG4bkzcALzJ6KgGlPN4TtbKONZUGCRewk39dF+J7QPq7ZiQc9AcAgyVTenWwQ8veUiYI6mg2JmmMFxaonGr1l1jXnc20tK3elk1WyZJKTahIjASGMifOlhH5dm0+wCCj5s5lQ79v8pwQaGzLhnzTqrlVB/v1wb/Hbl3W1AS0FH35ULrumQNuwC2nphHzVoGp/KpNpHv9CRGy11qlTR1YmZnMz3s6p0H47Rei5yfHN6+UtlVlcEJoXLHCm/Yls/z/YiePZaWNm5A+FgZk8pZMJPj1ZFx9bVplmiKxWgvkEOxCnmkUAZmRXX7es/f8k7SYL6YtH3g3AHcMEABTm5WaesQK1hwACtRLr+K3wWcm8foJoVK6vXhfTAjxq0KNOPShUI1UVBO73JYn3YISCFqL4z90KsiAVZ5OHLxWqJ3T/+4KRjPa7LXgNnPQe8LweS/NcClGLiRO/+0rLvfCmQ+0hk7ghGXw9y3p0l4VARAXVLCgTE7KtTIdncrrQRlQZll3URUPoayAndXGgq4neawwpH7MKo0mEgymrZ5/n4jGUS/6g9uHViIuegFYgDofqd2nXJhJ5k=",
         "translations": {
           "en": {
-            "changelog": "- Update translations - Many thanks to the translators!\n- update dependencies"
+            "changelog": "- update dependencies"
           }
         },
         "signatureDigest": "sha512"
@@ -198237,7 +198335,7 @@
     "issueTracker": "https://github.com/eldertek/duplicatefinder/issues",
     "website": "https://github.com/eldertek/duplicatefinder",
     "created": "2020-07-06T16:38:31.688999Z",
-    "lastModified": "2026-11-26T17:59:25.735110Z",
+    "lastModified": "2026-11-28T20:24:30.661003Z",
     "releases": [
       {
         "version": "1.8.1",
@@ -198340,26 +198438,26 @@
         "signatureDigest": "sha512"
       },
       {
-        "version": "1.10.48",
+        "version": "1.11.1",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=28.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/eldertek/duplicatefinder/releases/download/v1.10.48/duplicatefinder-v1.10.48.tar.gz",
-        "created": "2026-11-26T17:59:25.716447Z",
+        "download": "https://github.com/eldertek/duplicatefinder/releases/download/v1.11.1/duplicatefinder-v1.11.1.tar.gz",
+        "created": "2026-11-28T20:24:30.647969Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-11-26T17:59:26.097156Z",
+        "lastModified": "2026-11-28T20:24:30.944891Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=28 <=35",
-        "signature": "rMS8Z0zAuoaUX080itWuTr30wdA8g+g7/vrb3yVccAVpAhK5iHZZ6lnjg+GDa6XIuLAUY7I9aDO44Pu/We4h1khxcKEzRjZfn9r+rb2L9l+1xIkMOnbYPgJ/edj373w+kPBX1ONlWEMerU4ykK9byXuJZncy2FUBaNqwO8ybH3KvDIIQsyDkLd6focMKF/SNSXWJ82Y6z7O7FzkZ4mDMoIO/2dlvj1ZN8PpatI66R/iSF2RsCq8mMwodtZ0+lRB6/6h9XhNboJPaJNXLr0/fZseSv/b3mjNYwL7dERtScPsNpdwRzUob57iFhzjmthLLwe+3EmFgh85+TFf51WhlTUKRPltmIr45/Y1d7kSwv4MMWytdgamdOlQmukFvzXRNZMV/EFWEDj5/q8u+FhQJYeRaReCCwIK3H7TwOxU0xOsR1ORyJns6g3LrDuS2uP6BxstkPUEIzJhgFILD2I/m4UybB/F66HCc33kryG6R2JwdxOy6SbxoBCeITrZ+7NQ0narEqDg6yLNsEuHHJOOEscTMJnGH7jCc3pyCGlnGV4Jzdd/BhR+gFWamjOI9GCpnxS5lEQbtQcQwGfOvhKESXeyeN9H0bXOMoil6mwwok/bO0iWA18+WJ0849fWdeoLy11Br2EVKWDt0/atxyeoLP6jXOZr1g2dSWQBOT2l0vdc=",
+        "signature": "eazAG0MS0t4/nuZBeGJMKZkF+i1CcmejcFuRtcGmS3UrafIF6mXUKHu/GFZdWQ/Z7MUaP2GCMQrpZzSHMkZJkVS+avw1nWFaYtK+Jna5ioK8KfSlDIZFqJP5lei/VehjZPdgYgr8ml/03n6j9gc5EypCknUrTwrZVaF2Cr/OpT+xsCbXBVr5h2rw6AVkIwi1pWQUieecUFjW2te7gFiuz53sHS8947X7+RUlHKUjKpMWBqdZl62Uh9Za63fNbDxOBzGPgdjp5Gkf7Jw6hxNGx34WpvNavjpSR83ozLsCaDqkX1mx1TcuQJPEUiWijBX+HPTHpYNRFVt3s6a6YLQKkPIowyGfQI+ieHzmU4kek61MZRq9E+9EA0t6J3695GgmTAoLjlpv/MtDd9T77fI2wAsZQJ4FV4BE9vDAzkvIMJ2Uo7FAKbQPjnwExgYJcv1Ej2Nw136E4yzkOp0e4UfDETIV9w1Ufo1P2zCuMSLFvFMhkuyvnWMRDTsky99FLPPzuOYSZKIvR9nWdkVZA78WdT6SyDUk2whJz59muL198gDGZJERLbY+X5S77YW70mn4NRiDqSZ/jW97SrqfrmSFEFE97nw0DnE+2WVIrDsmw6L/DkHBOV4nEyM28YfmpwInUHo6b6v4AlG4tvSncoa8/HQ/etNhkURUL+8vX97JncY=",
         "translations": {
           "en": {
-            "changelog": "### Fixed\n- **UI centering polish across navigation, menus, details, and settings (#251)**:\n  - Centered `Confirmed` and `Not confirmed` section navigation headers, chevron collapse toggles, and `DuplicateListItem` rows, thumbnails, and file-size slots via `:deep()` flex rules in `DuplicateNavigation.vue` and `DuplicateListItem.vue`.\n  - Balanced vertical centering and padding across `.sort-option` (including `.sort-option.active`), `.category-more-option`, and `.search-type-option` in `DuplicateNavigation.vue` and `SearchBar.vue`, and aligned `.reclaimable-summary-badge` vertically.\n  - Aligned Projects and Help `.menu-item` entries (`DuplicateNavigation.vue`), using CSS grid for Help entries with multi-line descriptions so icons stay centered.\n  - Centered `.group-status-pill`, `.toolbar-button`, `.dropdown-menu button`, table column headers (`.col-preview`, `.col-name`, `.col-size`, `.col-status`, `.col-actions`), `.file-name-badge`, `.metadata-badge`, and `.file-status-badge` in `DuplicateDetails.vue` and `DuplicateFileDisplay.vue`.\n  - Protected settings header SVG icons (`flex-shrink: 0`) across `FilterSettings.vue`, `OriginFoldersSettings.vue`, `ExcludedFoldersSettings.vue`, and `ProjectsSettings.vue`, centered `.filter-type` badges, and added clean path wrapping on `.selected-folder span`."
+            "changelog": "### Fixed\n- **Database migration index name length on Nextcloud 28-31 ([#252](https://github.com/eldertek/duplicatefinder/issues/252))**: Shortened the composite `(acknowledged, hash, type)` index name in `Version11019Date20261119000500` from `duplicatefinder_dups_ack_hash_type_idx` (38 chars) to `df_dups_ack_hash_type_idx` (25 chars) to comply with Nextcloud's 30-character identifier limit across MariaDB, MySQL, PostgreSQL, and SQLite, while keeping backwards compatibility for instances where the previous index already exists. Added a regression unit test verifying all migrations in `lib/Migration/` enforce the 30-character limit."
           }
         },
         "signatureDigest": "sha512"
@@ -198460,6 +198558,21 @@
     ],
     "videos": [],
     "translations": {
+      "zh-hans": {
+        "name": "Duplicate Finder",
+        "summary": "高效查找并管理重复文件，轻松释放存储空间",
+        "description": "通过强大的功能在 Nextcloud 中安全查找并管理重复文件：\n\n* 🔍 **智能检测** - 三种重复文件检测方式：\n  * 针对新建或修改文件的事件驱动实时检测\n  * 后台定时任务扫描\n  * 命令行 (occ) 手动扫描\n* 📁 **受保护文件夹** - 配置“原始文件夹”，防止重要原件被误删\n* 🛡️ **安全管理** - 位于受保护文件夹中的文件无法通过界面删除\n* 🔎 **高级搜索** - 按文件路径、名称、通配符或正则表达式搜索与筛选重复项\n* ⚡ **批量操作** - 借助批量删除与空文件夹清理工具高效处理成千上万个重复文件\n* 📊 **预览与模拟运行** - 在执行删除前直观预览待删文件及可释放空间\n* 💼 **后台处理** - 自动化重复文件扫描与索引维护任务"
+      },
+      "zh-hant": {
+        "name": "Duplicate Finder",
+        "summary": "高效尋找並管理重複檔案，輕鬆釋放儲存空間",
+        "description": "透過強大功能在 Nextcloud 中安全尋找並管理重複檔案：\n\n* 🔍 **智慧偵測** - 三種重複檔案偵測方式：\n  * 針對新增或修改檔案的事件驅動即時偵測\n  * 背景排程自動掃描\n  * 命令列 (occ) 手動掃描\n* 📁 **受保護資料夾** - 設定「原始資料夾」，防止重要原檔遭到誤刪\n* 🛡️ **安全管理** - 位於受保護資料夾中的檔案無法透過介面刪除\n* 🔎 **進階搜尋** - 依檔案路徑、名稱、萬用字元或正規表示式搜尋與篩選重複項目\n* ⚡ **批次操作** - 透過批次刪除與空資料夾清理工具高效處理數千筆重複檔案\n* 📊 **預覽與模擬執行** - 執行刪除前清楚預覽待刪檔案及可釋放的儲存空間\n* 💼 **背景處理** - 自動化的重複檔案掃描與資料庫維護任務"
+      },
+      "pt-br": {
+        "name": "Duplicate Finder",
+        "summary": "Economize espaço encontrando e gerenciando seus arquivos duplicados com eficiência",
+        "description": "Encontre e gerencie arquivos duplicados no seu Nextcloud com recursos avançados:\n\n* 🔍 **Detecção inteligente** - Três maneiras de encontrar duplicados:\n  * Detecção baseada em eventos para arquivos novos ou alterados\n  * Verificação por tarefas em segundo plano\n  * Verificação manual por linha de comando (occ)\n* 📁 **Pastas protegidas** - Configure \"Pastas de origem\" para proteger arquivos importantes contra exclusão acidental\n* 🛡️ **Gerenciamento seguro** - Arquivos em pastas protegidas não podem ser excluídos pela interface\n* 🔎 **Pesquisa avançada** - Pesquise e filtre duplicados por caminho, nome, curingas ou expressões regulares\n* ⚡ **Operações em massa** - Limpe milhares de duplicados com eficiência usando exclusão em massa e detecção de pastas vazias\n* 📊 **Pré-visualização e simulação** - Veja exatamente o que será removido antes de confirmar a exclusão\n* 💼 **Processamento em segundo plano** - Tarefas automatizadas para localizar duplicados continuamente"
+      },
       "lv": {
         "name": "Duplicate Finder",
         "summary": "Ietaupiet krātuves vietu, efektīvi atrodot un pārvaldot dublētās datnes",
@@ -198494,21 +198607,6 @@
         "name": "Duplicate Finder",
         "summary": "Bespaar opslagruimte door dubbele bestanden efficiënt op te sporen en te beheren",
         "description": "Vind en beheer dubbele bestanden in uw Nextcloud met krachtige functies:\n\n* 🔍 **Slimme detectie** - Drie manieren om duplicaten te vinden:\n  * Gebeurtenisgestuurde detectie voor nieuwe of gewijzigde bestanden\n  * Achtergrondtaken voor automatische scans\n  * Handmatige scans via de opdrachtregel (occ)\n* 📁 **Beschermde mappen** - Stel \"Bronmappen\" in om originele bestanden te beschermen tegen per ongeluk verwijderen\n* 🛡️ **Veilig beheer** - Bestanden in beschermde mappen kunnen niet via de interface worden verwijderd\n* 🔎 **Geavanceerd zoeken** - Zoek en filter duplicaten op bestandspad, naam, jokertekens of reguliere expressies\n* ⚡ **Bulkacties** - Verwerk duizenden duplicaten efficiënt met bulkverwijdering en opschoning van lege mappen\n* 📊 **Voorbeeld & proefdraaien** - Bekijk vooraf welke bestanden worden verwijderd en hoeveel ruimte vrijkomt\n* 💼 **Achtergrondverwerking** - Geautomatiseerde taken voor het opsporen van dubbele bestanden"
-      },
-      "zh-hant": {
-        "name": "Duplicate Finder",
-        "summary": "高效尋找並管理重複檔案，輕鬆釋放儲存空間",
-        "description": "透過強大功能在 Nextcloud 中安全尋找並管理重複檔案：\n\n* 🔍 **智慧偵測** - 三種重複檔案偵測方式：\n  * 針對新增或修改檔案的事件驅動即時偵測\n  * 背景排程自動掃描\n  * 命令列 (occ) 手動掃描\n* 📁 **受保護資料夾** - 設定「原始資料夾」，防止重要原檔遭到誤刪\n* 🛡️ **安全管理** - 位於受保護資料夾中的檔案無法透過介面刪除\n* 🔎 **進階搜尋** - 依檔案路徑、名稱、萬用字元或正規表示式搜尋與篩選重複項目\n* ⚡ **批次操作** - 透過批次刪除與空資料夾清理工具高效處理數千筆重複檔案\n* 📊 **預覽與模擬執行** - 執行刪除前清楚預覽待刪檔案及可釋放的儲存空間\n* 💼 **背景處理** - 自動化的重複檔案掃描與資料庫維護任務"
-      },
-      "pt-br": {
-        "name": "Duplicate Finder",
-        "summary": "Economize espaço encontrando e gerenciando seus arquivos duplicados com eficiência",
-        "description": "Encontre e gerencie arquivos duplicados no seu Nextcloud com recursos avançados:\n\n* 🔍 **Detecção inteligente** - Três maneiras de encontrar duplicados:\n  * Detecção baseada em eventos para arquivos novos ou alterados\n  * Verificação por tarefas em segundo plano\n  * Verificação manual por linha de comando (occ)\n* 📁 **Pastas protegidas** - Configure \"Pastas de origem\" para proteger arquivos importantes contra exclusão acidental\n* 🛡️ **Gerenciamento seguro** - Arquivos em pastas protegidas não podem ser excluídos pela interface\n* 🔎 **Pesquisa avançada** - Pesquise e filtre duplicados por caminho, nome, curingas ou expressões regulares\n* ⚡ **Operações em massa** - Limpe milhares de duplicados com eficiência usando exclusão em massa e detecção de pastas vazias\n* 📊 **Pré-visualização e simulação** - Veja exatamente o que será removido antes de confirmar a exclusão\n* 💼 **Processamento em segundo plano** - Tarefas automatizadas para localizar duplicados continuamente"
-      },
-      "zh-hans": {
-        "name": "Duplicate Finder",
-        "summary": "高效查找并管理重复文件，轻松释放存储空间",
-        "description": "通过强大的功能在 Nextcloud 中安全查找并管理重复文件：\n\n* 🔍 **智能检测** - 三种重复文件检测方式：\n  * 针对新建或修改文件的事件驱动实时检测\n  * 后台定时任务扫描\n  * 命令行 (occ) 手动扫描\n* 📁 **受保护文件夹** - 配置“原始文件夹”，防止重要原件被误删\n* 🛡️ **安全管理** - 位于受保护文件夹中的文件无法通过界面删除\n* 🔎 **高级搜索** - 按文件路径、名称、通配符或正则表达式搜索与筛选重复项\n* ⚡ **批量操作** - 借助批量删除与空文件夹清理工具高效处理成千上万个重复文件\n* 📊 **预览与模拟运行** - 在执行删除前直观预览待删文件及可释放空间\n* 💼 **后台处理** - 自动化重复文件扫描与索引维护任务"
       },
       "ja": {
         "name": "Duplicate Finder",
@@ -208512,8 +208610,33 @@
     "issueTracker": "https://github.com/callmemagnus/nextcloud-frontend-insight/issues",
     "website": "https://github.com/callmemagnus/nextcloud-frontend-insight/",
     "created": "2025-12-28T11:49:45.957545Z",
-    "lastModified": "2026-11-18T20:20:49.648879Z",
+    "lastModified": "2026-11-28T09:26:02.358856Z",
     "releases": [
+      {
+        "version": "1.3.5",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": "*",
+        "platformVersionSpec": ">=34.0.0 <36.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/callmemagnus/nextcloud-frontend-insight/releases/download/v1.3.5/frontend_insight.tar.gz",
+        "created": "2026-11-28T09:26:02.336010Z",
+        "licenses": [
+          "agpl"
+        ],
+        "lastModified": "2026-11-28T09:26:02.408376Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": "*",
+        "rawPlatformVersionSpec": ">=34 <=35",
+        "signature": "qQs3ZRVO2nElfAm5dlEHfHg3kU61k+kXhzYuSjD9XwwL7PgQLe5OvsB4YQEuwu3U6/lKHnuKsqsCRtTtq766dE0SnrwQNT+o57I4544Zcq5oNlCnhP53TOCOIOsVo4yRI5xkEGHGElOptOFtcC2Fp3DapwBv5Ert7uSNo7OPE3m0pxpFwuqeAzBtJARjqnxcK8rVtv39riD1E+WGt3zmKE902zXxNCySbfLnbLM+dKbiYQScxSEm+JnxewGF9kmGzLb0w8JAcmSMpeivU5EUsyU0S11P+L7SCenuxDS8Ci3szdLsiOJLPRk7+O3gZtRK2PDGSdu50Z5YikiSxucS7O+sImhGU6q19k3qOs6gBGeSpSsQLf9dt3t19oIe71IgLmgiXsFTm2N4JfmAlIJeKQLD4Wy6xpcf4F/KrKW+RpM7GXBo6TYqN06qZ5ApnATydERLjMtv7sWWWiPO8sIjDxhAOAd+7+7CudjV1Boq80YJ+bmxsEtr+KYLk5Oz3hIPR+6BSbZcRO4bWxuqYkPkGauOblZ9kCEjBIjyV2MflArGmvZYohKjd1TDXcSRVRiZ3AbqV3+OZAXsLR9kWIIj/BxvUtZWHXC7hDAxVFlMeAJhK3qBhk7sFJFP8WIBTGQhykpOqi18XxKurgApib+TdDeBxy1rnCLvh7ZedwW0B0I=",
+        "translations": {
+          "en": {
+            "changelog": "- update dependencies"
+          }
+        },
+        "signatureDigest": "sha512"
+      },
       {
         "version": "1.3.4-dev.1",
         "phpExtensions": [],
@@ -208535,31 +208658,6 @@
         "translations": {
           "en": {
             "changelog": ""
-          }
-        },
-        "signatureDigest": "sha512"
-      },
-      {
-        "version": "1.3.4",
-        "phpExtensions": [],
-        "databases": [],
-        "shellCommands": [],
-        "phpVersionSpec": "*",
-        "platformVersionSpec": ">=34.0.0 <36.0.0",
-        "minIntSize": 32,
-        "download": "https://github.com/callmemagnus/nextcloud-frontend-insight/releases/download/v1.3.4/frontend_insight.tar.gz",
-        "created": "2026-10-17T14:55:07.335593Z",
-        "licenses": [
-          "agpl"
-        ],
-        "lastModified": "2026-10-17T14:55:07.374853Z",
-        "isNightly": false,
-        "rawPhpVersionSpec": "*",
-        "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "XIo2LitrH5mv4S3Uk+2j+aQ9P5YGIWSrI6uol3uYOyTqYVjAARgkg6kaJ9Q+gJgRQIZeXqbTBDsZxa3GQKRQcZqVm5wohbvXcLCUcmv+PeC48+/g4FUs+YytsqvZgPanNpQeM9WBgKxZGCWQobpcFKaIzbp0vd8bxKa0dAMUb+OM6HlGgUIFTuB3jud13SGryF5tsLD1qEj5ykdT1xzK/IY3SNdQepdFWfGqE4LFVRnhGVI3nBekL7HtsPl5WxPT45V4ufzR4yb75YWJbRP9oc5wvsaDZdsafotsQb7+IoOk8lVJgHo0torXGltd8xFbwXt2lT77rdz6QCqv0RyTJP082Oe9CbUGm2Fk00TP9RUs1Xn+B9KcpfT53MiNC/qGaqn3+XUOnkhZuGmcXmz0pf8TUVayoaOknvYGwY88Z/kQo+d4EfndK20F9eSmWJMFHuLPco8ncJVFLp7r4oBRgo6HRnGpx8NEV5zyQH5SDLhRx5MpLBpG7d7gd2zDBh9zrSPD1Ko3q+cG9dCzhLEG0h/g03JU8eIR2rogdqmyoA4JmvV14fN6lQQ1lAcZvY1Jo0pVr6RCwIC03k3BjKKFrZPijNZnxnDR3CwhVYtMUVtn0SVh1B5lnz3mEGQUkG4G+fK/6B/MGevlyfWSj6l2e/A9xu3OffbERXY0Aws5rvA=",
-        "translations": {
-          "en": {
-            "changelog": "- update dependencies"
           }
         },
         "signatureDigest": "sha512"
@@ -211168,27 +211266,27 @@
     "issueTracker": "https://github.com/certexi/certexi_sync/issues",
     "website": "https://github.com/certexi/certexi_sync",
     "created": "2026-11-17T17:08:19.211802Z",
-    "lastModified": "2026-11-27T22:19:13.339329Z",
+    "lastModified": "2026-11-28T17:34:05.254219Z",
     "releases": [
       {
-        "version": "0.2.0",
+        "version": "0.3.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=30.0.0 <35.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/certexi/certexi_sync/releases/download/v0.2.0/certexi_sync-0.2.0.tar.gz",
-        "created": "2026-11-27T22:19:13.328875Z",
+        "download": "https://github.com/certexi/certexi_sync/releases/download/v0.3.0/certexi_sync-0.3.0.tar.gz",
+        "created": "2026-11-28T17:34:05.241147Z",
         "licenses": [
           "agpl",
           "Apache-2.0"
         ],
-        "lastModified": "2026-11-27T22:19:13.377299Z",
+        "lastModified": "2026-11-28T17:34:05.305700Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=30 <=34",
-        "signature": "SdhcGof1aDPvZ7lDdNUOnEimvfOO/bMR5Pp+tnsj0hXagTMK8No2vQnn8PIP/uTX7S/MClRrmfZWMza7elNKzaeZ1jcRp/twm/bPgmiv0fmqcFhyrVWBDz15lobuDHQ4McClACUeJfEXNFAOMekXfTutRRIsaHManmUlHtal7Sj7EGwwmx7hH0V6bfhGCgvukCjaXXwR1i3W2bki2Mq4V6C1oRxHrdRXqKrexEQF6arCjVzqjcirR2WODT1AmJHsXyjuh2N8SnKhjX57fTAkMOjTwEU3vZXnSZTWBv4gFaeQsYGlGHoPElnb+wMmhChlx6g/M8OEVTRofYzB88mFOdfDX8SMe2iXJbWAf9PG7ZgPj0oTmMkUor2YQqdzDpQnf3OOjGvQGC96IB5zEMVGWqPg60MHly/IPsZw+0uRlPJ9iBXfnPx7U4fI98O0BXVaOD9P233zQBM3QbtOiksO3n/Gpg/X5WfUob4ILSV3G32SI5ez8n1asxHIIgPP23G+EW+RoWDifokadBx/wHWFqhLjxS6foKWIhYnsJ+qP3Lo8UDBmEaPCTJ6y+gWDOglLdthmUM5drg4sNv299Q5TM/yl+JlId4KW5I27gy1HNHweqYYg3+1rTawoqvb+ril77XR5cOeFk6gu/HfIgc29OhaqAIRSQZiT8jnV0yWWjh4=",
+        "signature": "I5eOQRySlW4hkVfuBR67vrTv/RRl7A2H71ZN+gARlKsfP5mSdlnDBMcWC7L5puxHUlqaiy0KszBai0q3k8Nv8xZ2IXSAO/+e6bfe/cWuwM/s4jLCiKpoKpNZzN9yQndWzY8fRwqYSjUKx2o7gmETMGLR+3s7yd0Q3TZFnl/TUYh3Lc764hnBRR25DsX04MnGCof6uGDtFFxA2i739X9doz5Ieq89d9nWMIe34eFfdNPCQt8C47UifKGiWZ3CBdP6WfuVLKeTuWeC+6co5ZnVfrFKyZjXE/+d1bqUTV6aR68z6brS5tBLLUQXlG2HMFnXkG/1NRQTP+JlL3aKfDjMqXYqhCKP0cqPpTaWeWzkC8hXNZetUt0C5YVdPaOeRbEApzTrCao8ico6kOeIKZZQHTEvURD/+S48nMhTSz6RYNv8Z3TggJCPPM/QWZn5Sfr71ZV9D4jvmOeNpnq4nLjtLbqYpyl0yGEZ/KKEyRc5uI5HAJ1Qvh+8AnxnQxwvtgwhhDjccdQGk0DvJSC1SDodeC1qDMQ8PBiKPm6pTFQak2EaLSxxMqW3BDpBSITWn0OwksdZKyWqMviUfVcy2D/WYHwxPtR86h0ULN38/D5AZpCocjiFFAWbgjD23WQNc5IQpq/0tKBVIFEZUIR8tboutsMbUGbeIfeqTR7tUtwwhXg=",
         "translations": {
           "en": {
             "changelog": ""
@@ -211203,7 +211301,7 @@
       "en": {
         "name": "Certexi Sync",
         "summary": "Change feed and batch row writes for Nextcloud Tables, used by Certexi Home nodes",
-        "description": "Lets a Certexi Home node keep Nextcloud Tables in sync efficiently.\n\n* A change journal records every row created, updated or deleted in Tables, so a node asks \"what changed since N?\" with one request instead of re-reading tables.\n* A batch endpoint applies many row creates, updates and deletes in one request and one database transaction.\n\nEverything goes through the Tables app's own services, so a user can only read or change rows they already can in Tables. The journal stores row and table IDs only (no cell values) and is pruned after 30 days."
+        "description": "Projects confirmed Certexi bookings into calendars explicitly bound by their owners.\n\nLets a Certexi Home node keep Nextcloud Tables in sync efficiently.\n\n* A change journal records every row created, updated or deleted in Tables, so a node asks \"what changed since N?\" with one request instead of re-reading tables.\n* A batch endpoint applies many row creates, updates and deletes in one request and one database transaction.\n\nEverything goes through the Tables app's own services, so a user can only read or change rows they already can in Tables. The journal stores row and table IDs only (no cell values) and is pruned after 30 days."
       }
     },
     "isFeatured": false,
@@ -217371,7 +217469,7 @@
     "issueTracker": "https://github.com/Fonds-Europe/nextcloud-fefs-cockpit/issues",
     "website": "https://github.com/Fonds-Europe/nextcloud-fefs-cockpit",
     "created": "null",
-    "lastModified": "2026-11-28T09:59:20.285Z",
+    "lastModified": "2026-11-29T10:01:11.575Z",
     "releases": [
       {
         "version": "null",
@@ -217386,7 +217484,7 @@
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-28T09:59:20.285Z",
+        "lastModified": "2026-11-29T10:01:11.575Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.1",
         "rawPlatformVersionSpec": ">=28 <32",
