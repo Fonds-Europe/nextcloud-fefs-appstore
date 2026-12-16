@@ -1812,26 +1812,26 @@
     "issueTracker": "https://github.com/elgorro/aiquila/issues",
     "website": "https://github.com/elgorro/aiquila",
     "created": "2026-02-07T08:59:00.236285Z",
-    "lastModified": "2026-12-09T00:23:03.378696Z",
+    "lastModified": "2026-12-16T00:02:36.031148Z",
     "releases": [
       {
-        "version": "0.7.2",
+        "version": "0.7.3",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.4.0 <8.6.0",
         "platformVersionSpec": ">=33.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/elgorro/aiquila/releases/download/nc-v0.7.2/aiquila.tar.gz",
-        "created": "2026-12-09T00:23:03.361864Z",
+        "download": "https://github.com/elgorro/aiquila/releases/download/nc-v0.7.3/aiquila.tar.gz",
+        "created": "2026-12-16T00:02:36.046874Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-12-09T00:23:03.438676Z",
-        "isNightly": false,
+        "lastModified": "2026-12-16T00:02:36.056824Z",
+        "isNightly": true,
         "rawPhpVersionSpec": ">=8.4 <=8.5",
         "rawPlatformVersionSpec": ">=33 <=36",
-        "signature": "Rna1859OsZROb2V3zgOsHIrzFH1mYKzCBsvQ4g+ze7FXu+5wkcwNczCTCS/wVGQk2cAZbE0Uu0cMuB4ptfwGz4ENHSbh2AHV/zX/2qMdI0Q6CDCXrkaXe42HjB9yOOyeLsls4jmYryfgBQOfc4qqRxkK+N+MkcBaOPnkaWKC8AwTS4ghAWz5n7srLfsZLpIiH5lusVNXLXNLf+qbDMJSlO7Ea+4U7pExyaKCHPwC9dsK8AzgYXrTbqQJ25EA+B1y9EeV6HiZf5J34BeBK9p9Y86vrwwTeupcgt5KBfyjwZGVmmemXm0YiQ1U3r2TZ9npE6pvEzk5s0sP7Bo9FRLIXA+qEyYPrldL7GUtpQKfQHd1whyJJ2gwid5C3yLG37rUIFXORhEkz1ljZrsiBwO6V/tet4YfviUfolQnunc38xupjudzwkLfY0TIEZ5CrSyTGKWTbSUtLbRyRh7ODSBsNU1EFvmTTWD3DARezlkYxZrLrdByhP+aPuIyNZgWh5AcyYo811IIwJHpVrGt/Sk/NH3p/buAN7g2frdD+GovDiM33B/LinYkNSUmgAcrqRLLWWhsoZ7LyX49eCT50oVw3lpTj9FLgRcTINQ5KXG43rooFtzdL+g8C/Lt3noiTZv5/LITb4X2eXV+k3DjNz9WHBGwfPFrzzIeVK3EVk+Hj9c=",
+        "signature": "QsubJa4KXYSX7VDeMCc7IA7WwOe9MH2QqqzqUPTmzMwFoQVpIq/VfU48QJBsVl4wslyc2Rj48h3W//l1ndjsp5t7XBrl2kUUoOgihz4tcPtYXTZpdR0jVKDspLQzgIvwqMzcPWmUM79dkXwa23w/iLUAa4NjhQoPsbIWCmtvPakR9AU8w2G/N6TH2+JWEUJNS8qaTLu8znfbubAxUmEnJQSCvLvbWCwahQMpW6WxTB58Sr21uLKBQhoLeM0HjVUso7SfTbWSCeCeFTUOqfxRKLT35C8gFnvKUihawoL7J3h0adFCQveOo55jq96EAP4FEFiCoP+CpKwi4hfiG+5p0MNPT0gjpi2mGNwFx0fsyxfCQdegjqnf54bdaKLYg1zPCwFh+Jt5CQVdoG7RFn4/8b8dc8vghm4NzAbCptLbKgU3DrKOcYiouQFYfNRZqTMqFf7AkrCJMX6jnWFuniBFbrDSs2jPh47IAMleQMOrEu7PrZ7eJXPB3wc4Vl9kNkdtcRoZOyEnq/4IQSDLWQBbuoLc07x+k4d7mo/Jw3eWDyB9ZTpTYN2W7l6037uTdMBy1uhFtZVfTaEAT+28/wGfziRek8ZPBPmnbieBILYeP9b+6xDkin0nFXNdTQEmYReJBbOi1yHIsRA+FqkO7g51sgAQWeMgAtup0sFNm8MbLlQ=",
         "translations": {
           "en": {
             "changelog": ""
@@ -1848,12 +1848,12 @@
         "platformVersionSpec": ">=33.0.0 <37.0.0",
         "minIntSize": 32,
         "download": "https://github.com/elgorro/aiquila/releases/download/nc-v0.7.2/aiquila.tar.gz",
-        "created": "2026-12-09T00:20:34.890179Z",
+        "created": "2026-12-09T00:23:03.361864Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-12-09T00:20:34.898855Z",
-        "isNightly": true,
+        "lastModified": "2026-12-09T00:23:03.438676Z",
+        "isNightly": false,
         "rawPhpVersionSpec": ">=8.4 <=8.5",
         "rawPlatformVersionSpec": ">=33 <=36",
         "signature": "Rna1859OsZROb2V3zgOsHIrzFH1mYKzCBsvQ4g+ze7FXu+5wkcwNczCTCS/wVGQk2cAZbE0Uu0cMuB4ptfwGz4ENHSbh2AHV/zX/2qMdI0Q6CDCXrkaXe42HjB9yOOyeLsls4jmYryfgBQOfc4qqRxkK+N+MkcBaOPnkaWKC8AwTS4ghAWz5n7srLfsZLpIiH5lusVNXLXNLf+qbDMJSlO7Ea+4U7pExyaKCHPwC9dsK8AzgYXrTbqQJ25EA+B1y9EeV6HiZf5J34BeBK9p9Y86vrwwTeupcgt5KBfyjwZGVmmemXm0YiQ1U3r2TZ9npE6pvEzk5s0sP7Bo9FRLIXA+qEyYPrldL7GUtpQKfQHd1whyJJ2gwid5C3yLG37rUIFXORhEkz1ljZrsiBwO6V/tet4YfviUfolQnunc38xupjudzwkLfY0TIEZ5CrSyTGKWTbSUtLbRyRh7ODSBsNU1EFvmTTWD3DARezlkYxZrLrdByhP+aPuIyNZgWh5AcyYo811IIwJHpVrGt/Sk/NH3p/buAN7g2frdD+GovDiM33B/LinYkNSUmgAcrqRLLWWhsoZ7LyX49eCT50oVw3lpTj9FLgRcTINQ5KXG43rooFtzdL+g8C/Lt3noiTZv5/LITb4X2eXV+k3DjNz9WHBGwfPFrzzIeVK3EVk+Hj9c=",
@@ -25555,29 +25555,29 @@
     "issueTracker": "https://github.com/whollaus/cobudget/issues",
     "website": "https://github.com/whollaus/cobudget",
     "created": "2026-07-14T04:21:39.748607Z",
-    "lastModified": "2026-12-15T12:40:42.119633Z",
+    "lastModified": "2026-12-16T11:24:13.685754Z",
     "releases": [
       {
-        "version": "1.3.6",
+        "version": "1.3.7",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=34.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/whollaus/cobudget/releases/download/v1.3.6/cobudget.tar.gz",
-        "created": "2026-12-15T12:40:42.113255Z",
+        "download": "https://github.com/whollaus/cobudget/releases/download/v1.3.7/cobudget.tar.gz",
+        "created": "2026-12-16T11:24:13.529140Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-12-15T12:40:42.183239Z",
+        "lastModified": "2026-12-16T11:24:15.031162Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "PQqlY8xeIVya3B0l74S0l4qgP+0p7lC7csNhfJ0YbWqmO9ulSH7pefUgSpLiDaQWFPi8X2u7QtCAirl5mDrqKa0bZxXx1VOT6hLgYVlam6jGXunogv18JCP5iGx6lRj1HgDhnYhthIxzOeG8Uv+CO2Y3V9oN/fEYQDm8n2w2PnO8l9ylEAIyW/U9IXbK8Tp9XFXyHy4lSwbzgYC3g4AH8EwYDrDF4DXzMdPY+wjRXpOiVep/8StPpgLoDSbpP+/cljyUJIAkzR0r+5v8I78xGzg9v1hZXP2DjY5Yoy2vFfBZCMkrHaWrc+RJAnuKASZcr3olFf90H5r63vJLXlqUtt7bITVVKVZajQ2N0B5fSZE0NW9dbaWwdI/MmQpAYiUouE29ZKRlyy7V8XBFv3kt63/zh+xAsTNDwOaRTDFPhFGglBjudd+b2YoOtnC6Tu0PUhctPb76UB7xVCD2Fldgd5Ao9HMRbkzpaDaqD/zrD6m7gxDvDMUmVBQ+HxUIHDEXgyjL7uDuhsFUf+wh9nBxK6wr+dDBFd2X3UCQjra25akou7TbF2AaICkR1z7SN1YnMOtbnCIpOX/1C9OeUGZagdcUKtMvdeVIn9eG+kO3Oj2Xgm4wVa5bnnzk/lDFjeVFUiuIKly1/RksP97nsNhBdjzJB0i/EiLNkUhm+CgRUnE=",
+        "signature": "siBVPiuX5RpFhH5IgW9gPwaJwDVhorySG6UCE5EP1XKI9opa+vRts3v4kShr1RfsTb5t8EFE9wurt5qmKj3Vvq6kI7ske19MDXgTpvnjLxZiJgCrp8CVeYfryeJE6GiyjXKTc1zD60Wam9aqF0ar6RVur4OORuZOEDrGOeWjAZnQjWxqX/2CNl702lFYXgekEC9oQisVI+c8DC+ftlMm0TxIPbwFeAqwLF/TVshssZRfpSrI5c6PzLhLT4OHeCd/Es+tYFS2koOJXuO4iLC7rXBaigkUaqHJTATqBF1pgjJwS5uZDP/aGVNqzWVDicHlMHFZQL6VHPOtyqyyYG2FBr30kBAW02/J7JcySBO21Kf4LnJzKaij5IvwJloXsZKXyVQcYKHjB7ie+wTc1q0tU0Ljk+pWVgPufVtqSlg6eHqR7YSrNzRa/oBaFS3Opph/Q3CIAY0b0rJhXntewhAiDMxcdh+fidABYHYY2azqe51FFnSrky4+VhcMR8vLAftAlkFm3oHmA92ulXITXayz6GyoCHctJRmVkSSZAg+gBf/5xBXmC1DR45oGDHJdP74azUXxYKpbgKPHU3tgilE70kRDQyU2UvXqU6m58ovTEf39VIZDRx6LWCspmCET3UKT7wCJ138RD5CLkiz+z1HoUR88iIYGjWTfOb/7QZCytdE=",
         "translations": {
           "en": {
-            "changelog": "- Record repayments between members as **Internal payment** in a shared area. The area shows the sender and recipient and includes the payment in balances, settlements and CSV exports. Personal income, expenses and reports stay unchanged.\n- Set member percentages to two decimal places. For equal splits such as thirds, CoBudget rotates the extra hundredth of a percentage point and distributes leftover cents across payments.\n- Use the calculator beside the amount field on phones and tablets to add, subtract, multiply or divide while entering a payment.\n- Pause recurring payments in archived areas and stop affected series when a member leaves. Recurring payments in active areas continue after settlement.\n- Keep shared reminder titles and dates fixed after settlement, including during calendar sync. Members can still add personal notes, complete or dismiss existing reminders.\n- Schedule folder imports across accounts in turn and limit each account to 50 rules. One account’s invalid backup schedule no longer interrupts other users’ backups.\n- Validate backup settings before restoring data, protect personal resets during concurrent operations and download unsupported receipt formats as attachments."
+            "changelog": "- Open **Settings → Areas and workspaces → Areas in new payments** to choose which areas appear when you start a payment from **Payments**. All active areas are visible by default. Your choices apply only to your account.\n- You can still start a payment inside a hidden area. Editing or copying a payment keeps its original area available.\n- The payment form keeps **Without area** first, then lists areas by how often they appear in your personal payments from the past six months. Ties and other area lists use alphabetical order."
           }
         },
         "signatureDigest": "sha512"
@@ -25660,22 +25660,22 @@
       "de": {
         "name": "CoBudget",
         "summary": "Persönliches Haushaltsbuch und gemeinsame Ausgaben in Nextcloud",
-        "description": "CoBudget verbindet ein persönliches Haushaltsbuch mit gemeinsamen Bereichen in Nextcloud. Du erfasst Einnahmen und Ausgaben und legst bei gemeinsamen Zahlungen fest, wer bezahlt hat und wie der Betrag aufgeteilt wird. Deine persönliche Übersicht berücksichtigt deinen Anteil; der gemeinsame Bereich zeigt die gesamte Zahlung und wer wem noch etwas schuldet.\n\nAuf dem Smartphone oder Tablet kannst du mit dem Rechner neben dem Betragsfeld einzelne Posten direkt bei der Eingabe zusammenzählen.\n\nCoBudget hat keine Anbindung an Bankkonten. Die Auswertungen beruhen auf den Zahlungen, die du erfasst.\n\n- Einnahmen und Ausgaben mit zweistufigen Kategorien und Zahlungspartnern, Labels und Tags erfassen. Ausgewählte Labels zeigen passende Kategorien und Zahlungspartner zuerst.\n- Wiederkehrende Zahlungen und Budgetziele planen; Auswertungen, Vergleiche und Prognosen nutzen\n- Prozentanteile auf zwei Nachkommastellen festlegen. Rückzahlungen zwischen Mitgliedern als interne Zahlungen erfassen, die nur die Salden im gemeinsamen Bereich ändern.\n- Belege in Nextcloud Files ablegen und eigene oder zahlungsbezogene Erinnerungen verwalten\n- Nextcloud, privaten Talk-Chat oder optionale E-Mails je unterstütztem Ereignis wählen; Erinnerungen mit einem Kalender synchronisieren\n- Optional Zahlungsdateien manuell oder automatisch aus einem Nextcloud-Ordner importieren\n- Berichte drucken, CSV exportieren und persönliche Exporte oder Admin-Backups erstellen\n- Getrennte Workspaces, mobile und Desktop-Ansicht sowie helles oder dunkles Design nutzen\n- Persönliche Einstellungen, Bereiche, Budgetziele und Verwaltung nach Themen öffnen\n- Integrationen über die externe API (Beta) mit persönlichen Schlüsseln und Workspace-Rechten verbinden\n\nVerfügbar auf Deutsch, Englisch, Französisch und Spanisch. Sichere Belegdateien separat in Nextcloud Files. Nach einer Wiederherstellung aus einem älteren Archiv oder dem Verschieben eines Belegs musst du ihn gegebenenfalls erneut anhängen.\n\nCoBudget setzt Nextcloud 34 oder neuer voraus."
+        "description": "CoBudget verbindet ein persönliches Haushaltsbuch mit gemeinsamen Bereichen in Nextcloud. Du erfasst Einnahmen und Ausgaben und legst bei gemeinsamen Zahlungen fest, wer bezahlt hat und wie der Betrag aufgeteilt wird. Deine persönliche Übersicht berücksichtigt deinen Anteil; der gemeinsame Bereich zeigt die gesamte Zahlung und wer wem noch etwas schuldet.\n\nAuf dem Smartphone oder Tablet kannst du mit dem Rechner neben dem Betragsfeld einzelne Posten direkt bei der Eingabe zusammenzählen.\n\nCoBudget hat keine Anbindung an Bankkonten. Die Auswertungen beruhen auf den Zahlungen, die du erfasst.\n\n- Einnahmen und Ausgaben mit zweistufigen Kategorien und Zahlungspartnern, Labels und Tags erfassen. Ausgewählte Labels zeigen passende Kategorien und Zahlungspartner zuerst.\n- Wiederkehrende Zahlungen und Budgetziele planen; Auswertungen, Vergleiche und Prognosen nutzen\n- Prozentanteile auf zwei Nachkommastellen festlegen. Rückzahlungen zwischen Mitgliedern als interne Zahlungen erfassen, die nur die Salden im gemeinsamen Bereich ändern.\n- Wähle, welche Bereiche bei neuen Zahlungen erscheinen. Die Bereiche, die du in den letzten sechs Monaten am häufigsten verwendet hast, stehen oben in der Liste.\n- Belege in Nextcloud Files ablegen und eigene oder zahlungsbezogene Erinnerungen verwalten\n- Nextcloud, privaten Talk-Chat oder optionale E-Mails je unterstütztem Ereignis wählen; Erinnerungen mit einem Kalender synchronisieren\n- Optional Zahlungsdateien manuell oder automatisch aus einem Nextcloud-Ordner importieren\n- Berichte drucken, CSV exportieren und persönliche Exporte oder Admin-Backups erstellen\n- Getrennte Workspaces, mobile und Desktop-Ansicht sowie helles oder dunkles Design nutzen\n- Persönliche Einstellungen, Bereiche, Budgetziele und Verwaltung nach Themen öffnen\n- Integrationen über die externe API (Beta) mit persönlichen Schlüsseln und Workspace-Rechten verbinden\n\nVerfügbar auf Deutsch, Englisch, Französisch und Spanisch. Sichere Belegdateien separat in Nextcloud Files. Nach einer Wiederherstellung aus einem älteren Archiv oder dem Verschieben eines Belegs musst du ihn gegebenenfalls erneut anhängen.\n\nCoBudget setzt Nextcloud 34 oder neuer voraus."
       },
       "en": {
         "name": "CoBudget",
         "summary": "Personal finances and shared expenses in Nextcloud",
-        "description": "CoBudget combines a personal household budget with shared areas in Nextcloud. You record income and expenses and, for shared payments, specify who paid and how the amount is divided. Your personal overview includes your share; the shared area shows the full payment and what members owe each other.\n\nOn phones and tablets, use the calculator beside the amount field to add up a payment as you enter it.\n\nCoBudget does not connect to bank accounts. Its reports are based on the payments you record.\n\n- Track income and expenses with two-level categories and payment partners, labels and tags. Selected labels prioritize matching categories and payment partners.\n- Plan recurring payments and budget goals; explore reports, comparisons and forecasts\n- Split costs by percentage to two decimal places. Record repayments between members as internal payments so they only affect the balances in the shared area.\n- Keep receipts in Nextcloud Files and manage independent or payment-linked reminders\n- Choose Nextcloud notifications, a private Talk chat or optional email for supported events; synchronize reminders with a calendar\n- Optionally import payment files manually or automatically from a Nextcloud folder\n- Print reports, export CSV and create personal exports or administrator backups\n- Use separate workspaces, mobile and desktop layouts, and light or dark appearance\n- Browse personal, area, budget goal and administration settings by topic\n- Connect integrations through the external API (Beta) with personal keys and workspace permissions\n\nAvailable in English, German, French and Spanish. Back up receipt files separately in Nextcloud Files. After restoring an older archive or moving a receipt, you may need to attach the file again.\n\nCoBudget requires Nextcloud 34 or newer."
+        "description": "CoBudget combines a personal household budget with shared areas in Nextcloud. You record income and expenses and, for shared payments, specify who paid and how the amount is divided. Your personal overview includes your share; the shared area shows the full payment and what members owe each other.\n\nOn phones and tablets, use the calculator beside the amount field to add up a payment as you enter it.\n\nCoBudget does not connect to bank accounts. Its reports are based on the payments you record.\n\n- Track income and expenses with two-level categories and payment partners, labels and tags. Selected labels prioritize matching categories and payment partners.\n- Plan recurring payments and budget goals; explore reports, comparisons and forecasts\n- Split costs by percentage to two decimal places. Record repayments between members as internal payments so they only affect the balances in the shared area.\n- Choose which areas appear in new payments. The form puts your most frequently used areas from the past six months at the top of the area list.\n- Keep receipts in Nextcloud Files and manage independent or payment-linked reminders\n- Choose Nextcloud notifications, a private Talk chat or optional email for supported events; synchronize reminders with a calendar\n- Optionally import payment files manually or automatically from a Nextcloud folder\n- Print reports, export CSV and create personal exports or administrator backups\n- Use separate workspaces, mobile and desktop layouts, and light or dark appearance\n- Browse personal, area, budget goal and administration settings by topic\n- Connect integrations through the external API (Beta) with personal keys and workspace permissions\n\nAvailable in English, German, French and Spanish. Back up receipt files separately in Nextcloud Files. After restoring an older archive or moving a receipt, you may need to attach the file again.\n\nCoBudget requires Nextcloud 34 or newer."
       },
       "es": {
         "name": "CoBudget",
         "summary": "Presupuesto personal y gastos compartidos en Nextcloud",
-        "description": "CoBudget combina un presupuesto personal con áreas compartidas en Nextcloud. Registras ingresos y gastos y, para los pagos compartidos, indicas quién pagó y cómo se reparte el importe. Tu vista personal incluye tu parte; el área compartida muestra el pago completo y cuánto se deben los miembros entre sí.\n\nEn móviles y tabletas, usa la calculadora situada junto al campo del importe para sumar los conceptos al registrar un pago.\n\nCoBudget no se conecta a cuentas bancarias. Los informes se basan en los pagos que registras.\n\n- Registra ingresos y gastos con categorías y destinatarios de pagos de dos niveles, etiquetas y tags. Las etiquetas seleccionadas dan prioridad a las categorías y los destinatarios de pago correspondientes.\n- Planifica pagos recurrentes y objetivos de presupuesto; consulta informes, comparaciones y previsiones\n- Reparte los gastos con porcentajes de dos decimales. Registra los reembolsos entre miembros como pagos internos para ajustar solo los saldos del área compartida.\n- Guarda justificantes en Nextcloud Files y gestiona recordatorios independientes o vinculados a pagos\n- Elige Nextcloud, un chat privado de Talk o correo opcional según el evento; sincroniza recordatorios con un calendario\n- Opcionalmente, importa archivos de pagos manual o automáticamente desde una carpeta de Nextcloud\n- Imprime informes, exporta CSV y crea exportaciones personales o copias de seguridad de administrador\n- Usa espacios de trabajo separados, vistas para móvil y escritorio y temas claro u oscuro\n- Consulta por tema los ajustes personales, de áreas, de objetivos presupuestarios y de administración\n- Conecta integraciones mediante la API externa (beta) con claves personales por espacio de trabajo\n\nDisponible en inglés, alemán, francés y español. Guarda los justificantes por separado en Nextcloud Files. Si restauras una copia antigua o mueves un justificante, puede que debas adjuntar el archivo de nuevo.\n\nCoBudget requiere Nextcloud 34 o posterior."
+        "description": "CoBudget combina un presupuesto personal con áreas compartidas en Nextcloud. Registras ingresos y gastos y, para los pagos compartidos, indicas quién pagó y cómo se reparte el importe. Tu vista personal incluye tu parte; el área compartida muestra el pago completo y cuánto se deben los miembros entre sí.\n\nEn móviles y tabletas, usa la calculadora situada junto al campo del importe para sumar los conceptos al registrar un pago.\n\nCoBudget no se conecta a cuentas bancarias. Los informes se basan en los pagos que registras.\n\n- Registra ingresos y gastos con categorías y destinatarios de pagos de dos niveles, etiquetas y tags. Las etiquetas seleccionadas dan prioridad a las categorías y los destinatarios de pago correspondientes.\n- Planifica pagos recurrentes y objetivos de presupuesto; consulta informes, comparaciones y previsiones\n- Reparte los gastos con porcentajes de dos decimales. Registra los reembolsos entre miembros como pagos internos para ajustar solo los saldos del área compartida.\n- Elige qué áreas aparecen al crear un pago. Las áreas que más has usado en los últimos seis meses aparecen al principio de la lista.\n- Guarda justificantes en Nextcloud Files y gestiona recordatorios independientes o vinculados a pagos\n- Elige Nextcloud, un chat privado de Talk o correo opcional según el evento; sincroniza recordatorios con un calendario\n- Opcionalmente, importa archivos de pagos manual o automáticamente desde una carpeta de Nextcloud\n- Imprime informes, exporta CSV y crea exportaciones personales o copias de seguridad de administrador\n- Usa espacios de trabajo separados, vistas para móvil y escritorio y temas claro u oscuro\n- Consulta por tema los ajustes personales, de áreas, de objetivos presupuestarios y de administración\n- Conecta integraciones mediante la API externa (beta) con claves personales por espacio de trabajo\n\nDisponible en inglés, alemán, francés y español. Guarda los justificantes por separado en Nextcloud Files. Si restauras una copia antigua o mueves un justificante, puede que debas adjuntar el archivo de nuevo.\n\nCoBudget requiere Nextcloud 34 o posterior."
       },
       "fr": {
         "name": "CoBudget",
         "summary": "Budget personnel et dépenses partagées dans Nextcloud",
-        "description": "CoBudget réunit un budget personnel et des espaces partagés dans Nextcloud. Vous enregistrez vos revenus et dépenses et, pour les paiements partagés, indiquez qui a payé et comment répartir le montant. Votre vue personnelle tient compte de votre part ; l’espace partagé affiche le paiement complet et les sommes dues entre membres.\n\nSur téléphone ou tablette, utilisez la calculatrice à côté du champ du montant pour additionner les postes lors de la saisie.\n\nCoBudget ne se connecte pas aux comptes bancaires. Les rapports reposent sur les paiements que vous enregistrez.\n\n- Suivez revenus et dépenses avec catégories et partenaires de paiement sur deux niveaux, libellés et tags. Les libellés sélectionnés placent les catégories et partenaires de paiement correspondants en tête des suggestions.\n- Planifiez paiements récurrents et objectifs budgétaires ; consultez rapports, comparaisons et prévisions\n- Répartissez les frais avec des pourcentages à deux décimales. Enregistrez les remboursements entre membres comme paiements internes pour ajuster uniquement les soldes de l’espace partagé.\n- Conservez les justificatifs dans Nextcloud Files et gérez des rappels autonomes ou liés à un paiement\n- Choisissez Nextcloud, une conversation Talk privée ou l’e-mail facultatif selon l’événement ; synchronisez les rappels avec un calendrier\n- En option, importez des fichiers de paiements manuellement ou automatiquement depuis un dossier Nextcloud\n- Imprimez des rapports, exportez en CSV et créez des exports personnels ou des sauvegardes administrateur\n- Utilisez des espaces de travail séparés, un affichage mobile ou bureau et un thème clair ou sombre\n- Retrouvez par rubrique les paramètres personnels, ceux des espaces et des objectifs budgétaires, ainsi que ceux de l’administration\n- Connectez vos intégrations via l’API externe (bêta) avec des clés personnelles par espace de travail\n\nDisponible en anglais, allemand, français et espagnol. Sauvegardez les justificatifs séparément dans Nextcloud Files. Après la restauration d’une ancienne archive ou le déplacement d’un justificatif, vous devrez parfois joindre le fichier à nouveau.\n\nCoBudget nécessite Nextcloud 34 ou une version ultérieure."
+        "description": "CoBudget réunit un budget personnel et des espaces partagés dans Nextcloud. Vous enregistrez vos revenus et dépenses et, pour les paiements partagés, indiquez qui a payé et comment répartir le montant. Votre vue personnelle tient compte de votre part ; l’espace partagé affiche le paiement complet et les sommes dues entre membres.\n\nSur téléphone ou tablette, utilisez la calculatrice à côté du champ du montant pour additionner les postes lors de la saisie.\n\nCoBudget ne se connecte pas aux comptes bancaires. Les rapports reposent sur les paiements que vous enregistrez.\n\n- Suivez revenus et dépenses avec catégories et partenaires de paiement sur deux niveaux, libellés et tags. Les libellés sélectionnés placent les catégories et partenaires de paiement correspondants en tête des suggestions.\n- Planifiez paiements récurrents et objectifs budgétaires ; consultez rapports, comparaisons et prévisions\n- Répartissez les frais avec des pourcentages à deux décimales. Enregistrez les remboursements entre membres comme paiements internes pour ajuster uniquement les soldes de l’espace partagé.\n- Choisissez les espaces proposés pour les nouveaux paiements. Les espaces les plus utilisés ces six derniers mois apparaissent en tête de liste.\n- Conservez les justificatifs dans Nextcloud Files et gérez des rappels autonomes ou liés à un paiement\n- Choisissez Nextcloud, une conversation Talk privée ou l’e-mail facultatif selon l’événement ; synchronisez les rappels avec un calendrier\n- En option, importez des fichiers de paiements manuellement ou automatiquement depuis un dossier Nextcloud\n- Imprimez des rapports, exportez en CSV et créez des exports personnels ou des sauvegardes administrateur\n- Utilisez des espaces de travail séparés, un affichage mobile ou bureau et un thème clair ou sombre\n- Retrouvez par rubrique les paramètres personnels, ceux des espaces et des objectifs budgétaires, ainsi que ceux de l’administration\n- Connectez vos intégrations via l’API externe (bêta) avec des clés personnelles par espace de travail\n\nDisponible en anglais, allemand, français et espagnol. Sauvegardez les justificatifs séparément dans Nextcloud Files. Après la restauration d’une ancienne archive ou le déplacement d’un justificatif, vous devrez parfois joindre le fichier à nouveau.\n\nCoBudget nécessite Nextcloud 34 ou une version ultérieure."
       }
     },
     "isFeatured": false,
@@ -38038,7 +38038,7 @@
     "issueTracker": "https://github.com/joshuabke/nextcloud-deliver/issues",
     "website": "",
     "created": "2026-10-05T18:02:34.554078Z",
-    "lastModified": "2026-12-11T00:19:29.187751Z",
+    "lastModified": "2026-12-16T00:08:46.745277Z",
     "releases": [
       {
         "version": "0.8.0",
@@ -38069,26 +38069,26 @@
         "signatureDigest": "sha512"
       },
       {
-        "version": "0.23.0",
+        "version": "0.24.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.2.0",
         "platformVersionSpec": ">=33.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/joshuabke/nextcloud-deliver/releases/download/v0.23.0/deliver-0.23.0.tar.gz",
-        "created": "2026-12-11T00:19:29.180931Z",
+        "download": "https://github.com/joshuabke/nextcloud-deliver/releases/download/v0.24.0/deliver-0.24.0.tar.gz",
+        "created": "2026-12-16T00:08:46.734581Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-11T00:19:29.230189Z",
+        "lastModified": "2026-12-16T00:08:46.781863Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2",
         "rawPlatformVersionSpec": ">=33 <=35",
-        "signature": "oz2EWT2SQTAWRnmspRdFIYG9KS3Sm9ruXKhvhbEHRm7wwKnyTDhWhmU+etvdE7HoGs/BZeKEgoW1c+5KIGEkOuFRcByhTTYG43KMpseJkMzsvy4OX8+TF6A8pInHpyt2wVGYvMJpC5B2Y1chhvwjE8u5KryFRI0h0drYSPpeY/pBn+hM9BUX3NPAoBtLfXk+1KMuD5mRPgnxIbDbDVx2g6w5jp3ShxrJ4EOyx+QDFeSTQtoFIaBzs+jwCU1vgQIXwqgkHhy/ssNs8vPm+bk3UtHoSJ4Dwfvp5aoBahjr5PE8yLknaMrnTizG4NJdLjFMHOlGg0mYfvc8DTtRSy4oItENuaXTLy6Uqj97n7ZdQeZ36salKoGZRPuaPRiUY+xRM79BnrZttaGKev9Cjfto0g1lMxQ8ke8qoszwPstHvrusD7aq801OxYM1OqA4qrJwPFe1csXCm/0JUVHSzVsybcAGuUMGUUhVQWDtlgN2GxLLkOU+PMZWQG8AAZ1eZgJQusp1oQj6z+lb7OSHVP52WYKktMVKbjXojUe8f3Kq6SDLJOH4kn5A1JFUfQh56WtG8KZE3eZVr+cUFmaq1xJ4QKEYteYPafXxEFz1eyIuHgJktic8OYSmEFBXNc49PCIw1Qt07xEsg/xJAlAd8gPZA2+nQzNlyscowjwKgyxNPMw=",
+        "signature": "IndnR1zqjeWEVEWGscSzwlPr5BaGHwMwVX6ijXfOO6Jx+cK3zVXPSrQJLhSMAuY72d7zavH1SskNRLtafpnoDzGROlSsOWyZGk4CaFXxWloxo1lsRYzODbCxhTWmbbEFh2dx1921nSS4EPYOmtqCNMb+q4xdlTFeH+W+cHrF6czWUCy8rr0VPIwtoP1WA5Q7/1XbxNEk8l/ywFn48YniToDI/r6SAJ3T/+DOqMZVlZ3XmbE6QbVO38hysuDxY/hEZkbsZHmOJnO/InmPBqMJLuDV4sO+GSNqLU5SYe83hMgvFYBo5oD3P/X3w+Y+aRFpWiJspY/VtCvHhOPOPKJ8zBqOn2GAv5qk3O+M6Ce/PSlzO0lH8N2o2AhyMf4tghRzI1I3ZAavvR1IwuiuKQEWKCj76R9GMuTCjyBKLlDdPmMaPUWMLvEk5B+mpWmR5YUl9qs8ccWc6CoclDEyNLpfXC3fmzOdFgRukZVyn7hF0pPh8uGj3laPF4/oIwBuTeu7YT59z8PQTITjbcpd6h61zzbZ06aodWzGIayUdf81jFtheAAk8KCtmsfLDUvqf1xt7+Sbl8fHotgn2ICLjxQ2A3vABhNa4Ql9dtOinHaC5b6CLSkCUIUTR94NI+UtKq3r+zY2sJGGuSWkcAToZyl8ZBTDV1XhHpzYnZ5Y74Rt42U=",
         "translations": {
           "en": {
-            "changelog": "### Added\n\n- Waveform in the seek bar of audio ([#375](https://github.com/joshuabke/nextcloud-deliver/pull/375)).\n\n### Fixed\n\n- Click on a Waveform in Compare seeking instead of playing ([#373](https://github.com/joshuabke/nextcloud-deliver/pull/373)).\n- Waveform missing in Compare ([#374](https://github.com/joshuabke/nextcloud-deliver/pull/374)).\n- Range times covering the time display in Compare ([#376](https://github.com/joshuabke/nextcloud-deliver/pull/376)).\n- No error shown when a local file makes no Proxy ([#377](https://github.com/joshuabke/nextcloud-deliver/pull/377)).\n- Original on this computer refused for its date alone ([#378](https://github.com/joshuabke/nextcloud-deliver/pull/378)).\n- Audio uploads waiting for the next background job ([#379](https://github.com/joshuabke/nextcloud-deliver/pull/379))."
+            "changelog": "### Added\n\n- Delete a Project together with its files ([#384](https://github.com/joshuabke/nextcloud-deliver/pull/384)).\n- Archive finished Projects ([#385](https://github.com/joshuabke/nextcloud-deliver/pull/385)).\n- Make missing derived media for several Assets at once ([#387](https://github.com/joshuabke/nextcloud-deliver/pull/387)).\n\n### Fixed\n\n- Review lost when the owner of a shared file moves it to the trash ([#383](https://github.com/joshuabke/nextcloud-deliver/pull/383))."
           }
         },
         "signatureDigest": "sha512"
@@ -38096,27 +38096,27 @@
     ],
     "screenshots": [
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvcmV2aWV3LnBuZz92PTAuMjMuMA==",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvcmV2aWV3LnBuZz92PTAuMjQuMA==",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvYXVkaW8ucG5nP3Y9MC4yMy4w",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvYXVkaW8ucG5nP3Y9MC4yNC4w",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvY29tcGFyZS5wbmc_dj0wLjIzLjA=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvY29tcGFyZS5wbmc_dj0wLjI0LjA=",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvcHJvamVjdC5wbmc_dj0wLjIzLjA=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvcHJvamVjdC5wbmc_dj0wLjI0LjA=",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvdXBsb2Fkcy5wbmc_dj0wLjIzLjA=",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvdXBsb2Fkcy5wbmc_dj0wLjI0LjA=",
         "smallThumbnail": ""
       },
       {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvcGhvbmUucG5nP3Y9MC4yMy4w",
+        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2pvc2h1YWJrZS9uZXh0Y2xvdWQtZGVsaXZlci9tYWluL2RvY3Mvc2NyZWVuc2hvdHMvcGhvbmUucG5nP3Y9MC4yNC4w",
         "smallThumbnail": ""
       }
     ],
@@ -50065,29 +50065,29 @@
     "issueTracker": "https://github.com/puavo-org/externalportal/issues",
     "website": "",
     "created": "2022-11-16T18:55:27.061256Z",
-    "lastModified": "2026-11-20T09:11:07.727991Z",
+    "lastModified": "2026-12-16T11:15:34.055092Z",
     "releases": [
       {
-        "version": "3.0.0",
+        "version": "3.1.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=33.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/puavo-org/externalportal/releases/download/v3.0.0/externalportal.tar.gz",
-        "created": "2026-11-20T09:11:07.722325Z",
+        "download": "https://github.com/puavo-org/externalportal/releases/download/v3.1.0/externalportal.tar.gz",
+        "created": "2026-12-16T11:15:34.031384Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-20T09:11:07.759081Z",
+        "lastModified": "2026-12-16T11:15:34.137173Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=33 <=35",
-        "signature": "N8ZcSncGdnPXS0CC85JH+Rk/p0eO0EphEhYqgRc6mcXoxeoxR+FO/0Y2haUJaB/a\n2UzX50vvR9R8x9Qs+it0PJdF/Fci23eOIBD6tqyuegQHGFerWJhesKBEPzLFHULP\nJ65PxWPqgi0Q2Ll4TD1mUndfA0rWFaHncxrBo2mLkSlprVEynJ/t4wrQRBxsQ9cO\nZ2Ej2HmumVe9LhWuDXvVoAMtMoRcV25RVBRGQdMpXQTX6LnxoIutaL4W8HY4quSy\nQ5j86Ze2/fX64jCulaulaNS5gj3woqus2U2EEo9Ap7mmm0JoNLlaCwYzbHVVJ8ZL\n9BoL/mcAglxXQP2k5asLaz6Hk3ItS8nulB7WTclZe20u+bYsNeiUypgsKpknXc4U\n6eqX5aPZrzH9r9W68ZpPB5csgFA8Mu2syMhNeMhf+JOweOP2rVIGOB0HrxCJkoze\n/7LAwwOnoOOBveQ5y7hzO/fezOICjEa28Ds2YL1cqZfxnVvi8M4rrLpJPiBe85p5\n1/Ivhffig7CIsRg8mRwKJIhs6lpbKf5vvqddFYDS390ZfZxLQAOeBLhyPLYEe41o\nUJEEpoTLYYRsOpmD628LBbGlex4kwhwxABqLSPL19By8Vx3J2UGqwgyo2Oum6I6u\n9lJjaMPJnPNfgcylv3wY1ILRIMWubm7p4ruBLMW5Llc=",
+        "signature": "V3GcJzKnzbWkjW8x73AVeMfYiX8dkEX2gx3ioIUSwaqdCJcmpn8SOud1rtawWSu/\n7ltShAuYXBEmHEh07QzAlN+574qTS+wWig8vT/1gQpa/S3MUcoHUop2GArfSzftv\ng9YOURagLuQ/8NDgCAUh7p+GGPNoMj154PLPoooznaY5VzZFJ2v/OHGBcwygZOlp\n9EWCJUhdHOcUHgHwMpSE2Ooip0NAwz6kT1uBQy3YeAdrk4KiIkudspGNmoA8KZQf\nTvJoS8XpND6zana8P5EplTJ5MwLZGYeIoUWj71IdFm7ORix0uVszWjoNg35Ewpi8\n06E4hwGkpZnuMU0jkXePPtEIMx2+Zul1+ETRyKq0LHAV9pi4B7Q4Knsh7rql2szR\nCnKU8x9e/9hTTygxvuKtf83luJ+crmO3pkdKchyiMSn9wLfvBLRCznX11V+9Svo9\nDvJ/tOY3qCqYHiSoKOXfjX6QJY8bdCxbj+QCvWThPvwb/oNy0cEJxARTylUX+qT9\npTOhjZEKqD0JYL/tN5VAXlxB7YLgXoRw+uQkQ6rSHFofLjt0LM6p5No7uvTPkfcp\nmEE4hjmfeJabzeop3d968DcxZg5nvZe2c6MGshZANvKzHhsVRoz4rTgM6wNaiQIz\nrvOVxz8AawBuNXr1XZxRS2cNBOBA7rMXIF54E3z9ut0=",
         "translations": {
           "en": {
-            "changelog": "### Changed\n- Redesigned the dashboard widget with the Nextcloud design system: sites are shown as round app icons like the app menu, with loading, error and empty states.\n- Redesigned the admin settings page with Nextcloud components and a live preview of the widget.\n- New icon styles: theme color, monochrome, custom color and original icons.\n- New icon size setting (small, medium or large). It replaces the \"Limit icon size\" option.\n- Raster icons (PNG, JPG, GIF) are drawn no larger than their natural size, so they no longer blur. SVG icons fill the icon circle.\n- The widget supports dark and high contrast themes.\n- New App Store screenshots.\n- Update Finnish and German translations.\n### Fixed\n- Original icons stay visible on dark themes.\n- The selected icon size is shown in forced colors mode.\n- Update follow-redirects to 1.16.3 and qs to 6.17.1 for security advisories."
+            "changelog": "### Added\n- App shortcuts: admins can add any Nextcloud app from the app menu, such as Talk, to the widget. They are shown before the external sites, in the chosen order, and each user only sees the apps they have access to. This replaces the \"Show Files link\" option; an enabled Files link is kept on upgrade.\n### Changed\n- New App Store screenshots: three images of the same size, so they are no longer stretched in the App Store.\n- Update runtime dependencies: @nextcloud/vue to 9.15.0 and vue to 3.5.47.\n- Update development dependencies, including vite, rector/rector, eslint and typescript-eslint.\n- Update Finnish and German translations.\n### Fixed\n- App icons, such as Files, are visible with the original icons style on light themes.\n- Update dompurify to 3.5.1 for security advisories (GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j).\n- Update cross-spawn, fast-xml-parser, minimatch and semver in the build tooling for security advisories."
           }
         },
         "signatureDigest": "sha512"
@@ -50196,10 +50196,6 @@
     "screenshots": [
       {
         "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3B1YXZvLW9yZy9leHRlcm5hbHBvcnRhbC9tYWluL3NjcmVlbnNob3RzL2Rhc2hib2FyZC5wbmc=",
-        "smallThumbnail": ""
-      },
-      {
-        "url": "https://usercontent.apps.nextcloud.com/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3B1YXZvLW9yZy9leHRlcm5hbHBvcnRhbC9tYWluL3NjcmVlbnNob3RzL2Rhc2hib2FyZC1kYXJrLnBuZw==",
         "smallThumbnail": ""
       },
       {
@@ -51888,32 +51884,32 @@
     "issueTracker": "https://gitlab.com/outils-communes/fiches/-/issues",
     "website": "https://gitlab.com/outils-communes/fiches",
     "created": "2026-12-15T10:01:02.332767Z",
-    "lastModified": "2026-12-15T16:34:18.482909Z",
+    "lastModified": "2026-12-15T22:18:37.287031Z",
     "releases": [
       {
-        "version": "0.7.0",
+        "version": "0.9.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.3.0",
         "platformVersionSpec": ">=35.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://gitlab.com/outils-communes/fiches/-/releases/v0.7.0/downloads/fiches-0.7.0.tar.gz",
-        "created": "2026-12-15T16:34:18.477443Z",
+        "download": "https://gitlab.com/outils-communes/fiches/-/releases/v0.9.0/downloads/fiches-0.9.0.tar.gz",
+        "created": "2026-12-15T22:18:37.281294Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T16:34:18.551576Z",
+        "lastModified": "2026-12-15T22:18:37.352756Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.3",
         "rawPlatformVersionSpec": ">=35 <=35",
-        "signature": "OUp25OG9Buu38b0j7HClRpnfMOzw30i3W4cFHhF2hc2IVN7+Ik6VtEO0cuVoMCu5WgW5rZCd7+VPZrCijxUMbRAhpVG5qJVdiLWUnv5AEM6XyAuMt8PmNt+LrWyioS/nwX1AxbUY0JruLbIe2ucYMscuDldPTIOTZ9lbWNP8Gxxcq9HWR06QQ/QwDrDq74uClg9CVckGT4Z1UnIYWMTF6uM4TLq4b/y34BQIT9Ilt2SHnNt1GXf1h27rq0FM6T8hTwCT1zy5CpoeR037rk5BSmvdD7PLftPG17J0blz+6Od/hybznQl2vcuBEgtt7ljDBtBujBvsxyB+W7asCZRkn0Rs6zOsXNR2Ho8CTr4HV3eioVoNkMJ2LEP7oRIBLDLvueQTAUJpzVtDzLFs/hrDCVwJmGsQmX3H05U8FSD+/hk6Xg2jUtSwRE8fjraJYaF1wbEtNf6uMJ44ONskRdS4Tm5CepOHrfFQpvxDPAHx4imPKsgCsapwicPHy0dN2xtltvrRuyrdGFvfquMv9942oEcu2BlnfJe8gWf0c8v08Ut/E8wN5uiHDYAf5Cy1Z703TydDJkUX8DvHHItwnAWZjHFCU0c+4MpoW8/Y0y6iMOaAUCBTmsKIL66RKFp8HRIOdBeOw7Cz41CuI7dmzFPhhseMZ2NgedcJIHl+ZtTxW+k=",
+        "signature": "RigUjo6h5cRb7RwoieYyS/VphiEsZ7OA6kgsFV/nZn6Q33YGuVuKSvtJHRQW3V4m/FXErqtlk8kDokTwbubO4+hWSKTb5DaYAOhXodo9EtdyNESWunIq9PwOgLleQIL9/I12apBOneb7NiL76UnZ26ZX0RsipFBbKNjb4p62WAcGwClaCbqj2VeoR4yef7MTA2hSBK5xE7x18eHdh1GkRg4qSG3HXr3Ph+uErDZSbyPBMJ2fIpczZCHYPajBCkWz2iaj8CFd9Xarp9IyPFxpW1/mV25YigeEgJB+zuM0GA3hvi0c34talyZqD/0miFxFWIjhAbrOzkskEBIE3Vn/2X8dalyNRXnIjoaKmVw2bjtfvP0Fo4jDM4Si6jUxCkeXOYJJBjLwSD5FFdSbbexl4siwqmqh+Gbo5SZAY1LhIAKgaiQ+RLROmxBroO4D0obrzatQgG8cemQwXSWQOpNWtuWVgomWfkLbRx64XBagjw49Gxawe0sf6eksy3hZmc5CgBsA5nNS1Pt2CQ4HB7+IGlCQ0r/+F9m0kE3KlixiK+0OE/K4Cdt52B4XXi8c0Gr1h7hDXGfg2+dl5D3rxsrf47b2hSnrDFldfUpECBu8k8UZuw8fUWvwidCtjf3VwlGDOuaPkXdWr6HonO2hRSIs3+xPwuY2FSAVa++KZAF9m9M=",
         "translations": {
           "en": {
-            "changelog": "### Added\n\n- A link to the worked example of `doc/spreadsheets.md`, \"How to prepare a spreadsheet\", on the home page and under the remarks about a spreadsheet.\n\n### Fixed\n\n- The Back button closes the open card instead of leaving the spreadsheet, and keeps the search and the filters. After a change of sheet, it returns to the previous sheet.\n- A link copied from the sheet shown first names this sheet, so it still opens the same card when another sheet comes first later."
+            "changelog": "### Added\n\n- After following the link of a cell to a card of another spreadsheet, \"Back to\" and the name of the card you came from, on the card and at the top of the page."
           },
           "fr": {
-            "changelog": "- Un lien vers l'exemple suivi de `doc/spreadsheets.fr.md`, « Comment préparer un tableur », sur l'accueil et sous les remarques d'un tableur.\n- Le bouton Retour ferme la fiche ouverte au lieu de quitter le tableur, et garde la recherche et les filtres. Après un changement d'onglet, il ramène à l'onglet précédent.\n- Un lien copié depuis l'onglet montré en premier nomme cet onglet : il ouvre encore la même fiche si un autre onglet passe en premier."
+            "changelog": "- Après un lien de cellule vers la fiche d'un autre tableur, « Revenir à » et le nom de la fiche de départ, sur la fiche et en haut de la page."
           }
         },
         "signatureDigest": "sha512"
@@ -84791,33 +84787,33 @@
     ],
     "userDocs": "https://github.com/chenasraf/nextcloud-habitica/blob/master/README.md",
     "adminDocs": "https://github.com/chenasraf/nextcloud-habitica#installation",
-    "developerDocs": "https://github.com/chenasraf/nextcloud-habitica#development",
+    "developerDocs": "https://github.com/chenasraf/nextcloud-habitica/blob/master/DEVELOPMENT.md",
     "issueTracker": "https://github.com/chenasraf/nextcloud-habitica/issues",
     "website": "https://github.com/chenasraf/nextcloud-habitica",
     "created": "2026-12-04T12:18:30.841781Z",
-    "lastModified": "2026-12-06T15:54:10.318137Z",
+    "lastModified": "2026-12-16T07:50:57.056188Z",
     "releases": [
       {
-        "version": "1.1.0",
+        "version": "1.2.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=29.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/chenasraf/nextcloud-habitica/releases/download/v1.1.0/habitica-v1.1.0.tar.gz",
-        "created": "2026-12-06T15:54:10.313586Z",
+        "download": "https://github.com/chenasraf/nextcloud-habitica/releases/download/v1.2.0/habitica-v1.2.0.tar.gz",
+        "created": "2026-12-16T07:50:57.048938Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-06T15:54:10.348624Z",
+        "lastModified": "2026-12-16T07:50:57.094228Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=29 <=36",
-        "signature": "rKaGzzQzxko9PJM1tfsBusfZB8X0crZMdmdkrrBPUvJP+bx0Gi5zbUiuGpaF8fSr7QJ+vuBJTAJyGhBfKcv09ZaWBqEj+KIPesNstITLltO1XpgYusDbfeK4oXSq3uNBMWX2sKgIft+pJsIqKfjweONmLjG6JFx2GgtYqZkMx3IboqoytkoYrNXbwr9G65lGrT/orACnZ7ybHpYJTiuiGb9CK0+VSywiwl+XAoINI/vvalEk00rSzzUE0/YOUwCWLmBxrAJ4n45DPKr6U54rQ6nWsqyiUKP2GAJg1JNU2YNyVjDp1jJlrnZLRUDos0yPRanTCeNvpIYMpMa1zHLgAjU/7wwYsdfA4RBzpDBhxTKISi65DbQRyd1nshO6OIg2bClaIIDepRlMTS2pGJHRfKKO33Jz+TZSU1IUD2WxaRZL836eSmXLUav0LYXUeKxgn4wUKTljEIbnCQeQLe4JGncFL/DD8M3bCH4hnhn/WP7XCd35I3L/J7UyhBLbzAMbAJIkje54gcWq9Ug3oOkaKTzeITjdhjHxRFzK0JkpHEmkL5UIQE3LH8YlUycMvYkh8yjvU0bzt8ZeL54LSnf81r0KzaftS2F8LX5MWLrxBpKMhN8aPrfX6Y4bpDYSkd7Mfagd+FBuXH+Ry1lMlX5UQHOPuDEUBou2dbGX5mmfCME=",
+        "signature": "N6PrzXqUWrrj9mjYj9rjzxBscjsirHOJpRxv3YEUeV+8G9urYzG42JB+ITtCXBc+EUfqWkbQOojV2bzUfaCg294dFPqpJSo+JB9+4LUYHTJzzFhaYriO/ssLeRXOZzKuaPaH5A1wPmX8UTLpHjHyrluxlcYryjYpwsqy04JJK/2c5qDHMeHhBJkN1hnmqIbA65oa5ILVkCKCGDV+Xohcpf37FChIdOyajzCyMKYyjMo1bpL+ueaVnRgcJcDg93/tmuN7fuRZn+o+evTM5ipM5gA47WDOr1LDtzcBZS6+FJmchGkShacq7BTh4acJRgqpi9Ypqic225xKWT08VE3Joq0x6CJlyQYdfNWZTpheL2EV78CZiu2d1xaiDU41vnrTtBoilAwZKH9MGBzhfg58y6Y7jucxFQt5MG/A2JTRLJEKwIRRjNaxYGsIU4JdSwqBsttCN4l97oCKZ7JT50+gQ7RIP4Fg/8usAc9I806WG8sgzcaFGfGAxoVEzqZQ89coTCzd8x4lDzxsP0vHfMDBt7sdGpUmpdd9H78ZqW2LBdfDicCo2QujsDhI5jrSafJM5CRdBWuvtWHA5F64aLmU4VF4GMhEztybTEcUvW8FrDD4xMJ40HOAu1lENfn78JoEzb2/SPB82ztM1ropvnAz8/NSgD4fDLQ8jVHYqSP8n5M=",
         "translations": {
           "en": {
-            "changelog": "### Features\n\n* **app:** add navigation with dashboard, sync and settings pages ([dab2672](https://github.com/chenasraf/nextcloud-habitica/commit/dab267263ec740ef1408afd78a2222e6c52514e9))\n* **app:** guide new users through connecting and their first sync ([56707b4](https://github.com/chenasraf/nextcloud-habitica/commit/56707b4e9d2d211e94c585dd5176b40bd8a88788))\n* **dashboard:** show recent webhook deliveries and check the webhook on demand ([d086df0](https://github.com/chenasraf/nextcloud-habitica/commit/d086df08fdd4bb3e62fa81fc77cbc5ee024f67aa))\n* **dashboard:** show your character's strength, intelligence, constitution and perception ([7518924](https://github.com/chenasraf/nextcloud-habitica/commit/75189249878105738afc4f93a5f28e02096592df))\n* **dashboard:** show your Habitica avatar ([1596005](https://github.com/chenasraf/nextcloud-habitica/commit/15960052366305792fb9a191cafa1893eaad906d))\n* **dashboard:** show your Habitica character, stats and party quest ([d10d486](https://github.com/chenasraf/nextcloud-habitica/commit/d10d486f4f029d1d452c2bdeb94765d242902553))\n* **sync:** adding or removing a repeat swaps the task between a To-Do and a Daily ([f798334](https://github.com/chenasraf/nextcloud-habitica/commit/f798334e54bc89d8c702cdf5186bc2d9662ce126))\n* **sync:** completing a Daily in Habitica moves its task to the next occurrence ([1771932](https://github.com/chenasraf/nextcloud-habitica/commit/1771932a9662fbcc5a85ecc746ab69ac2adeab2a))\n* **sync:** deleting or moving a Daily or its recurring task updates the other side ([abbe47d](https://github.com/chenasraf/nextcloud-habitica/commit/abbe47dbb14676958e63fa9c5065d16fc27520d7))\n* **sync:** move missed Dailies to their next occurrence and note them on the dashboard ([f59d1d5](https://github.com/chenasraf/nextcloud-habitica/commit/f59d1d5bf22d3006d96a087f3e2a5bd01bd150a4))\n* **sync:** reset links and pair tasks again after a review ([9a06828](https://github.com/chenasraf/nextcloud-habitica/commit/9a06828cedd8a0b4dccd025a6752bb5f940faa93))\n* **sync:** show your Habitica Dailies as recurring tasks in Nextcloud ([d933a4d](https://github.com/chenasraf/nextcloud-habitica/commit/d933a4d523485b03acc6609f7fb6219a54b035e1))\n* **sync:** stop a Daily being due when its recurring task's series ends ([7763472](https://github.com/chenasraf/nextcloud-habitica/commit/77634727bc9362b8b1093a851c09ddc7ae3430be))\n* **sync:** sync Daily checklists with subtasks and start them fresh each day ([b7c6894](https://github.com/chenasraf/nextcloud-habitica/commit/b7c6894458572aa130bf141cdec315bda2018221))\n* **sync:** sync reminders between Dailies and recurring tasks ([543697f](https://github.com/chenasraf/nextcloud-habitica/commit/543697f104efc115914f5b527ebcf1eeb07bb353))\n* **sync:** ticking a recurring task in Nextcloud scores its Daily in Habitica ([d39ff76](https://github.com/chenasraf/nextcloud-habitica/commit/d39ff762117cf97956efb710c8871f3f9257d5fe))\n* **sync:** turn recurring tasks in Nextcloud into Habitica Dailies ([f7f73ec](https://github.com/chenasraf/nextcloud-habitica/commit/f7f73ecb66d88822d5a50fcb3b7e5cce5d38d78d))\n\n\n### Bug Fixes\n\n* **app:** show quotes and ampersands in activity and names as they are ([6657ec0](https://github.com/chenasraf/nextcloud-habitica/commit/6657ec08445f67439c634140fb8cb94d3476d197))\n* **sync:** a Daily ticked before your Habitica day starts counts for the new day ([745b245](https://github.com/chenasraf/nextcloud-habitica/commit/745b2451fa60cf5a1580596e04666efc337480c9))\n* **sync:** never lose a task edit when pushing it to Habitica fails ([0e0f2dd](https://github.com/chenasraf/nextcloud-habitica/commit/0e0f2dd1aa73defe20e099caef536c763127c414))\n* **sync:** swapping a task between a To-Do and a Daily keeps its alias and checklist ([a466cdf](https://github.com/chenasraf/nextcloud-habitica/commit/a466cdf89963fed035a21bc1c68c84e7d556c8d4))"
+            "changelog": "### Features\n\n* **activity:** say whether a completion came from Nextcloud or Habitica ([0c687d9](https://github.com/chenasraf/nextcloud-habitica/commit/0c687d986dd283501a67c809089f2608d379a11a))\n* **activity:** show an icon for each kind of activity ([a1159fe](https://github.com/chenasraf/nextcloud-habitica/commit/a1159fec662ba18386cad6e3f0ccd5b34752a190))\n\n\n### Bug Fixes\n\n* **dailies:** only treat an occurrence as missed when Habitica counted it ([f3aa715](https://github.com/chenasraf/nextcloud-habitica/commit/f3aa7151ee2019d125e069c7ff3d0ac1a9aac00a))\n* **openapi:** regenerate spec when appinfo/info.xml changes ([74a2d5e](https://github.com/chenasraf/nextcloud-habitica/commit/74a2d5e03ed2ea5cb32801635243115c36507981))"
           }
         },
         "signatureDigest": "sha512"
@@ -84845,8 +84841,8 @@
     "translations": {
       "en": {
         "name": "Habitica Sync",
-        "summary": "Sync your Nextcloud Tasks with your Habitica To-Dos, both ways",
-        "description": "Keep your Nextcloud Tasks and your [Habitica](https://habitica.com) To-Dos in step. Tick a task off in the Tasks app, on your phone over CalDAV or in Habitica, and the other side follows — and Habitica hands out the experience and gold for it.\n\n**What syncs**\n\n- Titles, descriptions and completion\n- Due dates (as days) and reminders\n- Priority ↔ difficulty, through a table you can adjust\n- Categories ↔ tags\n- First-level subtasks ↔ checklist items; deeper subtasks appear as an outline in the To-Do's notes\n- Several task lists, each represented by a Habitica tag of its own\n\n**Also**\n\n- Review what the first sync will match and create before it starts\n- See recent activity, including the XP and gold each completed task earned\n- Optional Habitica reminders at a task's due time\n\nOnly To-Dos sync: Dailies, Habits and Rewards are left alone. Deleting an open task deletes its To-Do and the other way around; deleting a completed one only stops syncing it.\n\nHabitica Sync is an independent project, not affiliated with or endorsed by HabitRPG, Inc., the makers of Habitica.\n\nChanges made in Nextcloud reach Habitica right away. Changes made in Habitica arrive within seconds when Habitica can reach your server over the internet, and within about 20 minutes otherwise. Background jobs should run through system cron."
+        "summary": "Sync your Nextcloud Tasks with your Habitica To-Dos and Dailies, both ways",
+        "description": "Keep your Nextcloud Tasks and your [Habitica](https://habitica.com) To-Dos and Dailies in step. Tick a task off in the Tasks app, on your phone over CalDAV or in Habitica, and the other side follows — and Habitica hands out the experience and gold for it.\n\n**To-Dos**\n\n- Titles, descriptions and completion\n- Due dates (as days) and reminders\n- Priority ↔ difficulty, through a table you can adjust\n- Categories ↔ tags\n- First-level subtasks ↔ checklist items; deeper subtasks appear as an outline in the To-Do's notes\n- Several task lists, each represented by a Habitica tag of its own\n\n**Dailies** (turn them on in the settings; a review shows what will change first)\n\n- Habitica Dailies appear as repeating tasks, and repeating tasks become Dailies, due on the same days\n- Tick a repeating task in any task app and its Daily is scored, at most once per Habitica day; tick the Daily in Habitica and the task moves on to its next occurrence\n- Ticks made before your Habitica day has started wait for it, so a morning tick counts for the right day\n- Schedules sync both ways; a repeat Habitica can't express, like \"the last Friday of the month\", gets the nearest schedule and keeps its rule in Nextcloud\n- Missed Dailies move the task on after Habitica's daily reset, if you want them to, and show up in the activity\n- Checklists ↔ subtasks, starting fresh each day; reminders ↔ alarms for tasks due at a time\n- A series that ends leaves its Daily due on no days instead of deleting it; adding or removing a repeat turns a To-Do into a Daily or back\n\n**In the app**\n\n- A dashboard with your character, stats and party quest\n- A Sync page with recent activity, the XP and gold each completion earned, and Habitica's latest updates\n- A setup guide for new users, and a review of what the first sync will match and create before it starts\n- Settings for task lists, difficulty, reminders and Dailies, and a way to pair everything again from scratch\n\nHabits and Rewards don't sync. Deleting an open task deletes its To-Do and the other way around, and deleting a completed one only stops syncing it; Dailies and their repeating tasks are always deleted together.\n\nHabitica Sync is an independent project, not affiliated with or endorsed by HabitRPG, Inc., the makers of Habitica.\n\nChanges made in Nextcloud reach Habitica right away. Changes made in Habitica arrive within seconds when Habitica can reach your server over the internet, and within about 20 minutes otherwise. Background jobs should run through system cron."
       }
     },
     "isFeatured": false,
@@ -102930,8 +102926,33 @@
     "issueTracker": "https://github.com/nextcloud/integration_slack/issues",
     "website": "https://github.com/nextcloud/integration_slack",
     "created": "2023-07-17T14:47:19.374329Z",
-    "lastModified": "2026-08-18T20:22:27.307143Z",
+    "lastModified": "2026-12-16T09:13:31.232096Z",
     "releases": [
+      {
+        "version": "4.0.0",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": "*",
+        "platformVersionSpec": ">=35.0.0 <37.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/nextcloud-releases/integration_slack/releases/download/v4.0.0/integration_slack-v4.0.0.tar.gz",
+        "created": "2026-12-16T09:13:31.221208Z",
+        "licenses": [
+          "AGPL-3.0-or-later"
+        ],
+        "lastModified": "2026-12-16T09:13:31.264161Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": "*",
+        "rawPlatformVersionSpec": ">=35 <=36",
+        "signature": "rwORqQAsPI9VBPawJ2VIT824l+hJCiGjBrD7qq6tQYUpNsbXt13u8hN8MtEYz3YESJ1T7gEIIPjy905Gc7rnTxzFDKVKukQKTXO+30lAW/02vPY+pRyMKGQ56RfDPtEeQIjA/GoidC+geuO1d2/DLIg2Od7gDg5lraxeyK80okSt9EIVCSaucrVCtmftjmPhnrthBo9Jn9GlOyk2yzKqeIdzi6QQieDLBsGdQTODLQ2R496ChtYo8yqKt/zClwHa7V/7gr9cBE+sHAhRHXaQmAn+avKjCcikbAHKYrS01MV1Ny40dWM9N7O1aYQj2QDfrgsWiibgBFaqIRJTXubgc+QoXl61oBhIfAdOJVW2DeSX5q6yXCMzqDjIks65kuzdd6j+iFOuOvEZH9GmAGWmErRKSs2IikzK4qyMtrVIukRBQ958p8un71bNmwAWLg0kqjYOtYwzmZ3WfdDwAfHtnM9hiPAbFRwodNOOBblJUrJADbxblOCsnVOyaZlL+cuecMKzOyTN9VMi4GZo4Oi6XCb3aP96AMeP3lgDpjrXBLTNqIdlLfBgjNFu5bKcDUnYaDAyFVBkFcU0xIUh0pleXfZVOhgsp54mH/VBOcCCslv/gGHyVqFprSB55SbihmsoOpjH0084q/O9gFeKc3eyAch/qw6QZX2hbJu0HE7Ygis=",
+        "translations": {
+          "en": {
+            "changelog": "### Breaking change\n- min NC version changed to 35 [#62](https://github.com/nextcloud/integration_slack/pull/62) @janepie\n\n### Added\n- NC36 support [#62](https://github.com/nextcloud/integration_slack/pull/62) @janepie\n- audit logging [#61](https://github.com/nextcloud/integration_slack/pull/61) @AndyScherzinger\n\n### Changed\n- updated dependencies [#62](https://github.com/nextcloud/integration_slack/pull/62) @janepie"
+          }
+        },
+        "signatureDigest": "sha512"
+      },
       {
         "version": "3.1.2",
         "phpExtensions": [],
@@ -112859,29 +112880,29 @@
     "issueTracker": "https://github.com/andremadstop/learning-nc/issues",
     "website": "https://github.com/andremadstop/learning-nc",
     "created": "2026-02-19T14:46:29.478114Z",
-    "lastModified": "2026-12-15T20:42:02.594779Z",
+    "lastModified": "2026-12-16T11:31:18.006760Z",
     "releases": [
       {
-        "version": "5.23.0",
+        "version": "5.23.1",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.2.0",
         "platformVersionSpec": ">=33.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/andremadstop/learning-nc/releases/download/v5.23.0/learning-5.23.0.tar.gz",
-        "created": "2026-12-15T20:42:02.579045Z",
+        "download": "https://github.com/andremadstop/learning-nc/releases/download/v5.23.1/learning-5.23.1.tar.gz",
+        "created": "2026-12-16T11:31:17.972301Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T20:42:02.641746Z",
+        "lastModified": "2026-12-16T11:31:18.079535Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2",
         "rawPlatformVersionSpec": ">=33 <=35",
-        "signature": "iJ8YkbUbieO/FNtYaSVN9313v4GQC0Qwpj5kqNYrKcEE4pAwx9q/xt3o9JHhA1ZIO7gjJJDl3fNWCt8AjLeuGQI78NwYK3hgXc3JE3lIZzm3jgyK785gYL/WTrSURrEKVH4bOF1m6n/ezVeCRMJEnr0bKBHBmI9/LGzBO2AprvnfCvX5Y/3o6qVQvk2jNpQ+o3VLEHJA92S4FPJ44DidZ5dPRT96lNLooLb33XG2WbwOTOKmgZy9RDbZgATMLc5C0lTQjZv4ixcwrklvKtMuj76GZdp6A8kkPY/vZK0f+C3+kks52kCPiUtUp6aXtwx/s8lDr7wf1Dj+TZPdL6tFnwPJkyqDm+hF1XOTlIgHWOemxdhbWXZDUyrU7hSFDztYc/hs/S0hKU6PYaL6REPDke+ijdp0H2pqJG9GejnVSBrjTiYFwLV++cHCIKRAK2vBbQkvt4/gxhy86wuq9te2XU6I+cXQPGuDixOBHPf3mt6b07k5NEF7pASWmGg9PChsq1UTjKn3ZiWRzJX4iDS9isjvlr7Jrv6Gk5P4brhYKw6jKkmfPvqwMGf1YyjwORKAHnjY44odWFxRuEswcdkS69dcA0kecGKxV11JPNoc48tmhNETo2FZHH5duvRrzq2pfv8WofrThflC9xcJn5KymrF8P4qqKRX+mPv64gI17Ug=",
+        "signature": "rnO3/cfm1C+1Ui50pz6zyfvoQuwofMbzVDhlCS3WjUn2a4Qm+Hw4yNYmPwH15l2hxFIE8dLXeBBqh2C1z8n1P1aT5Nv1ywfrywQNUALuWltIGt7b1d+zokgHfKS4Oj7gJ2kCL6jBeODkUeVEkKvap8akYN5a6DjVrehEU25X7oyS8RdgYGVPGYdpSb1s2ypHVwrcp/9T5Y+TxdZvUUm6eSixH5o0SXwaJnXeolmP5Ne+bcciGlq7UUWhCu5DUtfHgds34BXeoMbt1Lcx+lHUY7mEY1M/4TpC2HpnyjNX5wCH1LYGNP2bjxpQ7UMSYAWzEGJrnosEJbFK96g11VjRL3NdNHfclq13ocYoKD2SvJu3NZLvHZqk33k+6nrgzFH0dy3dv4mdvUd0k0Za8t2gyvntt9N70+0C1m+yGa4Od2b2y36Ayv1izGshEPVPUfA+IIHAXPlhS3wJTRez4sy3q4k+lxys4jyZeyQ5bAv6/AOZNymg90hcueYlQOX6O1ZH55PjObjiBzv0pik6mcIMLbyUnom9CmQsj0gKNC4m5F5tNDJnd6KrOAGTMmXwiCLlX2OEWmu0KxWIkEvb1vBuj0EU7rh7Db03CDW9VtHukOR6pXhNzEL8CGfY8CkG7LrAi9qksAQqEnycgHnu4978rmwLO6IVdJIT0XzVjvO6B94=",
         "translations": {
           "en": {
-            "changelog": "> **Administrators:** three migrations (six new tables for notices, new columns on courses, course\n> documents, notice groups, and the version number on document opens and confirmations). Existing\n> courses stay courses. A new background job syncs notices every 15 minutes.\n\n### Added\n- **Notices: documents to read and confirm.** A new course type for documents that people must\n  read and confirm by a deadline, without lessons or an exam. Instructors upload PDF or Markdown\n  files, write an optional explanation, set a deadline (1 to 365 days) and assign people\n  directly or through groups, which stay in sync. After publishing, every person has a due date\n  per document; a new version of a document asks everyone to open and confirm it again. The\n  report shows who confirmed on time, late, or not yet, and who is no longer assigned, and\n  exports as CSV or PDF. Learners see how many days are left, get a notification with the\n  beginning of the text, and reminders before the deadline; instructors can also remind by\n  hand and add co-instructors. The privacy notice in a notice lists what it stores and for how\n  long. See the manual, 4.1.\n- Each open and confirmation of a notice document records the version it was for, and the\n  download serves the stored copy of that version, so the report says exactly which version\n  someone read and confirmed. A change made in Files becomes a new version at the next sync\n  (every 15 minutes, or \"Sync now\").\n- `occ learning:notices:verify <course id>` checks a notice against the audit trail and the\n  stored copies of its documents: every assignment and confirmation is logged, every due date\n  follows from its record, and every version still has the bytes it was published with.\n  Entries older than the retention period, whose audit events no longer name the person, are\n  matched by count and reported as a warning."
+            "changelog": "> **Administrators:** no migration. A review of answer and score leaks; nothing to do after the\n> update.\n\n### Fixed\n- **Nothing reveals answers or the score during a running graded exam.** While a learner has a\n  graded exam running on a pool, training, Leitner, duel, gameshow, the bot modes and practice\n  attempts on that pool no longer tell right from wrong, and completing or reading such a\n  session withholds its score, pass verdict, XP and level change. The learner's history and\n  per-pool statistics leave those sessions out until the exam ends; the result screen says the\n  result follows after the running exam instead of showing \"null %\". The review of an earlier\n  graded exam is not handed out again while another exam runs on its pool.\n- **Access is checked on every pool a session touches**, also for practice attempts that span\n  several pools, for Leitner cards that already exist, and for joining, accepting and rematching\n  a duel or gameshow. A practice attempt whose pool left the course is replaced by a new one\n  instead of blocking further attempts.\n- **The personal data export** withholds correctness and score for questions on a pool with a\n  running graded exam, and for graded exams whose course shows the score only. It now includes\n  the learner's own multiple-choice, open and PBQ answers.\n- **Multiple choice is graded as a whole:** a multiple-choice question answered with a single\n  option no longer counts as correct.\n- **Games use single-choice questions only.** Duel, gameshow and league draw only questions with\n  exactly one correct option, so open questions no longer show their model answer as a button\n  and questions with several correct options no longer appear where they cannot be answered.\n- **Exam submit:** exams with more than 200 answers are sent in parts. A failed submission keeps\n  the answers and offers to try again instead of an invented result; answers the server refuses\n  are shown. Answers that could not be sent are kept in the browser for that exam and come back\n  when it is opened again, also in another tab; if the browser cannot keep them, the error\n  screen says that going back loses them.\n- The model answer of an open question and hidden instructor notes no longer reach learners\n  through the question and translation reads.\n- Notices: the activity email carries a short excerpt of the notice text in its subject; the\n  course list reads the notice states with a fixed number of queries; a confirmation in the\n  same second as \"ask everyone to confirm again\" no longer counts.\n- Smaller fixes: the dashboard timeline of enrolled courses appears again; a partial save of the\n  mode settings keeps the other modes; the CSV pool export has a header row; the course list\n  shows the instructor's display name; text direction follows the content in questions,\n  answers and explanations; percentages in the heatmap are localised."
           }
         },
         "signatureDigest": "sha512"
@@ -113811,7 +113832,7 @@
     "issueTracker": "https://github.com/LibreSign/libresign/issues",
     "website": "https://github.com/LibreSign/libresign",
     "created": "2021-03-05T00:32:31.049437Z",
-    "lastModified": "2026-12-14T19:18:35.659787Z",
+    "lastModified": "2026-12-15T23:11:51.124296Z",
     "releases": [
       {
         "version": "9.9.6",
@@ -114264,15 +114285,15 @@
         "platformVersionSpec": ">=35.0.0 <36.0.0",
         "minIntSize": 32,
         "download": "https://github.com/LibreSign/libresign/releases/download/nightly/libresign-nightly.tar.gz",
-        "created": "2026-12-14T19:18:35.691823Z",
+        "created": "2026-12-15T23:11:51.148346Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-14T19:18:35.705200Z",
+        "lastModified": "2026-12-15T23:11:51.165575Z",
         "isNightly": true,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=35 <=35",
-        "signature": "IF2C5IvZ/3E7CBXO8Wk0EzB6MbTMK2EM6qVZjZspiFtwbbUU6qKu2qA/udfJWV4SSC0SufFkYocXM3wFHizCVG4I6v6aBS0xKwLqUOjhaZY0R4xghnqyLkCIseqTJysUwVO1eGWAaSFPPmFtw+y32cgiRCeTf/5RRNMgzLzE+ByduAoEGM6Gt9APAhp3nfR78kRgDtSxfBwsxug2cuq2+QI6ddqJBvocQ4tk8ElXWtbxa1NbvK4BGytyQxfFhwv15j6UWy1dOylYg12CGP75QyJvrpH8Q1yMwfPRSP/RLkXRLO6iyh9eLet80snfWZuyr1UMrrMZ6UAJ+G4LK8V2JmbxkEWMuyRVG2UFkAjYpp2edwnGcKPE9FT6vU+7kvY2Uz+xI1ywLKDRKz2cde6A7X4gURtXUqFzzJcPC61jQliYWy8iPs4Pih80vTpBrq3cF4jA3c0mnOHfc7ogQTuScxXkYEpTpOa68GMql2wEuA0rmYCMez6ZZILWMezknixbp4zsz21WRfHQt4Yc//9jqaBP9IAk5gBMMmcMqdk/LdTDAc9Az+sRWHueKLnuem9TmHBTpZ/p0Ddgw9X6v/xJk9xdcLEhIWE4cexvXrB52kZzYFGp5PORG/sNZwpEJS7cQ59C5dQ0pZJRg3LkepnapB74gRZOmMh2rWVNTT9O2cE=",
+        "signature": "OrEdI1TM3exoBVZTiCJlNQvsGzQWaXtICUiBLv3VVwCmaIrqC1X0Q/EVqTadBt1JjDLdOTwsH4QaHr0mhsj4qGFg6DuqGzl6cjpWintvE+DTDeMBUAE+EWIVNhL/v8QRWdUpG9Z51G3JgFpLLENFLvlgNRZrVMmJ7aKNJt29Bmkg9an2MO1gAV+WT3Ul86yWFtifvxiwrkb2BEe4Lwrql9yARcX+pMJJNxWb+MWbrm5Awh92WZR3eLuWzXca+/Wcb7DfG9tA5vUZwiCr2sYDkzLH6vu+uEEcLln/60xwlhMAf190Fj/+0tIJXbw+QtEJW0jDd3If+7tmEis55JZYLRbQPrj9R9T4TzVYNOarIK0Pjx1Y0KKcXURwagf1IqEsn3902QkL43RIpOmthIu+9y95SniLZSgSqtJHTnTZa4fBphvT/s1HfkJo3kWWZJcAF+q5dhPyyWDt7PlZZHBvaQGr7aBNobUYBmfcmgoS06fCMw/TKNs19Tx61Re6D/ub2L62yhi3Xl6d/1YMjKpPtOTp0IEgopdvOxQvEKC2P2BOijZsOaQt7Cvbm/cWOc1BPIgyvNqjZM9KrCGnaJ+spMsCGb2Rab9NQEmjIno8KMI1b/KCSVmbulAZYPdsZVDBFOZoIqsHby4NlMwap5d+Say1KRhvyY8nhm9ACLGuV60=",
         "translations": {
           "en": {
             "changelog": ""
@@ -116869,26 +116890,26 @@
     "issueTracker": "https://github.com/nextcloud/mail/issues",
     "website": "https://github.com/nextcloud/mail#readme",
     "created": "2016-10-19T19:41:41.710285Z",
-    "lastModified": "2026-12-15T18:18:54.398367Z",
+    "lastModified": "2026-12-16T08:54:54.105643Z",
     "releases": [
       {
-        "version": "6.0.0-beta.2",
+        "version": "6.0.0-beta.3",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.2.0 <8.7.0",
         "platformVersionSpec": ">=33.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/nextcloud-releases/mail/releases/download/v6.0.0-beta.2/mail-v6.0.0-beta.2.tar.gz",
-        "created": "2026-12-15T18:18:54.242172Z",
+        "download": "https://github.com/nextcloud-releases/mail/releases/download/v6.0.0-beta.3/mail-v6.0.0-beta.3.tar.gz",
+        "created": "2026-12-16T08:54:54.003062Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T18:18:54.500696Z",
+        "lastModified": "2026-12-16T08:54:54.159439Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2 <=8.6",
         "rawPlatformVersionSpec": ">=33 <=36",
-        "signature": "RXm/0KwX4mLcNkoEaNorHCQ0WyhSlh/gp0FIo+ROpRZXWw9hRgHzCLhUtNcumC3+4ETtbAaqUB4T1DrcXdakhpBYTXKcs5klKQ5I5j5NX8mku5kY8F6LotoldUfsHVAI4XMD/l38f8MW6wZh7x1HRWE5Zb74Gn/j9aJnj5teI+2ud3Di5qPZiOV9tWmp+6GMdXQG0dc/UXusx+g0Nl6EF2pSWDx5fkAMImBGr5f3UAPuRkvMhD87z/gK2rsnlwYyycCqnCM4m9p9dS6RdK2U78bpz26H5Y/pExgsy7/khKr0a2q2kYLckiknHe8ZtOL2KCq4aaiR4gUXif0bs+4iMIu+1MBNYQUhZQsqhGgjzbpeHB17xckiNZ9KC6tBzxmXbe3sjGkb2SK/XqCaIom09cUX5pImLO3WTbT7BnXaKy0mQewdpB+G7KylBKhyGOEMhRqqXY4ShrsrFswTliDIXF2Dpddt8kgIIk0IIIUy7to5mulsRWK+00XKgn//Y8Kn868ZGoPcS5Z01iWW7KfvQhd1yF/qiecN38PkAp9Tzlqz5d1ek96/GL+gBar1fqkW5T7PcU1C1KFOB9+dJyIWE1mUXsqOeYkBYedYX1ZdI/nl1au+s11O3zGhXrncni+isSe83SitgGpc09eku5oD7HY4VvZR6bq9dIBJsN2E3X0=",
+        "signature": "cA5wMWyGG9hmOecP7LAt7PE87mQrRjgAf9bz7l8KzvXyfyQWUdjTre20yHFgqaDpQzkBVh3yCjLLxQ32ujKyN5rgoljBeARQFhw8ZAA4yt2ceUrgzERP4AC80N6Yrx6ph8w6oBGNGmzuwvs8nzCPH1PJx1T/5/CXMVaHuHzFkzN8PIaWO0DFDZQuODHf3g5L/nxOVyE1DbY7zo8ZjINv/cFJ7k4LX5lBekSs2s6CC6wiPR0TEw8MVI0ALmv460odNZuLhKOa2rJJrwo+1+nIZfudZiO3rm5rWZiBlyvf7jh4GELkfYPgn+3kbRFF+RHqDUfUvNxeGM+rQXSZRFkP0qLvB/YKh/jn4uRGFyPcYABAnozxeFrF/yIUEpuVeGOqRsluDLdVwr6wIkjQSNf5JoRoCkYLczmSUGgt2lBFRwxDXPf8Vg3jXblMhEjVfs2op/Hhp12yU0DWY0/5mj0m9ntU8Dj0w7NazatXIXncxSy15G0sdHGadOWSyhcN+F2EMG++5Vza4vfGKmsk1iiNaah0cbKSpDHzhaI3zZoGoACsPvPioDi1oSBu3gw7bn+rvd1XrXw7Ecw+3EtUVTbQFAna9D658pcoIL35aGG0jjMDD+e7s7GF01vsFse91PaC9fA/wuAimFtNTfcN2A7U3rCKU42f8VqcnV8dvRZq4q4=",
         "translations": {
           "en": {
             "changelog": ""
@@ -122666,7 +122687,7 @@
     "issueTracker": "https://github.com/pulsejet/memories/issues",
     "website": "https://memories.gallery",
     "created": "2022-09-09T00:37:51.887116Z",
-    "lastModified": "2026-11-13T07:28:03.518825Z",
+    "lastModified": "2026-12-16T02:49:21.582683Z",
     "releases": [
       {
         "version": "9.1.0-alpha.2",
@@ -123044,26 +123065,26 @@
         "signatureDigest": "sha512"
       },
       {
-        "version": "11.1.4",
+        "version": "11.1.5",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.3.0",
         "platformVersionSpec": ">=34.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/pulsejet/memories/releases/download/v11.1.4/memories.tar.gz",
-        "created": "2026-11-13T07:28:03.447420Z",
+        "download": "https://github.com/pulsejet/memories/releases/download/v11.1.5/memories.tar.gz",
+        "created": "2026-12-16T02:49:21.508297Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-13T07:28:03.560327Z",
+        "lastModified": "2026-12-16T02:49:21.624666Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.3",
         "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "lcZrDMLRDZ+eDIOQGaGnna6Iog0G0j2jG496V1oBOjorws/CIB2mA7z6gI11qLf5e5qdkmiILS+bZzOQl7BeC5MaQXoKGqxP6ndFr5FISDxe0AtH4Nqx4g3QAjBPfQwW+AFVxnmTn1h3crLCSuBcV3kiE+jwVwfc2oWyiLPn7GoFh1C2yzH/Nt2wurcTkN/HnqJhR2NB05XPL7Y8dv7C+UGIiMzy96KPlRZPe8jL7OsZ5KPqV9yG/cDsXUHBn1b1uGa/ROh6F14wx2bGrICzBBiBDRInSRci63AxE8A4ZtEnWvx+RLPaTPYaacknL1wpiQiczs0g0xtR2zdpQdeTWObT45MTd4J3uo0jSCpw2XvsHPOFzZ0wtfaGhAaUVV5ai/wp2yrdmKtMgQSgZaWBsx5bmP+KVfdouXVFc22hyxNVJsubY+klQqxlHDHauoZXDUOkwtI0NMn8elAbX6Hfl70UfKO099TJEYzpLmvdKP2Dl8FI1dfr9/sbPGifzhpf1IOrsfq+XztTkqp3oxUyhTzCUpxzukDxJvRU4Ed8lBPxHWO1htGmVOiTFg8Y2sWas03DPOT2tLGVz67/qX+WKgPWMrNPPdkCQveLnbDdaS/dtppz6K5+V4xI2k/x6BTMpyhSqKIh6V73nMmioDj1qn3qdiqnsFohBIJTXBVBLXM=",
+        "signature": "wg2D1ZOe7NXOaA3SBBqP4AnWaPt8JLst38e+LcbOR7biWHlBvGbtB7SP01A7y9YNlfOoV3Q0hVjTrIpRZkoNgiQcj0I2hjEXJtXKuXte1tt0y5NKdH9/SuxtrdyV6RvMOlaB8DpFmYKXeYrgi6Tn6jmkv/IC2rWTXruwseDi4gnyRBBHVsfg91+gs+uUW/TGZU8WGjHxZ9FvsD44pm9jELd0N+310lkMa2ADuKY5N5zC7ES1F0YC+uysmr7OVt2nsfTj+O7z+KsHpddBnTzGewHjJhtof3EP5aAFyh1vGk9f7z+wkYUHisaxvjNi/AGnViMtS0gK0jDFnZ8eBs9pTKvHXmwe+oHtRbhj8JauPb6PJy1hW4L3xylmwmkki9TDS19db5S2yoTRU3HD8p06wICdtkvCx8P9rdRkrjPNHzfTIHMoj+LdJvP+pIInfwlVglUsOvC5pdCKfzYSCHMlkVoW6ACFjMcbpLqMd4MZZGAEa04HHpypf5Q/ozDmACKDqJw+Sqn2XJ+jw9wRLTu5XHqBypEIZzHTcMHfYqck0CMxTTrzvnKhR+t2eYaZY1OSLhoglABbOn2zROtU9RZFosaRFFJ5yj6YbV2psd2iyejmscMxxT6ioqo/rrKwYlckKdH71dcaHb3Z5HnnC3yLCIM6dEXW81iwiQV9hruEafk=",
         "translations": {
           "en": {
-            "changelog": "- **Feature**: Option to run bundled VIPS in place for SELinux (`memories.vips.direct`) ([#1824](https://github.com/pulsejet/memories/issues/1824))\n- **Fix**: Video quality selector on Safari ([#1826](https://github.com/pulsejet/memories/issues/1826))\n- **Fix**: Sideways portrait videos with transpose enabled.\n- **Fix**: Direct streaming for rotated videos.\n- **Fix**: Auto video quality starts on the direct stream when available.\n- **Fix**: Exiftool timeouts and detection on some glibc systems ([#1814](https://github.com/pulsejet/memories/issues/1814))"
+            "changelog": "- **Security**: Update bundled exiftool to 13.69 for CVE-2026-151084 ([#1879](https://github.com/pulsejet/memories/issues/1879))\n- **Feature**: Remember the selected video quality across playbacks ([#1856](https://github.com/pulsejet/memories/issues/1856))\n- **Feature**: Option to skip full-res loading for RAW files in the viewer.\n- **Feature**: Click on a video to toggle playback.\n- **Fix**: Click-to-zoom on images.\n- **Fix**: Include live photo videos and keep file mtime in zip downloads.\n- **Fix**: Drop stale EXIF thumbnail after rotation.\n- **Fix**: Duplicate place names in the file info address.\n- **Fix**: Timecode track in transcoded video segments."
           }
         },
         "signatureDigest": "sha512"
@@ -128878,29 +128899,29 @@
     "issueTracker": "https://github.com/ktec-nc-apps/NetBase/issues",
     "website": "https://github.com/ktec-nc-apps/NetBase",
     "created": "2026-09-05T03:53:10.092564Z",
-    "lastModified": "2026-12-01T22:21:22.668692Z",
+    "lastModified": "2026-12-16T00:45:26.547843Z",
     "releases": [
       {
-        "version": "0.9.22",
+        "version": "0.9.23",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=30.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/ktec-nc-apps/NetBase/releases/download/v0.9.22/netbase-0.9.22.tar.gz",
-        "created": "2026-12-01T22:21:22.653610Z",
+        "download": "https://github.com/ktec-nc-apps/NetBase/releases/download/v0.9.23/netbase-0.9.23.tar.gz",
+        "created": "2026-12-16T00:45:26.464361Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-01T22:21:22.713255Z",
+        "lastModified": "2026-12-16T00:45:27.026021Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=30 <=35",
-        "signature": "jqgSI7snvAJESIjTb6aQjVH+Bq8pL14qpEuqVVH10cOjHX/4UEhZFfS7ygSnhWzCatqXWJuwMRDspBqJ9MmU7WDYpvSD6S+GePpSAn3Y8ALq1mR/zLSRwYgynuyewJxg0Byqtl5eXO2744xyTR24DJj9YMUk0bl7TGqEnaojvRFwiRFjyXKJvHX8Oa3NbiFvE02lirDClyX/XdmKQMxMDSiUqypacOTA67fiuqGx25a070+vS2x4pl9XRqSRloda75WSAZ8U8eVkIg0IYZ9JCgrSxS7uI9jiFzq8D2hcEWBHmfQZJAwD0GzB440ZdWSunHFfrqbuvzp71SSt9Vv0b064NYjt2hIJSQwCSIjyNUXhCYh/chIbeGsURJDODptNZGsJKo4LID3HekKeLkq0bY5uaStES6eXfeA5I0nI5HNqk9iy5CIynqR/uVDBdT8OWy7cy+h4AQZ9gTVOeg5eeU3R/0u5OsQESFvTAfN2CO1WYYuwUe0+n1ibeG/zbTBFyKOqaRMmFMMHAYggOEaWeeQjQm2u06+y7kxsNR5mo1GLRV245YfWyV9NBHEyFji5HHCKx8ZK+3gkgaU8KPCcxK3vpLrSUZS6DzR6aOzZsLkKOI7BQiC6Fn/sl8lPwewt3l5XBfMbw5u/p+DqqHU9QIllOGmwP6SyIFRSLgH7nPM=",
+        "signature": "NRfLYxfV8xc280GqfVLvnIJL2fi7os12LfjuUDcPm5nFyT85FNc9yDQ4iFKJZvvnVHAFqRenHr0Vr0Z7ntsmxQsO3/TtKHESRqq3L+l/3hTUqrIkh/54TccviBarl6Ffsc7E6gPzoNru1+RRbYM4SLsYH0CpRlDKZy1qa5XgZIqZa2KwDI1sa0LcRK/pb+/vrsJNR7RI56FhXzgygxqrRD+l3vfqHkaIZbin1Ab1cjRRtvCoJUJoW2yIVUVtaaY3h+6ChgauASXju1tBuZVLWpkuNb4GNQyxGCkQaenjHXJPE7t3sX4tIx+LQcWl2RJHqM9RrPv0OubvKtD7axn3AvSNEEppsGi48/Ds88Z0n5jXD/6wl86TlU6bhPAQ0j4CNW64wV6aVJDvW+3cWgKtHpn4AMPtJHuxiUsOJzIVVg1F45lfVY9wikJg/VoSIi9TGrDzbMkSLXyHbQAA2hhnKNGEU2a5DWuNlMHxF+N/g4hXqP8j/3AZzues1/icwTcATJEtsZkcdG64tmd4Dea6lOtR77fkbV1Z1PAOVz1wnMVZniQNM9oQZraD3bkZFfTgiI3ukK0G0n3VqlT+49QLGvDQWfgtK4DiIowiKMmtRufzWRqJVgDY+fO+HcqBXn29O0Cd8MTxIxz0Zyiq5rV1cShf1vQdW77QtJaYlUaOdLk=",
         "translations": {
           "en": {
-            "changelog": "A card's note shows once when you point at it (GitHub issue #5).\n\n### Fixed\n\n- **In card view, pointing at a note (📝) or a place (📍) showed it twice.** The card opens its own popup with the whole note, and the line also carried the browser's tooltip, which appeared on top of the popup. The lines on a card no longer carry the tooltip; the popup shows them in full, as before. The list view keeps the tooltip, since it has no popup."
+            "changelog": "The device search also finds a device by its type (GitHub issue #7).\n\n### Added\n\n- **Search by device type.** The search box above the devices now also matches the type: its code (`printer`), the name the page shows for it in your language (`Drucker`), and, for a custom type, its own text. The hint in the box says so (\"Filter by name, IP, MAC, vendor or type\"), in all 22 languages. Thanks to phantomias42 for the suggestion."
           }
         },
         "signatureDigest": "sha512"
@@ -142885,29 +142906,29 @@
     "issueTracker": "https://github.com/fifthQuark/nextcloud-opds/issues",
     "website": "https://github.com/fifthQuark/nextcloud-opds",
     "created": "2026-11-18T18:58:00.094440Z",
-    "lastModified": "2026-11-27T19:57:17.373505Z",
+    "lastModified": "2026-12-15T21:42:18.240418Z",
     "releases": [
       {
-        "version": "1.12.0",
+        "version": "1.13.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.1.0",
         "platformVersionSpec": ">=28.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/fifthQuark/nextcloud-opds/releases/download/v1.12.0/opds-1.12.0.tar.gz",
-        "created": "2026-11-27T19:57:17.367494Z",
+        "download": "https://github.com/fifthQuark/nextcloud-opds/releases/download/v1.13.0/opds-1.13.0.tar.gz",
+        "created": "2026-12-15T21:42:18.234326Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-27T19:57:17.422879Z",
+        "lastModified": "2026-12-15T21:42:18.296948Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.1",
         "rawPlatformVersionSpec": ">=28 <=35",
-        "signature": "At/G9P/oZx5HOapvX4Z3T9B8r2ICF/7OpVquhACWqHNMXCLqT7ibABzaBvfUDnda7psYGBaWv30i8oR946b0UOmayGJmLFUYLTotQ8scGHVoP8X/brywfB9TJxSpc2qFSO3MhJq+/OsKJ6aZW7pqsEXKac13MQ2a2/R63FOX9pSsxu5oDKzdo//sF0ekuW1O80RbfnB0IkVoSyt783+2NYgxhaiOE9zbXzEtYhCkAh5Ve20uZCh+1m5jH6wlUjkwm1ieV6Q9lZpR80avW15tfY2b9/1Upe889EsN1u5neXr+vf19COf3BwjValrGQ7A9+A+eezSWg4UDJjR5gy4UyDfkfuXKKi9+auyq0TZQslBXyHb1GbhICcI6f2++T+SfwnotVoFRs4YF6pKX7bfI6E0zFqk5dh5sch2XuHweWq2P+Lg4oPjPAvTt9ckCXUssGCcGPMRfnNaNP9aATtv4l6RXrEiHK1hO+j8go4YCuLODGew7GmwZ4jEy5eJdpPh1tBfTkNn0NrYNbtElaAC85z7jSct4qY/hhXzsdHC/4eXEHb9eiXrRFQpRNX/IA6c3QM2vXn8dXiIL3c/rx+87AF5wJcWCablg09gT1xN3bQCKD+BOehjK6Zy25UONkx4EF66l2YRrFinw0S/OBqEEnC6vGKCx/rzGpEO3hNLyhyI=",
+        "signature": "r+b0pYMs/5ppRjhEy8h2AeCe8Lwxvkj0Sq5GP7YOmSWWMdBpP6QSLacr/Jz3WxyuAFZRbiQcA5qLNjHP24Kb43S9o4tQRtNA8lHWQXY+uAZ9Grr9Ybo6Ov36a3pKX0ycTuKWnFltQLPlZQe5Cuj/7ELy2yH+yfOKF8NGVqA87gsruo33u15xbxN3CzzfuZ4ShuTzr21OU3gMwSrMgJtV7xEy1Y7iYL5/BoGOWjCADXqJPWcUPaR+owKlwGauQoyEnUN6O+XxK/BVTyhRQGRNkCO6LSIG5k9P9rGK+CclUS/D/nAUdNq1tyY6irk0r5XmHXWcoiCeGLCHYsjnds3+Jv/ZjpOo74KE6I8flU3NpxJ2Y6ed2KkiXtQTPJOAeorHQcfL+0cxq1LusC2VmUBZ9bHyVY84kVySV2r8x3IVIIbOLyEFtkO/v8I6djvs0SY1cZs7H1u9wzTvzMsBawgQDsyJYw+kVH3rQboog/HdrBNQK+twN1VHnY4i17fU/FOLB39B2tuZJ7sfl/XAXro4bxIEyY0uDIU8ufCuOeGu15H1rXBgoWSgQMtwATLp0rVG4cuLdddwdLRQijxBw/FrmALbGvMbTJ1QZyPCUPSnfqT4BBucXa+lO7ooVq/RGiXbbMWwDvzRfIE/3x9VRrLEAAuVr9ErzgKn+Wbi+IUamNw=",
         "translations": {
           "en": {
-            "changelog": "* Calibre beta: books can be added to a Calibre library from your computer with *Add books* in the\n  side bar. Their details and cover are read from the files. A file of a book that is there already\n  is added to it as another format, unless you choose to add it as a separate book or leave it out.\n* Calibre beta: *Add a file* on a book's page adds another format to the book, or replaces the file\n  of a format."
+            "changelog": "* Calibre beta: books can be deleted, one at a time from their page or several at once after\n  selecting them, and so can single files of a book. They go to Calibre's trash in the library, from\n  where Calibre restores them for 14 days, or, in libraries of a Calibre older than 7.0, to the trash\n  bin of Nextcloud."
           }
         },
         "signatureDigest": "sha512"
@@ -148339,29 +148360,29 @@
     "issueTracker": "https://github.com/Mikweb2025-design/paperflow/issues",
     "website": "https://github.com/Mikweb2025-design/paperflow",
     "created": "2026-12-01T12:01:53.637576Z",
-    "lastModified": "2026-12-13T10:42:51.245147Z",
+    "lastModified": "2026-12-16T09:23:04.093667Z",
     "releases": [
       {
-        "version": "0.11.0",
+        "version": "0.12.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.1.0",
         "platformVersionSpec": ">=31.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/Mikweb2025-design/paperflow/releases/download/v0.11.0/paperflow-0.11.0.tar.gz",
-        "created": "2026-12-13T10:42:51.212614Z",
+        "download": "https://github.com/Mikweb2025-design/paperflow/releases/download/v0.12.0/paperflow-0.12.0.tar.gz",
+        "created": "2026-12-16T09:23:04.042335Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-13T10:42:51.291227Z",
+        "lastModified": "2026-12-16T09:23:04.164259Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.1",
         "rawPlatformVersionSpec": ">=31 <=35",
-        "signature": "EKxatNwNydRdfUwy9Wn+Qhr2UeaCQAWf5OSSuU87x512sxsM/5crzH+HHJMsnqTksbbHxfDRmwfrHpTbuK6mEEi8G/RBbZLPyMZEhET7Zmrq1sm7PWCnacYH+HTjdreIB898eUciPkFWgFAMRbUeBW0boAAjs0xHIFaOg12yXuActsupBd+A0Cy6jmFVDHUCS79h48slQB8B20NiQlA4AAlicBuPVFkftls5PymAANBoCtDV+gWtf4OacN0cMhJskxSFFGF+/u+tGPL0ODej5I7+LPxRhSW5hhhX1cSKp1AMAiQT384r1+68sn6YGomW6mxEav+jrsWeUiNIdjivZht9lIbtU3yvLetJL2JZKkDwHIbLPwNW1JT9BancM7fTF9ArFRA5Lq/RCm17g+epKGB60iwmOFfFzhDnb2s5IPJj+0uueA7hvfYET7VsT/8fit8xz9hk3iPuJYltAN1Si1Zr2XaW+0fkVOejbPnt4oL4OtOWqALwqipSgunZfzisptQUu8obEY2LtqtcswUdr92mG8y5lUQbjzXFwtPlizwjAJbmO7rMte8wTocum6/Al7dpaWW0E0kYikNaTs9nEON+2BzAzEFUY+2q7gbQh6N4SxhgnBpP4RpoByndTKCvrnO+Y5fwmynSrA6ar1L+eon0X1maUPwczM4kgQWjDjo=",
+        "signature": "GMYm452LiQvjfT9FMc7Ask5YfRoK5UmHeUbrk15AmDXfvgdZeriL6RUCu16A6wDjxImiDyQxkPr/uPs2ZbyhRMMM1pFMC7r8UTguI6lG+AjrKZ/TKy7AJm1KJb7NKv6iObVo+iu0O6+mMoUK+FVrwBKduTxp2brcjNgER3WfJQ6DBdChczPVyANu8JCujh9MPQEtIMhKXGCzTFFwtDMBtWGCRqeEwcZnP2gzZvnn+4UmlB+88Kg6Cd3AoxhmRVAJZ13qNSEAW/IQq09ojLEpeqVwcMZF13SL6SR7IcZaX4Am+pXCYxKNQ3yq3+W5qkITe8XurwiSAogZOpQKS07qPQrOpZ5iaaMzYAt3aCS5IkbBS+5BRd5yEW7w9c6pYpwssqXGV8HHOb53V8lTKT1ECP7lT+mzNJLLPUcS3Wfvav3mwzRk/WwkWsa7ZzxyH+xyGvr1IrI6a2tx2gQsd/aROwyNHqWZgrFn7s6DG+jdrLYU0NkNq+X/udyPFvemZqfdPHxdHUCwXPXi2LFzjcu3lNyLDq4cr2oKjXofV40YRGS4kEiqxv7J2Y9kn5NYU9eBW4yMODQjqLlwlqdAM43TEE7ajT1c0KQ7oykbtbaO/osz+dob5aUJf0rwbTe2U77K/f49Y6gPuGGWSWwLwmUyhfuylPvx+0KvzWxSOdy5fNw=",
         "translations": {
           "en": {
-            "changelog": "* **New: OCR for scans and photos, in the browser or on the server.** Contributed by meltzow (pull request #4). Bundled German and English models (Tesseract.js, no CDN, no outside traffic) read scanned and mixed PDFs and photos on the user's device; sideways and upside-down pages are turned upright first, and the result is rebuilt as a searchable PDF. The administrator chooses the upload method (browser, server tools or off); upload and inbox limits are set separately, 40 MiB and 20 pages by default.\n* Existing Unicode and CID text layers of PDFs are read in PHP when Poppler is not installed (bundled smalot/pdfparser, LGPL-3.0).\n* The original file is always kept; uncertain results go to Review. Staging is private per user (24 hours), server jobs can be cancelled, and accepting a result is one-way and repeat-safe.\n* Settings show which server tools and languages are present, a device check for browser OCR, and a validated HTTPS QR code for the phone scanner with a searchable review before saving."
+            "changelog": "Everything in this release answers requests from users (issues #5, #7, #8 and #9) and a pull request from meltzow (#6).\n\n* **Your own document types (issue #8).** Settings → *Document types*: add up to 20 types of your own with a name, a colour and optional keywords. Documents that contain\n  those keywords are recognised automatically, the type appears everywhere the built-in types do (review, filters, rules, bulk edit, charts, `{type}` in file names and\n  folders). A type can be flagged \"counts as spending\". Deleting one asks first, shows how many documents and rules use it, and moves the documents to *Other*.\n* **Subcategories (issue #8).** A free field next to the type (\"Flat 2026\", \"Car insurance\") with suggestions from what you used before for the same type. It is shown as a\n  small chip, can be filtered on, set by a rule or in bulk edit, and used in file names and folders with `{subcategory}`.\n* **Subject and status in file names (issue #9).** New placeholders `{subject}` (the subject line of a letter: Betreff, Oggetto, Subject; falls back to the title) and\n  `{status}` (\"done\" / \"erledigt\" / \"fatto\" when the document was marked as paid or done at the time it is filed). Example: `{date}_{correspondent}_{subject}_{status}`\n  gives `2026-03-14_Stadtwerke_Jahresabrechnung_erledigt.pdf`. The name is worked out once, when the file is archived.\n* **Placeholders you can see (issue #5).** Under the file name and folder patterns every placeholder is a button with a short explanation (`{original}` is the name of the\n  uploaded file, `{title}` is a title found in the text and may be empty). A gentle note appears for unknown placeholders or ones that are empty in the example.\n* **Page count (issue #7).** \"Page 1 of 3\" in the review card and the document view, a small \"3 p.\" badge on the thumbnails in *Recently sorted* and the archive, and\n  \"3 pages\" as a tooltip.\n* **The original file name survives OCR (issue #5, pull request #6 by meltzow).** After browser or server OCR the file name pattern, the folder pattern, exact file name\n  rules and the `{original}` placeholder use the name you uploaded, not the name of the processed file; instant filing over WebDAV runs after the upload has been\n  answered; the continuous test job (PHP 8.1 and 8.5, JavaScript, package gate) runs on every push.\n* New API: `GET/POST /api/types`, `GET /api/types/{key}/usage`, `DELETE /api/types/{key}`; documents accept `subcategory`, lists filter with `?subcategory=`.\n* Needs no database migration. Documents that were analysed before this version have no `{subject}` and use their title; \"Re-read\" fills it in."
           }
         },
         "signatureDigest": "sha512"
@@ -154463,8 +154484,33 @@
     "issueTracker": "https://github.com/Nissaar/photo-sweep/issues",
     "website": "https://github.com/Nissaar/photo-sweep",
     "created": "2026-09-19T14:33:35.324012Z",
-    "lastModified": "2026-10-20T10:06:13.959142Z",
+    "lastModified": "2026-12-16T12:39:52.580979Z",
     "releases": [
+      {
+        "version": "1.0.7",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": ">=8.1.0",
+        "platformVersionSpec": ">=31.0.0 <36.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/Nissaar/photo-sweep/releases/download/v1.0.7/photosweep-1.0.7.tar.gz",
+        "created": "2026-12-16T12:39:52.570159Z",
+        "licenses": [
+          "agpl"
+        ],
+        "lastModified": "2026-12-16T12:39:52.627935Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": ">=8.1",
+        "rawPlatformVersionSpec": ">=31 <=35",
+        "signature": "aPloVjYovgTTUpkzsOszt8VgfEXJdaJ+vqbkS8J1Jj65ojmLCJOzg3fh+sAISwlIE1GSoLyNlz7rk1v3os+lv6JaePdG7iSVOsE0VMGE3p0Q996NlsmNXBlYqZGDQA4rvPs2rUIiBdI3vpgozVvvDKA2tBTTAKw+adHr1XF1YrIOXVpLkm0mvV4CNv8dZ1lqoW7+/XdL1q+PsSOQSyb07oTJnMiqcFjNWhd3kAvHhfBiAIVayYwgqo8zs/LStSM4vKSQd/Azo0l1cZpprfO05CUgO/gPsGCjsjFKncug3XxYXXwKklPTYWEUnIsY3EGzvMgNJqs+BHCW96LaFMnwMzqbYuGNvtNbtXLU6j4Xa7otca7HKN+JbkyYWN9g2b4qw1giuJdtOKBzLVyXJvOVF01nkWDrx0llkg7ESGft9pZ9ilNAZRWxWp50wSd/WA5+V8BfQtf45DpyvbXyrJ4fJYMBAyJODDaqsSHuCdVYmUg23WfLwEWpOmDAPYuJ30tZ3JcHo6/nQqwmhqS/PAvjl9teuiyLL0oTOXjiZP9tkr09P9haobNTXyw+eMLPWZr6qhHEdC+1pNYHDPZS1eGwY2bR34NCaGuURzRe1IqUJMoo/9rBniPxaasb079dXPpLmm58/gsA1KclWMLiszqYWT+/UhWeP48vysBadVwhAAU=",
+        "translations": {
+          "en": {
+            "changelog": "- Works with Nextcloud 35.\n- No other changes: everything behaves as in 1.0.6."
+          }
+        },
+        "signatureDigest": "sha512"
+      },
       {
         "version": "1.0.6",
         "phpExtensions": [],
@@ -167729,6 +167775,69 @@
     "discussion": "https://help.nextcloud.com"
   },
   {
+    "id": "restic_mount",
+    "categories": [
+      "files"
+    ],
+    "userDocs": "",
+    "adminDocs": "",
+    "developerDocs": "",
+    "issueTracker": "https://github.com/PixelcrafterEXE/restic-mount/issues",
+    "website": "https://github.com/PixelcrafterEXE/restic-mount",
+    "created": "2026-12-16T09:02:39.260462Z",
+    "lastModified": "2026-12-16T09:03:06.806672Z",
+    "releases": [
+      {
+        "version": "0.2.2",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": ">=8.1.0 <8.6.0",
+        "platformVersionSpec": ">=31.0.0 <36.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/PixelcrafterEXE/restic-mount/releases/download/v0.2.2/restic_mount-v0.2.2.tar.gz",
+        "created": "2026-12-16T09:03:06.801176Z",
+        "licenses": [
+          "agpl"
+        ],
+        "lastModified": "2026-12-16T09:03:06.853328Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": ">=8.1 <=8.5",
+        "rawPlatformVersionSpec": ">=31 <=35",
+        "signature": "yqWDris9dlYu7vQ8K1FTOf+2TG1P/eGsvT4ClYrBXLLIfzbCoy9SmZ5wkCZ+e001vxhynSgWcLgtV5bYjsd48QkE2rdoRYkApcjprkvwuFuRNwImAU5hYAxR2IbvgxTelmAeeJ1LB8iPrzFnOW0e9pU1spwozlobbW78xgE0GjWRZrEqCFoIU/rB10R5vlB5lebHpqp64g5Z6I6e6DPiXaQ31FlnPRmwZkkA5VByaaPdvQLEIcrcloBgFZtD7XuFSm/BcKkbnkOLPSDpmE5KgstscIYc0rpDQrZuPjc5I+zudX/bjd/xFyVMestoPMRR3j5OHCvrO8JvvBWkZNe5zZJuFioH1qRT2cFvcn016LLFDabuGvUtwPMirwMno8opJiK0elgPqlln/rmxmzGzuOvwCFN/psE6MMO2A9YiNA6MTufgRC8vb5xWE7IbNN55vWuovcB2U3V92iy7uvxOsrgRYCZwBZWw5Yn9hMLdZEcKGeXECfvDLJ5QUKT2R+WkJ9i5qHUc2mi0CJVNa/8EcFElIFz29jSJIm5b1wDyb2Bygkl3di+UvcAbSIK0Ti+swqAgEAOuZGl4agAM0zWbPVydMA7PZYs+MMm4AHeI+q7EEWB4t9WCkErpc5FNzg9fG3tHDlvBGWUH8wPgGIpBldHUjcaXVgHToEasUeOeEX4=",
+        "translations": {
+          "en": {
+            "changelog": ""
+          }
+        },
+        "signatureDigest": "sha512"
+      }
+    ],
+    "screenshots": [],
+    "videos": [],
+    "translations": {
+      "en": {
+        "name": "Restic Mount",
+        "summary": "Browse restic backup snapshots as a read-only external storage",
+        "description": "Restic Mount exposes the snapshots of one or more [restic](https://restic.net/) repositories as a read-only\nexternal storage inside Nextcloud.\n\nThe repository root is presented as a folder per snapshot (UTC timestamp plus short snapshot ID), with an\noptional `Latest` shortcut. Inside a snapshot the original directory hierarchy is reproduced. Snapshots can\nbe browsed, searched, shared and downloaded like any other read-only Nextcloud storage.\n\nThe app shells out to the official `restic` binary (0.16 or newer), so every repository type supported by\nrestic (local, SFTP, REST, S3, ...) can be used. The repository password is stored encrypted by Nextcloud and\nis passed to restic through a short-lived 0600 password file, never on the command line. Only read-only\nrestic commands are invoked, with locking disabled. All additions, modifications and deletions are rejected;\nsymlinks are exposed as zero-byte files.\n\nRequires the `files_external` app, the `restic` binary and a writable temporary directory for downloads."
+      }
+    },
+    "isFeatured": false,
+    "authors": [
+      {
+        "name": "Restic Mount contributors",
+        "mail": "",
+        "homepage": ""
+      }
+    ],
+    "ratingRecent": 0.5,
+    "ratingOverall": 0.5,
+    "ratingNumRecent": 0,
+    "ratingNumOverall": 0,
+    "certificate": "-----BEGIN CERTIFICATE-----\nMIIEBzCCAu8CAhVbMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\ndXRob3JpdHkwHhcNMjYxMjE1MDkzNTQ5WhcNMzcwMzIyMDkzNTQ5WjAXMRUwEwYD\nVQQDDAxyZXN0aWNfbW91bnQwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoIC\nAQDP9NFXwK56tnKsDAYdnae6XK9CyqiUxBNZjUa6/1hI/5/rniE8p6uEp0p3KBhr\n7Dfx5RLTRyllWjCkwtytw4VkekAA9jULC2Nn4GuBnuBN9fGrs/4g4igdYaiBB7h6\ngwvAtjQSCqDcFvApoyIgxUTlf0j3jZedJ6dFI+tb9SfNvLmw6r4yB9YyFsn8ZBrd\nHhyC0BY6dzxGacLVfxOFjXbARmrrdFAMcBSyhsLHkgFOLtd8MfjEZMx1k03wSmPq\nTemWYzeAknRn8c9lELjG/b9BNAf824dRy1W9Fu1yE28n/L3y3VECukxI44IcqwB2\nSGcR8Gzo+8G9mmEc0+ZUzYiWupSFe2yrQCroXzp136kNDdIuqOkAw5pvKTuWS0cP\nHEu3zH5VQr6ERzODN35pMJ1swms8ohguZAYy+JyVaMzKqWEwXQ/XS06KKVs728YL\nRZxzAxEVO8qMKjOQTBWj6aO8BMDj6xwIP+ucEYeDsW7pQ68Wax42nqB8CElm4d0Y\nbvdeajgFCpZoa1X28bwUWYYJ9BuawQKkz8GnEXrV03LpgnrciOoSXylcxRnSgQo/\nShKTzrB8I8PHZVD5Uixm8JqFfTcL7nyHKyu5Dq0vt6rHWpoN9T8t8oiHiJAg1UQX\n7Wu3Gg7k8PYv7GUlhUYdwTvxKmUucahfEFJyTPjuaVRM3wIDAQABMA0GCSqGSIb3\nDQEBCwUAA4IBAQBycMc07Oc2EVkUbwEgECR4Z60od3LDEqKNwud5ZQu/eWF+1unA\nazJYebjy6CW68pUaGMcUOGklwRJMesl8J2F/67b7Ph5D44CF6h5rcvPss1HOQRkm\nH+fUrWn/CKbqbmoaMwaVKHxoBBRkzISf/XzdBBd1NLO7BYGW/gTUQdl5RGZPZ6+X\nae+uqUIxedIUIoWcNdLz13BfjTGMDTgp7UgQusUbhosyhekZ9UgQC55qIvTFaN8w\nrl7kaNaH3ag6vQuavDGD1eAaIxkRkB/knT6TOoWfj6p9aeUTYeUlGD86t1Uk3KnE\nCuw5esUggIH6ZcKBMO/P5sLaqaHwKE50HqF9\n-----END CERTIFICATE-----",
+    "discussion": "https://help.nextcloud.com"
+  },
+  {
     "id": "rewind",
     "categories": [
       "files",
@@ -173049,26 +173158,26 @@
     "issueTracker": "https://github.com/mahatmaglueck/Schachtrainer/issues",
     "website": "https://github.com/mahatmaglueck/Schachtrainer",
     "created": "2026-12-15T15:20:18.820948Z",
-    "lastModified": "2026-12-15T20:04:33.429903Z",
+    "lastModified": "2026-12-15T22:24:49.981994Z",
     "releases": [
       {
-        "version": "1.35.0",
+        "version": "1.39.1",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=30.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/mahatmaglueck/Schachtrainer/releases/download/v1.35.0/schachtrainer.tar.gz",
-        "created": "2026-12-15T20:04:33.409760Z",
+        "download": "https://github.com/mahatmaglueck/Schachtrainer/releases/download/v1.39.1/schachtrainer.tar.gz",
+        "created": "2026-12-15T22:24:49.948457Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T20:04:33.524704Z",
+        "lastModified": "2026-12-15T22:24:50.080530Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=30 <=35",
-        "signature": "U7NEdZcxP1j3VpBlkQUiLLRXz/FBDxNOKigBpHy3iN6rur271AThNhuEiBOqE/TSzr6aTDs99vaIhqt0GKzwDB2SebJDyoV7w2vpQhm0j0AJp+g0f1Rrhupl8zJ6sfLp+LO7DvSh6wbdmfZ0MeO5hO1w7tFKR11VeM9NyVDndLXr3fUkR9829wVpxTlJNKnl/lmCgxjBYDCVNKttai+DnHBxrqv1cpwpfMcT93Rs8E/9tFtytQeRZj5rsaa2I/Nd9/7zh/Rs1dKpafYVboz4lt/9J/HCcn3K+NZLExxKtfiIgqQHzdWZXP8qnmtrzvDC+nWBKU0d2iQjUsBFW8iaSdulJ7bpaCWh7NH1v2qoS3UxI6d90tAa1HMbtWDSAcTCKlo0kgsBuGv4E/9OMvUnxAnebuYD7xUy4J5SnMvrmZ3UFgaD3iSK8uykBx6JVg8fiQDS3oAMHIhZD7HzSIOD6nY0dowVHsIE/8lk2gdLH1RRQThK/MRSTQ/STQ6/H+MJ5k6IVqKp0Uu6pf1OkNtAW3Ue4adZIP79zIc56VxKSIjTvQQi3nnmiTKkmJDcwvxpqgnABuNwJiwqYrYwagiUReUuGA43e/uRYcFHLj37yfYndVVPsqnQNcud6lQsqeHLHtWkIrvayYrg89bqeAOZ01GQwWrnJG0KoN4l1EwlkcM=",
+        "signature": "Fy3zN9vEuA7a5ptLP3GMVvN4mQnShw9Y9AKa0JVUD/vZV2TDJ6JEAibMeK0vw8r3/53sGecgjqtZr6VWBfybJi24gqqlWhiVVQnDmDKBRs1fVB2YvLBAC2boL0vg38NZbEJNhhdTZZF1PsGgw+ubuJBYs+EQ+wgpgwjekB+f26ZDoX2BTfeNGQLHBXQg/xhnzNlQhG4bqYOYxO2VcO0EfvY7757q8clWK7+CGN90NHnW70xNjBy1m1wp67EfyB69U3A6poTxKEfvVujkR2YoF5DO+8+P7GAHh5BJIije7IeCGgoq/WyWSbcgvnOtlMwjinMNrX6JH1vcRfp6X+7mzzP5p5qHPhHbu2eUPL9yRR3QajEmv5yMNw1IOpQE4c4nrQZse+be29v84H3OsNQJ//igqzFy3wEVes9b3NweI9U6XDZ1ZHXC6zVCPlF42WnSFvmxVCQ3p7eK2L179Gcampw4dnlA2K8Smu4pWYxciBR3PslPKCr2w2SNbg3Xruxr5Sdq/o4u50DgOUT3ZILqZFXZX6oVxtKHavwoWJCBRFgN/QNEAn86IGaYdY56Y6USMI90GJ3EoZYuzS8UQvCap35mHzcSrAHZWuyDAqsLYoyiBvs05KS9QcmbKqdNPDrxwlIdPsl9idjqJyxQjL/wjRWfZ0fQN8gsYRrAh0ijBTk=",
         "translations": {
           "en": {
             "changelog": ""
@@ -179498,7 +179607,7 @@
     "issueTracker": "https://github.com/csoc-de/shiftsnext/issues",
     "website": "https://github.com/csoc-de/shiftsnext",
     "created": "2025-03-26T14:14:36.841236Z",
-    "lastModified": "2026-11-13T13:12:54.143560Z",
+    "lastModified": "2026-12-16T09:55:33.869252Z",
     "releases": [
       {
         "version": "2.9.0",
@@ -179526,26 +179635,26 @@
         "signatureDigest": "sha512"
       },
       {
-        "version": "2.12.0",
+        "version": "2.12.1",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.3.0",
         "platformVersionSpec": ">=31.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/csoc-de/shiftsnext/releases/download/v2.12.0/shiftsnext.tar.gz",
-        "created": "2026-11-13T13:12:54.136989Z",
+        "download": "https://github.com/csoc-de/shiftsnext/releases/download/v2.12.1/shiftsnext.tar.gz",
+        "created": "2026-12-16T09:55:33.859878Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-11-13T13:12:54.176291Z",
+        "lastModified": "2026-12-16T09:55:33.905496Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.3",
         "rawPlatformVersionSpec": ">=31 <=36",
-        "signature": "QTw4xWfcTsQYDXbJ38mfKmXYTD4FT+QqYKYQVB0CItONM+bTeAeL6pAG9+8N/0cwk7WIxmYK/ajv2YRfaSzE3hqSJe2m+b75twb5Rn7Hs4woHRttFFGWCl2WxawPdjBw+nqLnS+DQkFtKzrCO8T/HVyy+yR4Hr1k+6BbS3STmTi9zyIM1gYKEiFvIg/yqWYnpbrq7xo/3Jvv+N1PsoYDWv960TuMVs36yyanjVj3v68+BQkIGJolAPfhnrnCKdllurzCfk46AN57EasqTe9d6QpazYRkWFQwVWevmv+Hm0+mzC8sFfR9ivO5X9ZgLDP1gakLKw9P2gn+wm4D6CmCxPzwwwauF68V4oR0yjNf3fnQ5UDEpsgaPwpHxAAovGnlKqfKPQB2n3oXiAmdlK6bKj/pyJFUshBtYuNx7DRpRhE/C1N/S2Li3qsjZAgKfh+KYpLgxlx6a4Sius8WMx37XdidrZM2tEOEZXQ8evfKaGM9Oy8AjCJp/KWyTEh8GBebWd5/mJa5QP1AIFbXLi86v/DtnEaUOCCRT4H1a8hky1RwJPbj1YHgFzNEe5XcncXNc7YwfxlesvssCWq4EvA9tfa+1a7TzaBytnd0S72ZmGQzeMYFthI6rzL7Ju9qpJ6rX2W+J3lMKwK3zGE7kqPmH8JMJXEXBUvKdDTerltmyAE=",
+        "signature": "HLBrddYAcYRNqmqft5LUnJW8hqlMO9E59PdS60ipHQY4v9hDCPlzU4hXzlxNhfrX0mYfkFisc7kBXIzX0SRicR2WxIrNfJ4WWNfZabHQTkTJIbLo59kv+uT4OME80pJKsWEj1+PiBjHqPofYyTT5U2fjjkSEhNI4pjegKpT/GHwznhtqjKlUkA2d0BcXaU/vKkFOXp2FIMYbeNMR+48JTkyKiwV4Tjra2yGaPA67U2qv9gh5+vOKb0H0H1j/rC7qR3cd9QUNtnJGD9tO56eMcvWM+a0KNk+GOHv6pV6fzstwYM7fnax+c6R7IGej22BAT1QeX1DnL0FaUdEO0AIBBnSSE70MUplkPTKAGoRuACgAS2GU1yP3/5+oYZDWYnmvj/N+/DiPuoqyRR9KKLNXmUI2a1NYJgXyylbo000L7tMPncYBGJr/Cah+w+IZ6A+hm1aU48moGFxbiXu+F28Er7PCt/ngvONyqBzxoyBdssvhIXmMIt128RMVY93kUNFimzUGUtlxLNoqY1EnKSOYBJYCx/DI+T2AzjfE+BbFgceEiTgi+GiY3GFofJqTfuL/FHwu5oQ67QOtSRhnRIhq2IS0yDtq9wKk6vyekIsuP8emAPCpqupiZ89cdy9fiC6mEpwe77MvCNNN/9RHRHf/EWOyKzuBy9ywpwd3+P3V5I4=",
         "translations": {
           "en": {
-            "changelog": "### Added\n\n- Support Nextcloud version 36\n\n### Changed\n\n- Improve the [_How to assign shift admins_](https://github.com/csoc-de/shiftsnext#how-to-assign-shift-admins) section in the README\n- Improve the README regarding the time zone used when rendering shifts and shift types on the shifts view\n- All form inputs now use floating labels\n\n### Fixed\n\n- On the intial _Config missing_ view, which is shown if the app has not yet been configured, the text color now features a better contrast in regards to a light/dark background, improving readability\n- A mismatch between the user's system time zone and the time zone configured in the personal settings of the logged-in user is now properly handled when creating shift types and exchanges"
+            "changelog": "### Fixed\n\n- Calendars from the calendar app can either be deleted directly or indirectly. A calendar is deleted indirectly when the user who owns the calendar is deleted. This app listens to calendar deletion events for some data cleanup. If a user deletion was attempted from a session-less state, e.g. by using the `occ` command, this app would prevent the indirect deletion of the user-associated calendars due to a dependency in a service class which always required a logged-in user. This is now resolved thanks to changes implemented in https://github.com/csoc-de/shiftsnext/pull/38 by https://github.com/Razluhk.\n\n# Changelog"
           }
         },
         "signatureDigest": "sha512"
@@ -182430,29 +182539,29 @@
     "issueTracker": "https://github.com/MigrationViking/smartmigration-releases/issues",
     "website": "https://www.migratedms.com",
     "created": "2026-11-14T06:47:22.215487Z",
-    "lastModified": "2026-12-11T11:56:02.150450Z",
+    "lastModified": "2026-12-16T06:24:32.254907Z",
     "releases": [
       {
-        "version": "1.5.1",
+        "version": "1.5.2",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=32.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/MigrationViking/smartmigration-releases/releases/download/v1.5.1/smartmigration-1.5.1.tar.gz",
-        "created": "2026-12-11T11:56:02.128783Z",
+        "download": "https://github.com/MigrationViking/smartmigration-releases/releases/download/v1.5.2/smartmigration-1.5.2.tar.gz",
+        "created": "2026-12-16T06:24:32.239908Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-12-11T11:56:02.185733Z",
+        "lastModified": "2026-12-16T06:24:32.290464Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=32 <=35",
-        "signature": "BYHuEib+q4bSA8BYe9ZoEWceZqt7TMXzwQPw6WZVJg3wR9pg3RYaksPJ4J1aZGF8GvGxSWiHOe2GWXVEF3/T4jz/hwHWeG/BHm1BjBKQbKvQlBzs1Adxqw4KINSuXwLX16Y4Ag6uids/mcepHKfbFSab37nDYcnFGN17E/xHx6uRvnYGLDCqwR2B60dLtw/bJ5nvYo6HJTvTOePkSBNth1vf9be2KwWxTIhSWEctZoGODxAlh5octjlBp0pGBnMflnEa2lN0zj2SBEUwtiGpGj7lxAQMkzIndqEyQ+MGBXM+2+dOahX4dDo04ke+YPs7P0/DvZniAeWqMNv+4FP7ubu+qkYKyjcP6QzSpOzdRiRLkciq8N1Obswsm9+1Tk8GIUC8HYUXXpYqqV3L4YwStEisKQtJhTpvarzh34TqbBOUnl5sjtItO+Rg7P+wlTlRJUwcsKSdfVqVYtEvRlxL69rA0YbWt/jv8+AF9Ut+uf0NOESBkF6Uo3e+V50J0NM5rGaZBtsiD6+6dGNoE6xZJIaaqKWSgrc/T/r+q5CoHxZlgOwwsUwfGPFN+Vj2ut2q44QGCqO17bovuY+A8vVEFdhdXhGbXcSkcqW7SoXD4jroHGqLHzOcdadHHS9MbnZZkZ6YUfVD9BRUX9QdPkv08flFyVlBua6BVCT6a+b5EsM=",
+        "signature": "FP8wTx/VjeD6tPRXeAUjStS9RtmP7LUL8oDDfu8+N4UwKSI1ghPENhUgBC8T8EXyHjfzhLs8BxhDbfpAKOJt5X8noHNe8Me1w7r2zmN1br3RmUua+osvMH4Phec60ZhqxVnMosClbYZbuZSa1TtTxNuNCBWbsuavS5LciaVsehUc2awqvRqW66pGcqiR2ZnAxnPurre1NBSCdNgcCDc3DV9pRd8hY8N0DzeIQ4beOIDDPMNzK+/tZdpIkFNc0QZsQ+QOHm4VYbId0qoj8Jl+IFxNo/YjMgFSEbO74wy+yM+r0EhloCqAaJf/uc6+FWM7XUWT7+bPFStQuPVIl0/wIdD/8/tJWmQTN70qZ2bNMsSJYNr8TjgXCnQgZbURwALbyUgcGTu/a1EFwoUWH22bBf4sxDzHh8tE8aSzt7G8bkdAg7xF9u30gYJoTytzSsgYURxpO5tSgLLyzFQSVbRggCkLHPVvBzYmP1VY3bVpm2jpc/biIWCBvopC6tvZvp96he/90nIZ1ZeapCbkLpqQGRFXxM+oCjipfUdaYAZ/nvZuaS/rxcUUDi7fYPXJzYm2VFBiiFp4oLwNjqmOfb0WYo0OCDM2UGUO/ZVwaDtjxeM9JeAjwqMBqdSymHJNH62dH0Lz04K5ZVHfRI4MOtRZ+YJoYyW1oDdBWNNUXzWnwtQ=",
         "translations": {
           "en": {
-            "changelog": ""
+            "changelog": "### Changed\n\n- UI refinements.\n\n### Removed\n\n- The Jobs tab's Items column.\n\n### Fixed\n\n- The OneDrive scan now filters out deleted users and users without a provisioned OneDrive."
           }
         },
         "signatureDigest": "sha512"
@@ -190838,10 +190947,10 @@
     "issueTracker": "https://github.com/merlin1de/starrate/issues",
     "website": "https://github.com/merlin1de/starrate",
     "created": "2026-03-30T09:21:13.817160Z",
-    "lastModified": "2026-12-15T09:33:28.109291Z",
+    "lastModified": "2026-12-16T11:16:10.240981Z",
     "releases": [
       {
-        "version": "1.4.6",
+        "version": "1.4.8",
         "phpExtensions": [],
         "databases": [
           {
@@ -190864,16 +190973,16 @@
         "phpVersionSpec": ">=8.2.0 <8.6.0",
         "platformVersionSpec": ">=33.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/merlin1de/StarRate/releases/download/v1.4.6/starrate.tar.gz",
-        "created": "2026-12-15T09:33:28.124198Z",
+        "download": "https://github.com/merlin1de/StarRate/releases/download/v1.4.8/starrate.tar.gz",
+        "created": "2026-12-16T11:16:10.250700Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T09:33:28.141731Z",
+        "lastModified": "2026-12-16T11:16:10.266073Z",
         "isNightly": true,
         "rawPhpVersionSpec": ">=8.2 <=8.5",
         "rawPlatformVersionSpec": ">=33 <=35",
-        "signature": "pQlSpMSo4vZiSfYIva4gxgQ32AvJsjzH7CZyrGW4xTxi6YI5SaI6WG6rK7QDDm8wFkRV/mHk3fUOFszX05mqrpw9LAwRIQOeBSG9IXB50UIrYmAq7BKNRIgIlw7ilNAdjS+xVSRHxyG0BTZmFMtS0e8h7rt3g2jQrcy7hVrfyTmoKHEROp5RpAaJ7J9+vX5rAOtFf1SZ0gSbvBeIPQrXYY64EvcrBaWsY/Iv9JJcjPyS3dpwfN3r+eUkAFR5xCFAPySIm7d/zN9GEGq86k/lErG2jfJjGNMnBeNVz8flGaJquI68NrsOP7GAgbi5YkDynYCmcZTo5lv7GeQTN5gMJF/Q7J7XauYiuXjhwLP3KgNH27Wrwy11XHvUr9aykgSGHeOuIgGahsWwuqbRtkATQ1H1YBI/hX0qB1JG83hxk9RscZoAYkroB6EIuvw4PsgJ9lLtEdtaz2rtw4yAbpmXNSQPAynm5sGYhSO4RchWoGDsKRs/km614+x0Dhz2hqGsvSGGcLO/U6Z+0VYYCUThcpZyW/lkaTMYPw1sVU3PctqbuHWTuCRhGbDzM3NZ8OXYOeow4w8C2pRlYVm10mZFcX13vHhi6NMe8Tju2DwKa7nC3gEOwOmnOuwCVfreojmYfEFLqhx1OoHHizhqcdeXAgRv0NsVP7lLDWjnlUtEMwU=",
+        "signature": "jzfJszEdFTxJbhAGI+01iLDa6IuhaTNSgcFmfJN+oGyR95RrJ3llhcHQWHhA8mlwwZxcuRqcEvstAkqQU2Kr6Ii2zLiYFxxNPEZA1W/KQjNComJWrnP/FKI1HHb2FVPRwO1mYUtGO3cSvXWAKWJIURJo8DVORZLuA+DsZviVGSIFnk63sqCGNcYN5ypMsMvnXqQDeRI62ZoBLU17wy0R4N6vHQx95M3V5b7YFq/ipZipD1yae9u7hZCtESk3xltD2ozMr6Ij/wuOOGaYo4hnqEvIg9pv8xG+EP1kr5tcIiWnYHfdaVo1nYMQFrzO6dhiPWUWeYPPoyiWsqWPlExXMqYt2YXdCColhmvxufEXpo7h9GsRLVHmrFLv53lQR25YRAxLa+NW+vT/WhBtEB8WE+qHJ35uyKvvx41ks1JrkJHwMPm+/Oz/gL9pJdBei2BkaF0pdhAWcvZQb82vUKBI8+cDFq65V7gcLYMcd5zSz01lhWmQzPbl+k4MhxFFvNci4sg86le24PIoFXSvoMNDhc2D/62lRkb3xEA2UBfr1guSDNrBEMJOLmZmAvz7TpLt8c99jG0t6VabzwT7voEy/UAsOK9Dht1FA7pxbTEyCO1oT7x4z6hF6U96yK41eEpUyeNWbkJQRCoaQBuJbfmHt33qKS0BAbYLKe9WOUOG2G4=",
         "translations": {
           "en": {
             "changelog": ""
@@ -193953,10 +194062,10 @@
     "issueTracker": "https://github.com/sarumaj/nextcloud-talk-ai/issues",
     "website": "https://git.ciepiela.org/dawid/nextcloud-talk-ai",
     "created": "2026-11-05T11:39:27.092453Z",
-    "lastModified": "2026-12-15T10:42:49.451264Z",
+    "lastModified": "2026-12-16T12:34:08.975642Z",
     "releases": [
       {
-        "version": "1.4.2",
+        "version": "1.4.5",
         "phpExtensions": [
           {
             "id": "zip",
@@ -193969,16 +194078,16 @@
         "phpVersionSpec": ">=8.2.0",
         "platformVersionSpec": ">=32.0.0 <37.0.0",
         "minIntSize": 32,
-        "download": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v1.4.2/talk_ai-1.4.2.tar.gz",
-        "created": "2026-12-15T10:42:49.432401Z",
+        "download": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v1.4.5/talk_ai-1.4.5.tar.gz",
+        "created": "2026-12-16T09:39:29.492080Z",
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T10:42:49.510836Z",
+        "lastModified": "2026-12-16T12:34:09.030165Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.2",
         "rawPlatformVersionSpec": ">=32 <=36",
-        "signature": "wtPRjWaKu2zi0hjSUmrbeLTYNgJx0wgprqDhSHYQ9QG5pC2vj91HBkrgdWsogULKdBTF+UvbmjYC94NIAFhBZKBvLedFt1Lr+tYrAEXQuPlr1LIjR/8zj5gVUvr0uOWnFUvQiV1JJtlB1dcqmHyQJcrjAsvqpLrR2ZPNwMZryUpE3O4x85naU1RlrR/Zt+3lwW0hZ+iELjS91McENUs0XpRtRwi4yn5D9wvpm+rx12TiijYnwVSSksu31tBLLE1SNxMQjIutE0wR9uULOnCn/dvBWFlFcHtuaXmYHMJZaydIZ/VSwn3rThkvGpLKyvhpCGNyYDUz9pmMHc89RFBSZIbT+C4ekGzme6eE6FRLe2xsz4/SSB/BDwvLIZva0x527YweCoPgGhb0yE2sqvUnS0DKkX5rH6rWteQPEXLFPU96Dtwveb0eHNk/AFCBvUei5DVRKyGN809zZoxMSTakmKjCpr8jfLR6WFp0gFsawdCklhgGIqDfyoyKsgteXpyCE4t3ezoXYQeH8SJohy1iotjrFJvcT2joJfTYQSzNhtFFwH3eZH7SkGJjJMjA1xSSFThLEG93ZnaPe7x8P5A4oyl/HRI0wYWwxB5L6HXQ3WR8+x3NqIovyrvvVfi3UupXpx97fesHzpA/9m2jILeNY17KF3vZ4Wv7Ie4feiyo/P0=",
+        "signature": "PafbXfvBOvBzL5VVFUoGDr3dJkqqkpKYDHTysErUMpxCuBfZAFgJ7PaSmqVtZDzeKwxRgLbCAavXaEaFFuxlvTilUT+m5At3/DEybua4KkVVfSsv1er1DQL7t4xx3rWa5y+81LxkoCXazTDHxz9ZIwUSI0gfG843wDI8dk1vWKekH3+1bISRSKiOUULhFSNYhu4OCTL9HRYB6qFTV/CIwixJXAhnx1MhCcqHJIbUmT1X3EBjd6pOKTjeQ27JYK8wuKk+0iOaoLBgfVEdLkdPcH0/VzX0fh9XQOhA6hVLiHfODpjTCrAfyv5/iQwzNNiyHB/lXwNVUAHrMQDhrey8NQR2dEDzNrO/j1YoHvuHizUCeMR/WJiILWrNv6kxSY4lvK45DeidGHZP1gK+WH3qdeQIOFmVD+KUVsnsi/7hHDqjjyvGOAUuxcM4AclKyxtiajBqNnmOi82vDpceEJQOPqKcvVgAAQSQRUknXJznNMihy2+dmvURwsedMBzord2TxAV3amLuaLIkE0Xr7nx5QKu785IMeHPLLa2bb1uUTF7YcesXX4jMWGqF04mfciNO79SGjXc4Qy6f4pUvtW8OBoiL2GmMxreSxmbf+dygbcRK2hHYEzvXqnlY7k9as4PuPj2eHKLB74OleJwct61Enc4BlpHljt/mg+nN6J5JurY=",
         "translations": {
           "en": {
             "changelog": ""
@@ -197516,8 +197625,33 @@
     "issueTracker": "https://github.com/julien-nc/text_templates/issues",
     "website": "https://github.com/julien-nc/text_templates",
     "created": "2023-03-06T17:28:19.719666Z",
-    "lastModified": "2026-07-24T13:19:17.523662Z",
+    "lastModified": "2026-12-16T13:14:47.288107Z",
     "releases": [
+      {
+        "version": "2.0.0",
+        "phpExtensions": [],
+        "databases": [],
+        "shellCommands": [],
+        "phpVersionSpec": "*",
+        "platformVersionSpec": ">=35.0.0 <37.0.0",
+        "minIntSize": 32,
+        "download": "https://github.com/nextcloud-releases/text_templates/releases/download/v2.0.0/text_templates-v2.0.0.tar.gz",
+        "created": "2026-12-16T13:14:47.277689Z",
+        "licenses": [
+          "agpl"
+        ],
+        "lastModified": "2026-12-16T13:14:47.319756Z",
+        "isNightly": false,
+        "rawPhpVersionSpec": "*",
+        "rawPlatformVersionSpec": ">=35 <=36",
+        "signature": "pQk1Jraew5MVaEBYV7JJ9yCHnnpPKVw8mvIUJPjFLnkTmZfHhdvbuoe4VISFGCUecjbpm4HcP2Poi3jl0HzpBjRG/VTAp4UE+bHNlVgsDF07683C4fhGzqJNMI/kGioVDLqILUGSeir4FqDR5BGIz5vBBhx9Mhexdhv6H1xzNfuzUnDLCka0kJ5ozoBRgz5mNDnkxC41dwqRUQZSlISZgJYs9DaEQQEHfwAwVeJRnUtfqG4Sb71cqWIQ22GDX0AGHhVs6We4kDGK2A+C0yX+e0+sQIRAsuzYWj375RVmm0Bz7T8Lyj70HLzcNqfEE3QgjYgWwv29UNelZyGBVq+w14r8qIQCY0PNDpgYVgmpZ+aiXxCB2yA4g1FQqFQjWvaK5hsVTtfsiMJD6kIXUT6FeZRGYMWYy6z+KtSmRC4OEWagZgQpqTFa0ZqFLbbbC+PXkI/7DKSBMSR+JkHTi+FbOwftWd2pcj5amtWetXRGmdsVPPJIcQqj4p0YEcrV3ySj0+jKMKKI0M2dQODSWj5XoKhv8CV0D47EqjTCb606jMqjZJsjzAWE1gmHRD9OCvbQHyQnx5iWcjrRJ2vAcsRSuSNeDANaYWYqAgjAPqMEyk7nuIb2T6GBHp6/ZXCgm3qHl1RlQSQuSpx7LfnG4SnAeZF+IIFQIw/fQho48oNbnto=",
+        "translations": {
+          "en": {
+            "changelog": "### Breaking change\n- Support for NC<35 dropped @janepie\n\n### Added\n- Support for NC36 @janepie\n- audit logging @AndyScherzinger\n\n### Changed\n- updated dependencies @janepie"
+          }
+        },
+        "signatureDigest": "sha512"
+      },
       {
         "version": "1.5.0",
         "phpExtensions": [],
@@ -197796,26 +197930,26 @@
     "issueTracker": "https://github.com/ConductionNL/thematiq/issues",
     "website": "https://github.com/ConductionNL/thematiq",
     "created": "2026-09-06T10:07:17.935127Z",
-    "lastModified": "2026-12-15T00:48:21.751237Z",
+    "lastModified": "2026-12-16T09:55:52.537931Z",
     "releases": [
       {
-        "version": "1.3.0-beta.2",
+        "version": "1.3.0-beta.3",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": ">=8.3.0",
         "platformVersionSpec": ">=32.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://github.com/ConductionNL/thematiq/releases/download/v1.3.0-beta.2/thematiq-1.3.0-beta.2.tar.gz",
-        "created": "2026-12-15T00:48:21.726963Z",
+        "download": "https://github.com/ConductionNL/thematiq/releases/download/v1.3.0-beta.3/thematiq-1.3.0-beta.3.tar.gz",
+        "created": "2026-12-16T09:55:52.493458Z",
         "licenses": [
           "EUPL-1.2"
         ],
-        "lastModified": "2026-12-15T00:48:21.763493Z",
+        "lastModified": "2026-12-16T09:55:52.552396Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.3",
         "rawPlatformVersionSpec": ">=32 <=35",
-        "signature": "RX9anj/IuADJrkvgyw100jnSxBwoviW0aVMPYO37yMSOSVKOGsPyRS1Dky95caCGcChqwiH34wdJsNkhX0EYxR94HmSPtqADjkPfmgTm5JlI3XKj0rXRz/w/jhlRy4zEO/RR2rgkDeZ4EbGrymZqTsH7waVe3IV/oyom6ZHRRkJqyBO9Pzh73fiipRJJmLb29MC8R3d1hZf15WSI1QmRUG99FxE2cBSt1MYcOypWMy8iizY5iFF6FsGpGKmtY/12lgtGjnqscOPGEP5+0DJsikpMsmber5wiG8PqU6QvDi3IOsh9v/Q6gDHiU/9L6oEh83TX1kQiSwovohu6rXlXVGMfBQggAoASoZLtLnQ+XE6Y9hx3qhDC9WoRqwfqALGlxY4/zYHNx1mKmNmdKIDWelkJn8j70K6JQcHVtdxQ3xPqJzQYnuAUD2MaNm73lkkD/A3TM/oxQ9yDitWZeIIn4Moilh5VfWGm6FRh0K174oc/eGaPzjNyguBhfoZyEGu/os/jViAdZbvxa7yGdKyNFidiBLUxOB9vbQ5zVVKZliZXgwwROTbW2LYdbXlxrx0aiU3JWBs52VQLucAcy0E/sle2WUWYXQIoIPZg6LV7n09bRNfgUDlJF8NlqRvL2M9V9+Xlp7+tFoJ8SRg+pEuW3sehpuUuOARaCi7b23AsSEI=",
+        "signature": "o7wURg1YvDkefu3MY+Ie8P6gQ9ZUlDUGO4pQ1SSeQMZMRHrIO19gKbsty3SaCg8vsFNQmv9ig3u4bQQChlFXAyZENFs9Bjy/VG3ZYCcn2NuZmFRwiJiaH8An73CN8nxy4nOayhqImvr9BNw0PJyHpQgeLEEy/GB4Do391jL6DkkdamWzLi3CCU/owciMfo5J2QOiepyQzz2hefiWX/5y+EG+307MkELuFYjVSwi6C7tQR304jthQ6pMb580tqRZDmXDcBgtocFhozTIwGkiNDX7SMKqpzGJSboCG/QwxOJ9XxNKlHeODnigX59owDxKx4ghJtmZr9zKJf9DBAhOUFUiSS2vE2GA39p7eqOBuwSMYz49vdmgl5jeGNCj0b6TxmH2TmXwV3x/73i7+uCCATMZsRwSwhTBao1b+b/HoW4DEckJj+KpmMHwPiGjDR/PQf743hdKV5wvuYVef22BI7IzYBeIqCq0AsifHa3E0Yyjn1Q87i1W3hJZ/o3UII7e4h+hDlLImOn8BlK0pvStYdmhFmLWdLyzmPvn/9egx+ye6Yao/k3/dyn/F9dD8eAqf2AQXSM0MfnGjDXcm6w3kiGjbLDSkWDtZlLyQVI31Vr3QduA5BXkKpFmNAYpf50+6n1d+XNbNameS6Kltr6PwhNGA1r5SbiNJ0pRykRn8A3Y=",
         "translations": {
           "en": {
             "changelog": ""
@@ -201600,29 +201734,29 @@
     "issueTracker": "https://bitbucket.org/tobinet/tobistats/issues",
     "website": "https://bitbucket.org/tobinet/tobistats",
     "created": "2026-11-02T18:26:46.023473Z",
-    "lastModified": "2026-12-15T17:27:21.260837Z",
+    "lastModified": "2026-12-16T11:58:11.988907Z",
     "releases": [
       {
-        "version": "0.20.1",
+        "version": "0.21.0",
         "phpExtensions": [],
         "databases": [],
         "shellCommands": [],
         "phpVersionSpec": "*",
         "platformVersionSpec": ">=34.0.0 <36.0.0",
         "minIntSize": 32,
-        "download": "https://bitbucket.org/tobinet/tobistats/raw/releases/tobistats-0.20.1.tar.gz",
-        "created": "2026-12-15T17:27:21.257215Z",
+        "download": "https://bitbucket.org/tobinet/tobistats/raw/releases/tobistats-0.21.0.tar.gz",
+        "created": "2026-12-16T11:58:11.979061Z",
         "licenses": [
           "AGPL-3.0-or-later"
         ],
-        "lastModified": "2026-12-15T17:27:21.296246Z",
+        "lastModified": "2026-12-16T11:58:12.035072Z",
         "isNightly": false,
         "rawPhpVersionSpec": "*",
         "rawPlatformVersionSpec": ">=34 <=35",
-        "signature": "h84e9jYl9T+xLKXQ6pfydd9IpLIA+HDTskI7iH0uUXluZ5tGNqjUSRIilYFaJACv0KXffDDoAtuLp3fJbn28pb2pnpe6OzB6sEjSgxkfxsepyxHqbeU02cWohX3DILW3qhRhVLufxg++o67M2parGqI1Z1I+PiEfKFiPTReqe6sF1Z7C2ycZxEiBOMrIRROukMq4uc6uMy2xPUSi9lwUmunBPmykWebP2X3gqkz36J50FUnhWskz3LVMF+wMlUuGo9VuhKFSuy9FbSKE/9s64zoiTMQ8OoPk/JBYhssjf3AdDaTX3FckgaZERNnUCIcIwdGQpdIWUyzj3GRWiSLXQXcyaSG8eEC7snsgifWfmHinJy6/PFYg7B4ugFfMb+WEo0tXJVD1UFmGEVFJfIMBPwmBhBlGqBf+AGO+d8k/6y6f2/12Pj18XDfPAskwH9YSOA3TM+9dhMlEP3K1uOdygRgXFTqJ5OcN1oLez7xmv6KbYyUgwskTE/tH54+Oh8X7zmep63nfFPGVkwD5QATo0Am6+vwyemIxl0sBvoRwhR2OUKgW3JwsxWrZ6qsqVumoEIIFNDtDRSXjspTSX7cAswN4fimXCeyi2lZlW0ugYuTnA9y851u3p/UkB4hCu+fg6mE+h34wSOT+j7mxBlLcHU5jieAqVGzW6L4pm3AqQTQ=",
+        "signature": "gCqrLLHyw7yodWTqdcnzKfPy7oeEKUyieiJlesiwYeqymSD2fbWbIwwOSebVvwv+IvPr3YC1UoCFQ9wGjoMx/BdNoxpnzn/tzqvszs1ekZWiMYM8MIIQ6pH1uGM9WDD6B6RxaRJTS7WaNI88jNdW57O5A/UR9/rUODBFhAX4LPEispvp2Cm2GDWskN6rc7DTWsNJL/E1vu4AvpJDKkraoyUDost8SZW8MgckoIAK1VQO3upf+IVzXYXOeiTkrz6Uau9WyZABKcT8T5KUEl2EDkz8Ye85BCHFguzXQ/r0663cpHjaGgnUBSNNsRuK332cyeHlA8sa4OezK67Pa7biYCZQPyC6s1cLOgnnPrl6e/xF2hUUbLpR4+KKBf7z0LvFJOfXtHs99tYN56XiOZ4qRm19O29jsUosD4qUkHMkNeb+b5fyZkvOSxGCklqDGj07s5Y5pdM6DBRHKnX/zXD7HcdImN+j9DQyGhFctCGScMfi8Z7K6uGKni50ZsadUKInLeeih0c3SZmjgS/m17KQQ4eCFG3SkP7ASC2l/SEYbEYf5IkT64BZeCmrRyrQ1lsmfnCtGgRleMpF3DVAnBiJM2lZMmFhbQQnJjXlIZWBUU34JAjytzRo9cKA4kPI7gMwzrDWT0AgAtscyJNAuZv3qfH0RvBku+043bXa88yRczk=",
         "translations": {
           "en": {
-            "changelog": "- **Matched activities**: choose an intensity and a structure together, e.g. easy and steady; tap one again to let go.\n- **Most repeated routes** reads better on a phone: the number of times first, the route's name last; tap a row to open it.\n- On a phone, an activity's details, the filter, Compare and Matched activities use the whole width.\n- On a phone, Nextcloud's top bar and the browser's address bar make room while you scroll down and come back when you scroll up.\n- Days of the year and Load per day are gone."
+            "changelog": "- New start page **Home**: your last 12 weeks and your last ten activities, each with a map of its route; show all of\n  them or one type. *Last 12 weeks* moved here from Statistics.\n- **Km splits** in the details of runs, walks and hikes: pace, metres up and down and heart rate for every km. Load and\n  efforts now open from a button there, with the efforts marked on a heart-rate chart of their own.\n- **Clearer activity details**: the main numbers in a compact, coloured row, with elapsed and moving time and pace, the\n  maximum heart rate and the device that recorded it (import again to see the device).\n- **Cadence** chart in the details of runs and rides, also indoors, if your device or sensor recorded it."
           }
         },
         "signatureDigest": "sha512"
@@ -226364,7 +226498,7 @@
     "issueTracker": "https://github.com/Fonds-Europe/nextcloud-fefs-cockpit/issues",
     "website": "https://github.com/Fonds-Europe/nextcloud-fefs-cockpit",
     "created": "null",
-    "lastModified": "2026-12-15T21:23:56.929Z",
+    "lastModified": "2026-12-16T13:18:10.487Z",
     "releases": [
       {
         "version": "null",
@@ -226379,7 +226513,7 @@
         "licenses": [
           "agpl"
         ],
-        "lastModified": "2026-12-15T21:23:56.929Z",
+        "lastModified": "2026-12-16T13:18:10.488Z",
         "isNightly": false,
         "rawPhpVersionSpec": ">=8.1",
         "rawPlatformVersionSpec": ">=28 <32",
